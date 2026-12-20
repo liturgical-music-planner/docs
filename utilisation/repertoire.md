@@ -1,0 +1,58 @@
+# Répertoire
+
+La page **Répertoire** liste les chants. La recherche porte sur le titre, les auteurs, la cote ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
+
+## Droits
+
+| Droit | Ce qu'il permet |
+|---|---|
+| Voir les partitions | Parcourir tout le répertoire. |
+| Gérer le répertoire | Chants, partitions, recueils, dépôt en lot, moments, temps et programmes types. |
+| Publier les partitions proposées | Accepter ou refuser les demandes. |
+| Composer les programmes | Les programmes de tous les offices. |
+
+Sans « Voir les partitions », une personne ne voit que les chants et les partitions des programmes publiés où elle est attendue.
+
+## Chants
+
+Un chant a une seule fiche, avec autant de partitions que nécessaire. Un psaume avec deux musiques fait deux fiches. Un titre ressemblant est signalé à la création. La référence « Sigle numéro · titre » précède le titre dans les listes (la première du chant), le programme et le lecteur.
+
+La fiche n'affiche que les champs remplis ; complétez-les avec « Modifier ». Le titre saisi à la création permet de deviner le moment (Kyrie, Gloria, Credo, Sanctus, Agnus Dei, Alléluia, Notre Père), pré-coché si aucun ne l'est et modifiable.
+
+Si les couplets diffèrent du refrain, cochez en haut de la fiche ce qui change (texte, musique, arrangement, harmonisation). Chaque élément coché a alors deux champs, refrain et couplets, complétés d'après les noms connus. Les langues se cochent avec « + Langues », comme pour un office. Les anciennes valeurs « Plusieurs langues » ont été vidées et sont à recocher.
+
+**Fusionner** réunit deux fiches en double : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
+
+### Paroles
+
+Au dépôt d'une partition du répertoire, si les paroles du chant sont vides, elles sont extraites du PDF. Vérifiez-les : sous une portée à plusieurs voix ou langues, les mots peuvent être mélangés. Un PDF scanné est une image, les paroles sont alors à saisir. Des paroles existantes ne sont jamais remplacées, et rien n'est extrait d'une partition personnelle.
+
+## Partitions
+
+Les partitions sont des PDF sans mot de passe. Une partition peut être réservée à des fonctions (« Orgue » pour les organistes), qui la reçoivent dans un programme à la place de la partition commune. Pour changer de fichier, utilisez « Modifier » ; supprimer la partition la retirerait des programmes à venir.
+
+Une partition ou un recueil s'ouvre dans une fenêtre, avec défilement, numéro de page, zoom (à deux doigts sur téléphone) et téléchargement. Échap la ferme. Les pages sont chargées une à une à partir de celle affichée, l'attente ne dépend donc pas de la taille du recueil.
+
+### Ma partition
+
+Sur la fiche d'un chant, chacun peut ajouter sa partition annotée. Elle n'est visible que de lui et passe en premier dans ses programmes. « Proposer à tous » demande sa publication. Une fois publiée, elle n'est plus modifiable que par les gestionnaires du répertoire.
+
+### Déposer des partitions
+
+**Déposer des partitions** accepte jusqu'à 500 PDF à la fois. Le nom du fichier propose un titre, et rien n'entre au répertoire avant votre vérification. Les fichiers en attente ne sont visibles que de vous.
+
+## Recueils
+
+Un recueil a un nom, un sigle et, s'il est scanné, son PDF entier. Dans le sommaire, choisissez « Numéro » (un nombre), « Référence » (texte libre, par exemple « 10 bis ») ou « Célébration », remplissez le champ, cherchez le chant et cliquez dessus. S'il n'existe pas, « Créer » ouvre sa fiche sur place. Rien n'est enregistré avant « Ajouter au sommaire » ou « Créer le chant et l'ajouter ».
+
+Si vous indiquez les pages, le chant reçoit aussi la partition extraite du recueil. Il s'agit des pages du PDF, non des numéros imprimés. Le PDF s'affiche à côté du formulaire et garde sa position pendant les ajouts et retraits ; « Première page » et « Dernière page » remplissent les champs avec la page affichée.
+
+Pour un psautier, « Célébration » propose les jours du calendrier liturgique : « 2e lundi avent » trouve « Lundi de la 2e semaine de l'Avent ». Ajoutez « , année A » si besoin. Un nom reconnu prend l'écriture du calendrier, un autre est conservé tel quel. Le sommaire est trié selon l'année liturgique et le chant est proposé en tête pour cette célébration.
+
+## Moments, temps et programmes types
+
+Ils se gèrent dans **Structure des offices**. Les listes fournies sont librement modifiables. Les chants d'un temps relié au calendrier sont proposés en premier à ces dates.
+
+Un moment porte des **étiquettes** (messe, procession…) : cochez les existantes ou saisissez-en de nouvelles, séparées par des virgules. Une étiquette sans moment disparaît.
+
+Le **programme type** d'un type d'office (bouton « Programme type » sur sa ligne, dans Types d'office) définit les moments affichés au début d'un programme. Ordonnez-les par glisser-déposer, indépendamment de l'ordre des moments. Les moments à ajouter sont groupés par étiquette (groupes repliables, filtre). « Copier depuis… » remplace le programme type par celui d'un autre type, après confirmation.
