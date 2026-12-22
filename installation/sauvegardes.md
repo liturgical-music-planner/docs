@@ -12,7 +12,7 @@ Dans Réglages › Sauvegardes (administrateurs), bouton « Configurer les sauve
 
 1. Choisissez l'emplacement.
 2. Remplissez ses champs. L'application écrit puis efface un fichier d'essai ; rien n'est enregistré si l'essai échoue.
-3. Définissez la phrase secrète (12 caractères au moins), demandée une seule fois. La première sauvegarde suit.
+3. L'application génère la phrase secrète et l'affiche une seule fois : copiez-la, notez-la hors du serveur et cochez la case. La première sauvegarde suit. Cette phrase est unique : elle vaut pour toutes vos sauvegardes, y compris les emplacements ajoutés plus tard.
 
 | Emplacement | À fournir |
 | --- | --- |
@@ -130,6 +130,8 @@ Conservez le projet Google : une autre application Google ne verrait pas les sau
 
 ## Changement de phrase secrète
 
+Dans Réglages › Sauvegardes, « Régénérer la phrase secrète » affiche une nouvelle phrase, à noter comme la première. Elle remplace l'ancienne pour tous les emplacements.
+
 Après un changement de phrase, les anciennes sauvegardes de chaque emplacement sont effacées dès qu'il en a reçu une nouvelle.
 
 ## Dossier du serveur
@@ -184,7 +186,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud, Dropbox et Google Drive (avec son code secret), ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud, Dropbox et Google Drive (avec son code secret), ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), générer une nouvelle phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 
