@@ -46,10 +46,10 @@ Après la création du compte, l'assistant répond 404 à toute autre personne. 
 Le premier compte peut aussi être créé en ligne de commande :
 
 ```
-docker compose exec app python manage.py creer_responsable votre@email
+docker compose exec app python manage.py create_admin votre@email
 ```
 
-La commande affiche un lien, valable 3 jours, pour choisir le mot de passe. Le compte créé est administrateur. Les options `--prenom` et `--nom` sont facultatives.
+La commande affiche un lien, valable 3 jours, pour choisir le mot de passe. Le compte créé est administrateur. Les options `--first-name` et `--last-name` sont facultatives.
 
 ## 4. Vérifier
 
@@ -57,7 +57,7 @@ Connectez-vous et ouvrez Réglages › Vue d'ensemble. Chaque avertissement a sa
 
 ## Plus aucun administrateur joignable
 
-Lancez `creer_responsable` avec l'adresse voulue. Un compte existant devient administrateur et est réactivé, une adresse inconnue crée le compte. Si la personne a perdu son second facteur, ajoutez `--retirer-double-auth`. L'opération est inscrite au journal. L'assistant d'installation ne se rouvre pas.
+Lancez `create_admin` avec l'adresse voulue. Un compte existant devient administrateur et est réactivé, une adresse inconnue crée le compte. Si la personne a perdu son second facteur, ajoutez `--remove-two-factor`. L'opération est inscrite au journal. L'assistant d'installation ne se rouvre pas.
 
 ```{note}
 L'accès au serveur donne tous les droits sur l'application. Réservez-le à des personnes de confiance.

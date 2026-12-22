@@ -14,4 +14,4 @@ Définissez dans `.env` une longue valeur aléatoire, par exemple le résultat d
 Changer la clé déconnecte tous les utilisateurs et rend illisibles les secrets enregistrés (double authentification, mot de passe du serveur d'e-mails, mot de passe de la destination et phrase secrète des sauvegardes), qui sont à ressaisir.
 ```
 
-Pour un administrateur bloqué : `docker compose exec app python manage.py creer_responsable son@email --retirer-double-auth`.
+Pour un administrateur bloqué : `docker compose exec app python manage.py create_admin son@email --remove-two-factor`.

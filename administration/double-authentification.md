@@ -37,4 +37,4 @@ Changer l'adresse d'un compte qui reçoit ses codes par e-mail demande aussi le 
 - Après 10 codes faux, le compte est bloqué 5 minutes, quelle que soit la session. Le blocage est inscrit au journal.
 - Après 30 codes refusés en 24 heures, le compte est bloqué 24 heures. La personne reçoit un e-mail au premier blocage. « Mot de passe oublié » (nouveau mot de passe) lève le blocage.
 - Si la personne n'a plus accès à son compte, un administrateur (droit « Attribuer des droits ») clique sur « Retirer la double authentification » dans Utilisateurs, puis envoie un nouveau lien d'accès.
-- Pour le dernier administrateur, exécutez sur le serveur la commande suivante, qui rend aussi le compte administrateur : `docker compose exec app python manage.py creer_responsable adresse --retirer-double-auth`.
+- Pour le dernier administrateur, exécutez sur le serveur la commande suivante, qui rend aussi le compte administrateur : `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.

@@ -157,7 +157,7 @@ L'application vérifie chaque heure si une sauvegarde est due, même sans aucune
 
 Après un échec, l'emplacement est réessayé au bout de 6 heures ; les administrateurs sont prévenus au plus une fois par jour, dans l'application et, si les e-mails sont configurés, par e-mail.
 
-Pour une sauvegarde immédiate : « Sauvegarder maintenant », ou `docker compose exec -T app python manage.py sauvegarder`.
+Pour une sauvegarde immédiate : « Sauvegarder maintenant », ou `docker compose exec -T app python manage.py backup`.
 
 ## Restaurer
 
@@ -168,8 +168,8 @@ Ne restaurez que vos propres sauvegardes : leur contenu remplace toute la base, 
 La restauration remplace toute la base et tous les fichiers. Elle demande de taper `RESTAURER`, puis la phrase secrète : lancez-la dans un terminal, sans l'option `-T`. Prévoyez assez de place libre sur le serveur : la sauvegarde y est décompressée pendant que les anciens fichiers sont encore gardés.
 
 1. Arrêtez l'application, en laissant la base démarrée : `docker compose stop app`
-2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
-3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud`, `s3`, `dropbox` ou `google`.
+2. Listez les sauvegardes : `docker compose run --rm app python manage.py restore`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
+3. Restaurez : `docker compose run --rm app python manage.py restore lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--destination local`, `nextcloud`, `webdav`, `kdrive`, `pcloud`, `s3`, `dropbox` ou `google`.
 4. Relancez : `docker compose up -d`
 5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
@@ -191,7 +191,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ```
 docker compose pull
 docker compose up -d base
-docker compose run --rm -v "$PWD/recup:/recup:ro" app python manage.py restaurer /recup/lmp-AAAAMMJJ-HHMMSS.sauvegarde
+docker compose run --rm -v "$PWD/recup:/recup:ro" app python manage.py restore /recup/lmp-AAAAMMJJ-HHMMSS.sauvegarde
 docker compose up -d
 ```
 
