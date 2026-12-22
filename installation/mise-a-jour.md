@@ -18,6 +18,7 @@ La base de données est migrée au démarrage. Vérifiez ensuite Réglages › V
 
 - Les variables `SMTP_*` et `FUSEAU` sont copiées en base au premier démarrage, puis ignorées. Vérifiez ensuite Réglages › Serveur d'e-mails et Réglages › Général.
 - Seul le domaine de `URL_PUBLIQUE` est [accepté](configuration.md#domaine-accepté). Une connexion par `localhost`, par l'adresse IP ou par un autre nom donne une erreur 400. Avant la mise à jour, vérifiez `URL_PUBLIQUE`, `DOMAINE` avec le proxy fourni, ou la [transmission de l'en-tête `Host`](proxy-https.md#votre-propre-proxy) par votre proxy.
+- Les [sauvegardes](sauvegardes.md) partent désormais sans visite. La destination actuelle devient un emplacement, sans ressaisie. Une ancienne ligne de `crontab` `sauvegarder --si-due` est devenue inutile.
 - Le service `app` a un contrôle de santé, visible avec `docker compose ps`.
 
 ## Revenir à la version précédente

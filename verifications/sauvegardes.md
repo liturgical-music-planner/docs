@@ -6,7 +6,7 @@ Gravité : avertissement.
 
 Le titre de l'avertissement précise le cas :
 
-- les sauvegardes ne sont pas configurées (destination ou phrase secrète manquante) ;
+- les sauvegardes ne sont pas configurées (emplacement ou phrase secrète manquante) ;
 - la dernière sauvegarde a échoué ;
 - la dernière réussite est plus ancienne que la fréquence réglée, avec un jour de marge.
 

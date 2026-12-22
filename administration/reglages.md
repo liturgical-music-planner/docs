@@ -110,16 +110,12 @@ Ce réglage (Réglages › Général) demande le droit « Régler la copie de d�
 
 Réservée aux administrateurs, c'est le premier onglet, ouvert par « Réglages ». Elle liste les avertissements de sécurité et de configuration, du plus grave au moins grave (erreur, avertissement, information) : débogage, clé secrète et mot de passe de la base, HTTPS, adresse publique et proxys, e-mails, double authentification et nombre d'administrateurs, sauvegardes et `pg_dump`, migrations, dossier et espace des fichiers, effacement automatique des données. Seuls les problèmes détectés sont affichés, et chacun a sa [page d'explication](../verifications/index.md).
 
-« Tester les envois » envoie un e-mail d'essai à l'administrateur connecté et teste la destination des sauvegardes (5 essais par 10 minutes). Le simple affichage de la page ne contacte aucun service.
+« Tester les envois » envoie un e-mail d'essai à l'administrateur connecté et teste les emplacements de sauvegarde (5 essais par 10 minutes). Le simple affichage de la page ne contacte aucun service.
 
 ## Sauvegardes
 
-Réservée aux administrateurs. La première configuration se fait en trois étapes :
-
-1. destination (dossier du serveur ou Nextcloud/WebDAV), testée avant enregistrement ;
-2. fréquence et conservation (0 : tout garder) ;
-3. phrase secrète, saisie deux fois ou générée, suivie de la première sauvegarde.
+Réservée aux administrateurs. On y ajoute un ou plusieurs emplacements (dossier du serveur, Nextcloud, WebDAV), chacun testé avant enregistrement, puis la phrase secrète. La fréquence est commune, la conservation se règle par emplacement. Voir [Sauvegardes et restauration](../installation/sauvegardes.md).
 
 La phrase n'est pas conservée. Sans elle, les sauvegardes sont illisibles : notez-la hors du serveur et conservez aussi `.env`. Chaque étape redemande le mot de passe du compte. Régénérer la phrase efface toutes les anciennes sauvegardes dès qu'une nouvelle a réussi.
 
-La page affiche la dernière réussite, le dernier échec, la liste des sauvegardes et le bouton « Sauvegarder maintenant ». La sauvegarde s'exécute en arrière-plan : actualisez la page. Les administrateurs voient un bandeau tant que rien n'est configuré, après un échec, ou quand la dernière réussite est plus ancienne que la fréquence plus un jour. Un échec leur envoie aussi une notification et, si l'instance envoie des e-mails, un e-mail. La [restauration](../installation/sauvegardes.md) se fait en ligne de commande.
+La page affiche, par emplacement, la dernière réussite, le dernier échec et la liste des sauvegardes, ainsi que le bouton « Sauvegarder maintenant ». La sauvegarde s'exécute en arrière-plan : actualisez la page. Les administrateurs voient un bandeau tant que rien n'est configuré, après un échec, ou quand la dernière réussite est plus ancienne que la fréquence plus un jour. Un échec leur envoie aussi une notification et, si l'instance envoie des e-mails, un e-mail. La [restauration](../installation/sauvegardes.md) se fait en ligne de commande.

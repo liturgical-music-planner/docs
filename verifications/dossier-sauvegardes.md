@@ -4,7 +4,7 @@ Gravité : erreur.
 
 ## Ce que cela signifie
 
-L'application ne peut pas écrire dans `/sauvegardes` : la destination locale ne fonctionne pas.
+L'application ne peut pas écrire dans `/sauvegardes` : l'emplacement « Dossier du serveur » ne fonctionne pas.
 
 ## Comment corriger
 
