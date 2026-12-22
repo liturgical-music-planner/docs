@@ -1,0 +1,17 @@
+{% extends "!layout.html" %}
+
+{% block extrahead %}
+{{ super() }}
+{% if not courante.recommandee %}<meta name="robots" content="noindex">{% endif %}
+{% endblock %}
+
+{% block document %}
+{% if not courante.recommandee %}
+<div class="admonition warning">
+  <p class="admonition-title">Autre version</p>
+  <p>Vous lisez la documentation d'une autre version ({{ courante.version }}, {{ courante.etat }}).
+    <a href="{{ pathto('../actuelle/index.html', 1) }}">Voir la version recommandée</a>.</p>
+</div>
+{% endif %}
+{{ super() }}
+{% endblock %}

@@ -1,0 +1,15 @@
+<div class="rst-versions" data-toggle="rst-versions" role="navigation" aria-label="Versions">
+  <button type="button" class="rst-current-version" data-toggle="rst-current-version" style="width: 100%; border: 0">
+    <span class="fa fa-book"> Versions</span>
+    {{ courante.version }} ({{ courante.etat }})
+    <span class="fa fa-caret-down"></span>
+  </button>
+  <div class="rst-other-versions">
+    <dl>
+      <dt>Versions</dt>
+      {% for v in versions %}
+      <dd><a href="{{ pathto('../' ~ v.version ~ '/index.html', 1) }}">{{ v.version }} ({{ v.etat }}{% if v.recommandee %}, recommandée{% endif %})</a></dd>
+      {% endfor %}
+    </dl>
+  </div>
+</div>
