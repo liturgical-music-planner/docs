@@ -23,14 +23,15 @@ Dans Réglages › Sauvegardes (administrateurs), bouton « Configurer les sauve
 | pCloud | la région du compte, le dossier, votre e-mail et votre mot de passe |
 | Stockage compatible S3 | l'adresse du service, la région, le nom de l'espace (il doit exister), le dossier, la clé d'accès et la clé secrète |
 | Dropbox | la clé de [votre propre application Dropbox](#dropbox), le dossier, puis le code affiché par Dropbox |
+| Google Drive | l'ID client et le code secret de [votre propre application Google](#google-drive), le dossier, puis connectez-vous sur la page de Google : le retour est automatique |
 
 Vous pouvez en ajouter un de chaque sorte : chaque sauvegarde est envoyée à tous. La fréquence est commune, la durée de conservation (0 : tout garder) se règle par emplacement. Un échec sur l'un n'empêche pas les autres.
 
-Avec Nextcloud et Dropbox, aucun mot de passe de ces services n'est saisi dans l'application.
+Avec Nextcloud, Dropbox et Google Drive, aucun mot de passe de ces services n'est saisi dans l'application.
 
 ## Dossier des sauvegardes
 
-Pour Nextcloud, kDrive, pCloud, S3 et Dropbox, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
+Pour Nextcloud, kDrive, pCloud, S3, Dropbox et Google Drive, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
 
 Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes, l'application vous demande de cocher une case avant d'enregistrer.
 
@@ -85,6 +86,44 @@ Les fichiers effacés restent un temps dans les fichiers supprimés de Dropbox, 
 
 Si l'accès est refusé plus tard, modifiez l'emplacement et cochez « Me connecter de nouveau à Dropbox ». Retirer l'emplacement retire aussi l'accès ; l'application Dropbox et les sauvegardes restent, à effacer vous-même sur dropbox.com si vous n'en voulez plus.
 
+## Google Drive
+
+Chaque établissement crée sa propre application Google : c'est gratuit, et elle ne voit que les fichiers qu'elle a créés, pas le reste de votre Google Drive. Comptez une quinzaine de minutes, une seule fois. Les libellés ci-dessous sont ceux de la console en anglais ; ils peuvent changer.
+
+Google exige que l'adresse de votre installation (`URL_PUBLIQUE`) soit en https avec un vrai nom de domaine : une adresse IP ou un nom interne est refusé.
+
+### Créer l'application Google
+
+1. Dans Réglages › Sauvegardes, choisissez « Google Drive » et gardez la page ouverte : elle affiche l'adresse de retour à copier à l'étape 6. Elle ressemble à `https://musique.exemple.org/settings/backups/google/return/`.
+2. Ouvrez [console.cloud.google.com](https://console.cloud.google.com/) et créez un projet (« New project »), réservé à cette installation.
+3. Ouvrez « APIs & Services » › « Library », cherchez « Google Drive API » et cliquez sur « Enable ».
+4. Ouvrez « Google Auth Platform » (ou « OAuth consent screen ») et cliquez sur « Get started » : un nom d'application, votre e-mail, puis « External ». Avec un compte Google Workspace de votre établissement, « Internal » convient aussi. Si Google propose « Personal », ce choix est définitif et ne marche qu'avec le compte Google qui crée le projet. Dans ces deux cas, l'étape 5 est inutile.
+5. Dans « Audience », cliquez sur « Publish app » pour passer « In production ». En mode « Testing », la connexion expire après 7 jours et les sauvegardes s'arrêtent.
+6. Dans « Clients », cliquez sur « Create client », type « Web application ». Sous « Authorized redirect URIs », ajoutez l'adresse de retour, copiée à l'identique. Validez.
+7. Copiez l'ID client (« Client ID ») et le code secret (« Client secret »). Google peut n'afficher le code secret qu'une fois.
+
+L'application ne demande que l'autorisation `drive.file`, que Google classe comme non sensible.
+
+### Connecter
+
+1. Sur la page restée ouverte, collez l'ID client et le code secret, choisissez le dossier, saisissez votre mot de passe de connexion à l'application, puis « Continuer ».
+2. Cliquez sur « Se connecter avec Google », choisissez le compte qui recevra les sauvegardes et acceptez l'accès. Google peut avertir que l'application n'est pas vérifiée : c'est la vôtre, vous pouvez continuer.
+3. Vous revenez automatiquement dans l'application, qui fait l'essai et enregistre.
+
+| Message de Google | Que faire |
+| --- | --- |
+| `redirect_uri_mismatch` | l'adresse de retour déclarée à l'étape 6 diffère : copiez-la de nouveau, puis attendez quelques minutes |
+| `access_denied` | l'application est restée en « Testing » : reprenez l'étape 5 |
+| `org_internal` | l'application est « Internal » et ce compte n'est pas de votre établissement : changez de compte ou choisissez « External » |
+
+Vérifiez la place libre du compte Google : elle est partagée avec Gmail et Google Photos.
+
+Si l'accès est refusé plus tard, modifiez l'emplacement et cochez « Me connecter de nouveau à Google ». Google retire aussi l'accès s'il n'a pas servi pendant six mois : gardez une fréquence plus courte.
+
+Retirer l'emplacement retire l'accès de tout le projet Google à ce compte. Une autre installation qui utiliserait le même projet et le même compte serait donc coupée : créez un projet par installation. Les sauvegardes restent dans Google Drive, à effacer vous-même si vous n'en voulez plus.
+
+Conservez le projet Google : une autre application Google ne verrait pas les sauvegardes déjà faites. Vous pourriez toujours les télécharger depuis drive.google.com et les restaurer comme un fichier.
+
 ## Changement de phrase secrète
 
 Après un changement de phrase, les anciennes sauvegardes de chaque emplacement sont effacées dès qu'il en a reçu une nouvelle.
@@ -126,7 +165,7 @@ La restauration remplace toute la base et tous les fichiers. Elle demande de tap
 
 1. Arrêtez l'application, en laissant la base démarrée : `docker compose stop app`
 2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
-3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud`, `s3` ou `dropbox`.
+3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud`, `s3`, `dropbox` ou `google`.
 4. Relancez : `docker compose up -d`
 5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
@@ -141,7 +180,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud et Dropbox, ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud, Dropbox et Google Drive (avec son code secret), ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 
@@ -158,7 +197,7 @@ Puis [reprenez les envois](#reprendre-les-envois).
 
 Une copie restaurée reprend les emplacements de la vraie instance. Comme les [envois sont suspendus](#reprendre-les-envois), elle ne peut ni y écrire ni y effacer de sauvegarde. Ne cliquez pas sur « Reprendre les envois » : ouvrez Réglages › Sauvegardes et retirez chaque emplacement.
 
-Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud ou Dropbox ne révoque pas l'accès de la vraie instance.
+Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud, Dropbox ou Google Drive ne révoque pas l'accès de la vraie instance.
 
 ```{warning}
 Enregistrer la modification d'un emplacement y écrit puis efface un petit fichier, même quand les envois sont suspendus. Sur une copie, retirez l'emplacement plutôt que de le modifier.
