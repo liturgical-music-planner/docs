@@ -17,6 +17,7 @@ csp
 proxys
 smtp
 smtp-mot-de-passe
+smtp-env
 expediteur
 copie-debug
 double-auth-facultative
