@@ -1,6 +1,6 @@
 # Effacement automatique des données non activé
 
-Gravité : information.
+Gravité : avertissement.
 
 ## Ce que cela signifie
 

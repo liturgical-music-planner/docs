@@ -12,7 +12,6 @@ url-locale
 http
 hote-different
 proxy-https
-hsts
 csp
 proxys
 smtp

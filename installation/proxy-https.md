@@ -20,7 +20,7 @@ Le [générateur](https://setup.liturgicalmusicplanner.org/) ajoute `HSTS=315360
 
 ## HSTS avec votre propre proxy
 
-HSTS est désactivé par défaut. Une fois le HTTPS stable, activez-le [dans `.env`](../verifications/hsts.md) ou sur votre proxy.
+HSTS est désactivé par défaut. Une fois le HTTPS stable, activez-le [dans `.env`](configuration.md) ou sur votre proxy.
 
 ## Votre propre proxy
 
