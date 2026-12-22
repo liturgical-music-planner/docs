@@ -33,7 +33,11 @@ Avec Nextcloud, Dropbox et Google Drive, aucun mot de passe de ces services n'es
 
 Pour Nextcloud, kDrive, pCloud, S3, Dropbox et Google Drive, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
 
-Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes, l'application vous demande de cocher une case avant d'enregistrer.
+Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes ou sert à une autre installation, l'application vous demande de cocher une case avant d'enregistrer. Après une réinstallation, cochez-la si le dossier est bien le vôtre.
+
+Pour se signaler, chaque installation laisse dans son dossier en ligne un petit fichier `lmp-instance-….txt`. Gardez-le. Un emplacement configuré avant cette version le reçoit quand vous l'enregistrez de nouveau.
+
+Pendant une sauvegarde, un emplacement déjà configuré ne peut être ni modifié ni retiré : attendez qu'elle se termine.
 
 ## kDrive (Infomaniak)
 
@@ -197,10 +201,10 @@ Puis [reprenez les envois](#reprendre-les-envois).
 
 Une copie restaurée reprend les emplacements de la vraie instance. Comme les [envois sont suspendus](#reprendre-les-envois), elle ne peut ni y écrire ni y effacer de sauvegarde. Ne cliquez pas sur « Reprendre les envois » : ouvrez Réglages › Sauvegardes et retirez chaque emplacement.
 
-Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud, Dropbox ou Google Drive ne révoque pas l'accès de la vraie instance.
+Retirer ou reconnecter Nextcloud, Dropbox ou Google Drive ne révoque pas l'accès de la vraie instance, même après « Reprendre les envois ». Sur la vraie instance restaurée, l'ancien accès n'est donc pas révoqué non plus : l'application indique comment le retirer vous-même.
 
 ```{warning}
-Enregistrer la modification d'un emplacement y écrit puis efface un petit fichier, même quand les envois sont suspendus. Sur une copie, retirez l'emplacement plutôt que de le modifier.
+Enregistrer la modification d'un emplacement y écrit de petits fichiers, même quand les envois sont suspendus. Sur une copie, retirez l'emplacement plutôt que de le modifier.
 ```
 
 Donnez aussi à la copie son propre dossier de sauvegardes (`DOSSIER_HOTE_SAUVEGARDES`) si elle est sur le même serveur.
