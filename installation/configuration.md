@@ -10,7 +10,7 @@ Le fichier `.env`, à côté de `compose.yaml`, contient les réglages nécessai
 | `BASE_MDP` | aucun (obligatoire) | mot de passe de la base, 16 caractères au moins |
 | `URL_PUBLIQUE` | `http://localhost:8000` | adresse du site, utilisée dans les e-mails et les QR codes ; seul son domaine est accepté |
 
-Conservez `CLE_SECRETE` avec les sauvegardes. Elle chiffre les secrets de double authentification, ainsi que le mot de passe du serveur d'e-mails, les accès aux emplacements de sauvegarde et la phrase secrète des sauvegardes enregistrés dans les réglages. Si elle est perdue ou changée, tous les utilisateurs sont déconnectés et ces secrets sont à ressaisir.
+Gardez une copie de `CLE_SECRETE` en lieu sûr, séparément des sauvegardes : elles ne la contiennent pas, et elle est utile pour [restaurer sur un serveur neuf](sauvegardes.md#sur-un-serveur-neuf). Elle chiffre les secrets de double authentification, ainsi que le mot de passe du serveur d'e-mails, les accès aux emplacements de sauvegarde et la phrase secrète des sauvegardes enregistrés dans les réglages. Si elle est perdue ou changée, tous les utilisateurs sont déconnectés et ces secrets sont à ressaisir.
 
 ## Sauvegardes
 
