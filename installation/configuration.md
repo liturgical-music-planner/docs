@@ -46,7 +46,7 @@ Laissez `ECOUTE` sur `127.0.0.1`. Avec une autre adresse, le port de l'applicati
 
 ## Variables reprises de la 0.1
 
-`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` et `FUSEAU` sont copiées en base une seule fois, à la [mise à jour](mise-a-jour.md) ou à l'installation, puis ignorées. Le serveur d'e-mails se règle dans Réglages › Serveur d'e-mails, le fuseau dans Réglages › Général. `compose.yaml` transmet encore ces variables pendant la 0.2.0.
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` et `FUSEAU` sont copiées en base une seule fois, au premier démarrage, puis ignorées. Le générateur ne demande ni le serveur d'e-mails ni le fuseau horaire. Si votre `.env` contient déjà ces variables, elles sont reprises lors de la [mise à jour](mise-a-jour.md). Le serveur d'e-mails se règle dans Réglages › Serveur d'e-mails, le fuseau dans Réglages › Général. `compose.yaml` transmet encore ces variables pendant la 0.2.0.
 
 ## Saisie des valeurs
 

@@ -12,4 +12,5 @@ configuration
 proxy-https
 mise-a-jour
 sauvegardes
+commandes
 ```

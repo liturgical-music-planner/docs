@@ -8,10 +8,7 @@ Ouvrez le [générateur](https://setup.liturgicalmusicplanner.org/). Les fichier
 | --- | --- |
 | Adresse publique | adresse du site, sans chemin, par exemple `https://lmp.exemple.org` |
 | HTTPS automatique | active le proxy fourni ; l'adresse doit commencer par `https://`, sans port |
-| E-mails | facultatif : Serveur SMTP, Port, Identifiant, Mot de passe, Adresse d'expéditeur ; repris au premier démarrage, modifiables ensuite dans Réglages |
 | Écoute de l'application (Réglages avancés) | `adresse:port` sur le serveur, `127.0.0.1:8000` par défaut |
-| Fuseau horaire (Réglages avancés) | proposé d'après le navigateur ; modifiable ensuite dans Réglages |
-
 Cliquez sur « Générer les fichiers », puis téléchargez `compose.yaml` et `.env` et placez-les dans un même dossier. Si le navigateur a renommé `.env`, redonnez-lui ce nom.
 
 `.env` contient le mot de passe de la base (`BASE_MDP`) et la clé secrète (`CLE_SECRETE`), tirés au hasard. Conservez-en une copie en lieu sûr. Sur une instance existante, ne remplacez jamais ces deux valeurs.
@@ -38,18 +35,10 @@ docker compose logs app
 
 1. compte administrateur, qui dispose de tous les droits ;
 2. nom de l'organisation et fuseau horaire ;
-3. serveur d'e-mails, facultatif ;
+3. serveur d'e-mails, facultatif. « Tester la connexion » et « Envoyer un essai » vérifient la saisie, comme dans Réglages › Serveur d'e-mails ;
 4. fin.
 
 Après la création du compte, l'assistant répond 404 à toute autre personne. Si vous l'interrompez, terminez les réglages dans le menu Réglages.
-
-Le premier compte peut aussi être créé en ligne de commande :
-
-```
-docker compose exec app python manage.py create_admin votre@email
-```
-
-La commande affiche un lien, valable 3 jours, pour choisir le mot de passe. Le compte créé est administrateur. Les options `--first-name` et `--last-name` sont facultatives.
 
 ## 4. Vérifier
 
@@ -57,8 +46,4 @@ Connectez-vous et ouvrez Réglages › Vue d'ensemble. Chaque avertissement a sa
 
 ## Plus aucun administrateur joignable
 
-Lancez `create_admin` avec l'adresse voulue. Un compte existant devient administrateur et est réactivé, une adresse inconnue crée le compte. Si la personne a perdu son second facteur, ajoutez `--remove-two-factor`. L'opération est inscrite au journal. L'assistant d'installation ne se rouvre pas.
-
-```{note}
-L'accès au serveur donne tous les droits sur l'application. Réservez-le à des personnes de confiance.
-```
+En secours, la commande [`create_admin`](commandes.md#create-admin), lancée sur le serveur, rend un compte administrateur ou en crée un.
