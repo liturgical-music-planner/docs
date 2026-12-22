@@ -22,14 +22,15 @@ Dans Réglages › Sauvegardes (administrateurs), bouton « Configurer les sauve
 | kDrive (Infomaniak) | le numéro du kDrive, le dossier, votre e-mail et un mot de passe d'application |
 | pCloud | la région du compte, le dossier, votre e-mail et votre mot de passe |
 | Stockage compatible S3 | l'adresse du service, la région, le nom de l'espace (il doit exister), le dossier, la clé d'accès et la clé secrète |
+| Dropbox | la clé de [votre propre application Dropbox](#dropbox), le dossier, puis le code affiché par Dropbox |
 
 Vous pouvez en ajouter un de chaque sorte : chaque sauvegarde est envoyée à tous. La fréquence est commune, la durée de conservation (0 : tout garder) se règle par emplacement. Un échec sur l'un n'empêche pas les autres.
 
-Avec Nextcloud, aucun mot de passe Nextcloud n'est saisi dans l'application.
+Avec Nextcloud et Dropbox, aucun mot de passe de ces services n'est saisi dans l'application.
 
 ## Dossier des sauvegardes
 
-Pour Nextcloud, kDrive, pCloud et S3, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
+Pour Nextcloud, kDrive, pCloud, S3 et Dropbox, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
 
 Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes, l'application vous demande de cocher une case avant d'enregistrer.
 
@@ -58,6 +59,31 @@ Pour OVHcloud, Scaleway et les autres fournisseurs compatibles S3.
 4. Dans Réglages › Sauvegardes, ajoutez « Stockage compatible S3 » et remplissez les champs.
 
 Si l'essai échoue, le message dit quoi corriger. La clé secrète est enregistrée chiffrée et n'est plus jamais affichée.
+
+## Dropbox
+
+Chaque établissement crée sa propre application Dropbox : c'est gratuit, et elle n'a accès qu'à un dossier réservé, pas au reste de votre Dropbox. Les écrans de Dropbox sont en anglais et leurs libellés peuvent changer.
+
+### Créer l'application Dropbox
+
+1. Connectez-vous au compte Dropbox qui recevra les sauvegardes, puis ouvrez [dropbox.com/developers/apps](https://www.dropbox.com/developers/apps) et cliquez sur « Create app ».
+2. Choisissez « Scoped access », puis « App folder » (et non « Full Dropbox »).
+3. Donnez un nom à l'application. Il doit être unique chez Dropbox ; ce sera aussi le nom du dossier créé dans « Applications » (« Apps »). Validez avec « Create app ».
+4. Dans l'onglet « Permissions », cochez `files.metadata.read`, `files.content.read` et `files.content.write`, puis cliquez sur « Submit ». Faites-le avant de connecter l'application : une autorisation cochée plus tard oblige à se connecter de nouveau.
+5. Dans l'onglet « Settings », vérifiez que « Allow public clients (Implicit Grant & PKCE) » est réglé sur « Allow ».
+6. Dans le même onglet, copiez « App key ». N'utilisez pas « App secret ». Laissez « Redirect URIs » vide et l'application en mode « Development ».
+
+### Connecter
+
+1. Dans Réglages › Sauvegardes, ajoutez « Dropbox » : collez la clé d'application, choisissez le dossier, saisissez votre mot de passe de connexion à l'application, puis « Continuer ».
+2. Cliquez sur « Ouvrir Dropbox », connectez-vous au même compte et autorisez l'application.
+3. Copiez le code affiché par Dropbox, revenez sur la page des réglages, collez-le et cliquez sur « Valider le code ».
+
+Les sauvegardes arrivent dans `Applications/nom de votre application/lmp-backup`. Vérifiez la place libre de votre compte Dropbox.
+
+Les fichiers effacés restent un temps dans les fichiers supprimés de Dropbox, selon votre offre.
+
+Si l'accès est refusé plus tard, modifiez l'emplacement et cochez « Me connecter de nouveau à Dropbox ». Retirer l'emplacement retire aussi l'accès ; l'application Dropbox et les sauvegardes restent, à effacer vous-même sur dropbox.com si vous n'en voulez plus.
 
 ## Changement de phrase secrète
 
@@ -100,7 +126,7 @@ La restauration remplace toute la base et tous les fichiers. Elle demande de tap
 
 1. Arrêtez l'application, en laissant la base démarrée : `docker compose stop app`
 2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
-3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud` ou `s3`.
+3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud`, `s3` ou `dropbox`.
 4. Relancez : `docker compose up -d`
 5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
@@ -115,7 +141,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud et Dropbox, ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 
@@ -132,7 +158,7 @@ Puis [reprenez les envois](#reprendre-les-envois).
 
 Une copie restaurée reprend les emplacements de la vraie instance. Comme les [envois sont suspendus](#reprendre-les-envois), elle ne peut ni y écrire ni y effacer de sauvegarde. Ne cliquez pas sur « Reprendre les envois » : ouvrez Réglages › Sauvegardes et retirez chaque emplacement.
 
-Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud ne révoque pas l'accès de la vraie instance.
+Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud ou Dropbox ne révoque pas l'accès de la vraie instance.
 
 ```{warning}
 Enregistrer la modification d'un emplacement y écrit puis efface un petit fichier, même quand les envois sont suspendus. Sur une copie, retirez l'emplacement plutôt que de le modifier.
