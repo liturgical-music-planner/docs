@@ -46,4 +46,4 @@ Connectez-vous et ouvrez Réglages › Vue d'ensemble. Chaque avertissement a sa
 
 ## Plus aucun administrateur joignable
 
-En secours, la commande [`create_admin`](commandes.md#create-admin), lancée sur le serveur, rend un compte administrateur ou en crée un.
+En secours, la commande [`create_admin`](commandes.md#create_admin), lancée sur le serveur, rend un compte administrateur ou en crée un.
