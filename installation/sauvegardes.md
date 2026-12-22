@@ -21,6 +21,7 @@ Dans Réglages › Sauvegardes (administrateurs), bouton « Configurer les sauve
 | WebDAV | l'adresse du dossier (il doit exister), l'identifiant et le mot de passe |
 | kDrive (Infomaniak) | le numéro du kDrive, le dossier, votre e-mail et un mot de passe d'application |
 | pCloud | la région du compte, le dossier, votre e-mail et votre mot de passe |
+| Stockage compatible S3 | l'adresse du service, la région, le nom de l'espace (il doit exister), le dossier, la clé d'accès et la clé secrète |
 
 Vous pouvez en ajouter un de chaque sorte : chaque sauvegarde est envoyée à tous. La fréquence est commune, la durée de conservation (0 : tout garder) se règle par emplacement. Un échec sur l'un n'empêche pas les autres.
 
@@ -28,7 +29,7 @@ Avec Nextcloud, aucun mot de passe Nextcloud n'est saisi dans l'application.
 
 ## Dossier des sauvegardes
 
-Pour Nextcloud, kDrive et pCloud, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
+Pour Nextcloud, kDrive, pCloud et S3, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
 
 Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes, l'application vous demande de cocher une case avant d'enregistrer.
 
@@ -46,6 +47,19 @@ Une offre pCloud payante peut être nécessaire (non confirmé).
 
 1. Dans Réglages › Sauvegardes, ajoutez « pCloud ».
 2. Choisissez la région de votre compte (Europe ou États-Unis), puis le dossier, votre e-mail et votre mot de passe pCloud.
+
+## Stockage compatible S3
+
+Pour OVHcloud, Scaleway et les autres fournisseurs compatibles S3.
+
+1. Chez le fournisseur, créez un espace (« bucket ») privé, réservé aux sauvegardes. N'activez ni la conservation des versions ni le verrouillage des fichiers : les anciennes sauvegardes ne seraient pas vraiment effacées.
+2. Créez une clé d'accès et sa clé secrète, avec le droit de lister, lire, écrire et effacer dans cet espace. Notez la clé secrète : elle n'est souvent affichée qu'une fois.
+3. Relevez l'adresse du service (« endpoint ») sans le nom de l'espace, et la région. Par exemple `https://s3.gra.io.cloud.ovh.net` et `gra`, ou `https://s3.fr-par.scw.cloud` et `fr-par`.
+4. Dans Réglages › Sauvegardes, ajoutez « Stockage compatible S3 » et remplissez les champs.
+
+Si l'essai échoue, le message dit quoi corriger. La clé secrète est enregistrée chiffrée et n'est plus jamais affichée.
+
+## Changement de phrase secrète
 
 Après un changement de phrase, les anciennes sauvegardes de chaque emplacement sont effacées dès qu'il en a reçu une nouvelle.
 
@@ -86,7 +100,7 @@ La restauration remplace toute la base et tous les fichiers. Elle demande de tap
 
 1. Arrêtez l'application, en laissant la base démarrée : `docker compose stop app`
 2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
-3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive` ou `pcloud`.
+3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive`, `pcloud` ou `s3`.
 4. Relancez : `docker compose up -d`
 5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
@@ -101,7 +115,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe ou la clé secrète des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 

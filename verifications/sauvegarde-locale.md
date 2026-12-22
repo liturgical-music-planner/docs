@@ -8,4 +8,4 @@ Les sauvegardes restent dans un dossier du serveur : elles ne protègent pas d'u
 
 ## Comment corriger
 
-Ajoutez un emplacement Nextcloud ou WebDAV dans Réglages › Sauvegardes, ou copiez régulièrement le dossier ailleurs : `docker compose cp app:/sauvegardes ./copie`. Dans ce second cas, le message reste affiché.
+Ajoutez un emplacement sur un autre serveur dans Réglages › Sauvegardes, ou copiez régulièrement le dossier ailleurs : `docker compose cp app:/sauvegardes ./copie`. Dans ce second cas, le message reste affiché.
