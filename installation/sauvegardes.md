@@ -18,11 +18,34 @@ Dans Réglages › Sauvegardes (administrateurs), bouton « Configurer les sauve
 | --- | --- |
 | Dossier du serveur | la durée de conservation seulement |
 | Nextcloud | l'adresse de votre Nextcloud, puis connectez-vous sur sa page et revenez cliquer sur « J'ai autorisé, vérifier » |
-| WebDAV | l'adresse du dossier, l'identifiant et le mot de passe |
+| WebDAV | l'adresse du dossier (il doit exister), l'identifiant et le mot de passe |
+| kDrive (Infomaniak) | le numéro du kDrive, le dossier, votre e-mail et un mot de passe d'application |
+| pCloud | la région du compte, le dossier, votre e-mail et votre mot de passe |
 
 Vous pouvez en ajouter un de chaque sorte : chaque sauvegarde est envoyée à tous. La fréquence est commune, la durée de conservation (0 : tout garder) se règle par emplacement. Un échec sur l'un n'empêche pas les autres.
 
-Avec Nextcloud, aucun mot de passe n'est saisi dans l'application. Les sauvegardes vont dans le dossier `musique-liturgique-<domaine>`, où `<domaine>` est celui de votre site, suivi du port s'il y en a un (`exemple.org-8443`).
+Avec Nextcloud, aucun mot de passe Nextcloud n'est saisi dans l'application.
+
+## Dossier des sauvegardes
+
+Pour Nextcloud, kDrive et pCloud, le dossier proposé est `lmp-backup`. Vous pouvez en choisir un autre, sous-dossiers compris (`musique/sauvegardes`) ; il est créé s'il manque. Un emplacement déjà configuré garde son dossier.
+
+Donnez un dossier différent à chaque installation : deux installations dans le même dossier effacent les sauvegardes l'une de l'autre. Si le dossier choisi contient déjà des sauvegardes, l'application vous demande de cocher une case avant d'enregistrer.
+
+## kDrive (Infomaniak)
+
+Une offre kDrive payante peut être nécessaire (non confirmé).
+
+1. Dans votre compte Infomaniak, créez un mot de passe d'application (rubrique de sécurité du compte).
+2. Ouvrez kDrive dans le navigateur et notez le numéro qui suit `/drive/` dans la barre d'adresse.
+3. Dans Réglages › Sauvegardes, ajoutez « kDrive (Infomaniak) » : numéro, dossier, e-mail, mot de passe d'application.
+
+## pCloud
+
+Une offre pCloud payante peut être nécessaire (non confirmé).
+
+1. Dans Réglages › Sauvegardes, ajoutez « pCloud ».
+2. Choisissez la région de votre compte (Europe ou États-Unis), puis le dossier, votre e-mail et votre mot de passe pCloud.
 
 Après un changement de phrase, les anciennes sauvegardes de chaque emplacement sont effacées dès qu'il en a reçu une nouvelle.
 
@@ -43,7 +66,7 @@ docker compose up -d
 
 Sur une instance existante, les sauvegardes déjà faites restent dans le volume : copiez-les avant avec `docker compose cp app:/sauvegardes ./copie`.
 
-Ce dossier ne protège pas d'une panne du serveur. Copiez son contenu ailleurs ou ajoutez un emplacement Nextcloud ou WebDAV.
+Ce dossier ne protège pas d'une panne du serveur. Copiez son contenu ailleurs ou ajoutez un emplacement sur un autre serveur.
 
 ## Quand elles partent
 
@@ -63,7 +86,7 @@ La restauration remplace toute la base et tous les fichiers. Elle demande de tap
 
 1. Arrêtez l'application, en laissant la base démarrée : `docker compose stop app`
 2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
-3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud` ou `webdav`.
+3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud`, `webdav`, `kdrive` ou `pcloud`.
 4. Relancez : `docker compose up -d`
 5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
@@ -78,7 +101,7 @@ Les emplacements et la phrase secrète redeviennent ceux de la date de la sauveg
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe WebDAV, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe des autres stockages en ligne, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 
