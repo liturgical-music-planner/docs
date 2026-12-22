@@ -16,6 +16,7 @@ hsts
 csp
 proxys
 smtp
+smtp-mot-de-passe
 expediteur
 copie-debug
 double-auth-facultative

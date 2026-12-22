@@ -12,6 +12,14 @@ docker compose up -d
 
 La base de données est migrée au démarrage. Vérifiez ensuite Réglages › Vue d'ensemble.
 
+## Passer de la 0.1 à la 0.2.0
+
+À l'étape 3, remplacez tout le fichier `compose.yaml` par celui de la 0.2.0, et pas seulement le numéro de version. Gardez votre fichier `.env` : ne le remplacez pas par un fichier généré. Si vous avez modifié `compose.yaml`, reportez vos modifications.
+
+- Les variables `SMTP_*` et `FUSEAU` sont copiées en base au premier démarrage, puis ignorées. Vérifiez ensuite Réglages › Serveur d'e-mails et Réglages › Général.
+- Seul le domaine de `URL_PUBLIQUE` est [accepté](configuration.md#domaine-accepté). Une connexion par `localhost`, par l'adresse IP ou par un autre nom donne une erreur 400. Avant la mise à jour, vérifiez `URL_PUBLIQUE`, `DOMAINE` avec le proxy fourni, ou la [transmission de l'en-tête `Host`](proxy-https.md#votre-propre-proxy) par votre proxy.
+- Le service `app` a un contrôle de santé, visible avec `docker compose ps`.
+
 ## Revenir à la version précédente
 
 Remettre l'ancien numéro ne suffit pas, la structure de la base a pu changer. Il faut aussi restaurer la sauvegarde de l'étape 2 ; les données saisies depuis sont perdues. Remettez l'ancien numéro dans `compose.yaml`, puis :

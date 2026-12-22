@@ -12,6 +12,8 @@ COMPOSE_PROFILES=https
 DOMAINE=lmp.exemple.org
 ```
 
+`DOMAINE` doit être le domaine de `URL_PUBLIQUE`, sinon l'application répond par une erreur 400.
+
 Lancez `docker compose up -d`. Le certificat est obtenu et renouvelé automatiquement, les ports 80 et 443 devant être ouverts sur Internet. Pendant un redémarrage de l'application, le proxy affiche une page « Indisponible » qui se recharge seule.
 
 Le [générateur](https://setup.liturgicalmusicplanner.org/) ajoute `HSTS=31536000`. Les navigateurs qui ont reçu cet en-tête n'utiliseront que le HTTPS pendant un an, sans retour possible.
@@ -24,7 +26,7 @@ HSTS est désactivé par défaut. Une fois le HTTPS stable, activez-le [dans `.e
 
 Laissez `COMPOSE_PROFILES` vide et indiquez l'adresse en https dans `URL_PUBLIQUE`. Le proxy doit :
 
-- transmettre l'en-tête `Host` ;
+- transmettre l'en-tête `Host` avec le domaine de `URL_PUBLIQUE`, sinon l'application répond par une erreur 400 ;
 - remplacer l'en-tête `X-Forwarded-Proto` (ne pas reprendre celui du visiteur) ;
 - ajouter l'adresse du visiteur à `X-Forwarded-For` ;
 - accepter de gros envois (un PDF peut peser 500 Mo par défaut, 1 000 Mo au plus, et plusieurs peuvent être déposés d'un coup).

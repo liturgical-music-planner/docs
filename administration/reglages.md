@@ -1,11 +1,11 @@
 # Réglages de l'instance
 
-La page **Réglages** est divisée en rubriques, chacune soumise à un droit : on peut confier « Identité » à quelqu'un sans lui ouvrir le reste. « Général », « E-mails » et « Données personnelles » partagent le même droit. Les administrateurs ont en plus « Vue d'ensemble » et « Sauvegardes ».
+La page **Réglages** est divisée en rubriques, chacune soumise à un droit : on peut confier « Identité » à quelqu'un sans lui ouvrir le reste. « Général », « E-mails » et « Données personnelles » partagent le même droit. Les administrateurs ont en plus « Vue d'ensemble », « Serveur d'e-mails » et « Sauvegardes ».
 
 | Rubrique | Contenu |
 |---|---|
 | Identité | Nom, nom du service, logo, haut du menu, haut de la page de connexion (distinct si besoin), couleurs. |
-| Général | Ordre des personnes (nom ou prénom), début de semaine des nouveaux comptes, « Écrire à », double authentification obligatoire, copie de débogage, actions qui demandent confirmation, niveau du journal et durée de conservation de chaque niveau. |
+| Général | Fuseau horaire, ordre des personnes (nom ou prénom), début de semaine des nouveaux comptes, « Écrire à », double authentification obligatoire, copie de débogage, actions qui demandent confirmation, niveau du journal et durée de conservation de chaque niveau. |
 | Planning | Mode d'affectation, plusieurs postes par personne, règles de charge, délais d'urgence et rappels, durée des liens des extérieurs (90 jours par défaut). |
 | Répertoire | Conservation de la dernière partition d'un chant déjà chanté, taille maximale d'un PDF (500 Mo par défaut, 1 000 au plus), format de la feuille de chants (A4 paysage plié en livret par défaut, A4 ou A5 portrait), import des références des lectures, avertissement de l'équipe quand un programme repasse en brouillon, contenu de la page de garde. |
 | Orgues | Réservation directe ou à valider (réglée à part pour les utilisateurs et les extérieurs), chevauchements, temps pris avant et après un office (20 et 0 minutes par défaut), délai des rappels d'entretien (30 jours). |
@@ -19,6 +19,8 @@ Le logo est une image PNG, JPEG ou WebP de 1 Mo au plus, visible dès la page de
 Le champ « Nom / service » s'affiche au-dessus du nom de l'organisation (« Service // Organisation ») dans le menu, les e-mails et les PDF. Il est vide par défaut.
 
 ## Général
+
+Le fuseau horaire s'applique aux heures affichées et envoyées par e-mail. Après un changement, les offices déjà saisis s'affichent décalés.
 
 Chacun peut changer son début de semaine (lundi ou dimanche) dans son profil.
 
@@ -85,6 +87,20 @@ Le HTML est contrôlé à l'enregistrement (`verifier_html`, bibliothèque stand
 - refusés : script, iframe, object, embed, form, style, link, meta, base, img (aucune image), gestionnaires `on…`, `javascript:` et `data:`, `url(` dans un style, commentaires, balise mal formée.
 
 Le contrôle est refait à chaque envoi. Si le HTML est invalide ou son rendu échoue, l'e-mail part avec la mise en page visuelle (échec noté dans les logs), puis en texte seul si celle-ci échoue aussi. L'aperçu isolé reflète le HTML libre, avec le même en-tête de sécurité. Chaque modification est inscrite au journal.
+
+## Serveur d'e-mails
+
+Réservée aux administrateurs. Sans serveur, aucun e-mail ne part.
+
+| Champ | Contenu |
+|---|---|
+| Serveur | Nom du serveur SMTP. Vide : aucun envoi. |
+| Port | 587 par défaut. 465 utilise SSL ; sur les autres ports, TLS est activé quand un identifiant est indiqué. |
+| Identifiant | Facultatif. |
+| Mot de passe | Chiffré en base, jamais réaffiché. Vide : le mot de passe enregistré est gardé. Si le serveur ou le port change, il faut le ressaisir ou l'effacer. |
+| Expéditeur | Une adresse, ou `Nom <adresse>`. Vide : l'identifiant, sinon `webmaster@localhost`. |
+
+« Tester la connexion » vérifie la connexion et l'authentification avec la saisie en cours. « Envoyer un essai » envoie un e-mail à l'adresse du compte connecté. Ces deux boutons n'enregistrent rien et partagent la limite d'essais de « Tester les envois ». Les trois actions demandent le mot de passe du compte.
 
 ## Copie de débogage
 

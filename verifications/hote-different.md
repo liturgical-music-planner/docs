@@ -4,7 +4,7 @@ Gravité : avertissement.
 
 ## Ce que cela signifie
 
-Vous consultez le site sous une autre adresse que `URL_PUBLIQUE`. Les liens des e-mails et les QR codes mènent à cette dernière.
+Vous consultez le site sous une autre adresse que `URL_PUBLIQUE`, par exemple avec un autre port. Les liens des e-mails et les QR codes mènent à cette dernière. Un autre domaine est refusé par une erreur 400.
 
 ## Comment corriger
 

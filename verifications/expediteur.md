@@ -8,4 +8,4 @@ Les e-mails partent de `webmaster@localhost` et risquent d'être refusés.
 
 ## Comment corriger
 
-Renseignez `SMTP_EXPEDITEUR` dans `.env`. Appliquez avec `docker compose up -d`.
+Renseignez le champ « Expéditeur » dans Réglages › Serveur d'e-mails.

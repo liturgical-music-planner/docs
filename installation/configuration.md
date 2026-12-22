@@ -1,6 +1,6 @@
 # Configuration
 
-L'installation se configure dans le fichier `.env`, à côté de `compose.yaml`. Appliquez les modifications avec `docker compose up -d`. Seules les variables que `compose.yaml` transmet à l'application ont un effet.
+Le fichier `.env`, à côté de `compose.yaml`, contient les réglages nécessaires au démarrage. Appliquez les modifications avec `docker compose up -d`. Seules les variables que `compose.yaml` transmet à l'application ont un effet. Les autres réglages (organisation, fuseau horaire, serveur d'e-mails, double authentification, conservation des données, sauvegardes) se font dans l'application, menu Réglages.
 
 ## Indispensables
 
@@ -8,10 +8,19 @@ L'installation se configure dans le fichier `.env`, à côté de `compose.yaml`.
 | --- | --- | --- |
 | `CLE_SECRETE` | aucun (obligatoire) | secret de l'application, 50 caractères au moins |
 | `BASE_MDP` | aucun (obligatoire) | mot de passe de la base, 16 caractères au moins |
-| `URL_PUBLIQUE` | `http://localhost:8000` | adresse du site, utilisée dans les e-mails et les QR codes ; seul ce nom d'hôte (et `localhost`) est accepté |
-| `FUSEAU` | `Europe/Paris` | fuseau horaire |
+| `URL_PUBLIQUE` | `http://localhost:8000` | adresse du site, utilisée dans les e-mails et les QR codes ; seul son domaine est accepté |
 
-Conservez `CLE_SECRETE` avec les sauvegardes. Elle chiffre les secrets de double authentification, ainsi que le mot de passe de la destination et la phrase secrète des sauvegardes enregistrés dans les réglages. Si elle est perdue ou changée, tous les utilisateurs sont déconnectés et ces secrets sont à ressaisir.
+Conservez `CLE_SECRETE` avec les sauvegardes. Elle chiffre les secrets de double authentification, ainsi que le mot de passe du serveur d'e-mails, le mot de passe de la destination et la phrase secrète des sauvegardes enregistrés dans les réglages. Si elle est perdue ou changée, tous les utilisateurs sont déconnectés et ces secrets sont à ressaisir.
+
+## Premier lancement
+
+| Variable | Défaut | Rôle |
+| --- | --- | --- |
+| `JETON_INSTALLATION` | vide | jeton demandé par l'[assistant d'installation](docker-compose.md). Vide : l'application en calcule un et l'affiche dans `docker compose logs app` |
+
+## Domaine accepté
+
+L'application ne répond qu'aux requêtes adressées au domaine de `URL_PUBLIQUE`. Tout autre nom, y compris `localhost` ou l'adresse IP du serveur, reçoit une erreur 400, sauf si `URL_PUBLIQUE` le désigne. Avec la valeur par défaut, ouvrez `http://localhost:8000` et non `http://127.0.0.1:8000`.
 
 ## Réseau et HTTPS
 
@@ -19,7 +28,7 @@ Conservez `CLE_SECRETE` avec les sauvegardes. Elle chiffre les secrets de double
 | --- | --- | --- |
 | `ECOUTE` | `127.0.0.1:8000` | adresse et port d'écoute de l'application sur le serveur |
 | `COMPOSE_PROFILES` | vide | `https` : démarre le proxy HTTPS fourni |
-| `DOMAINE` | `localhost` | nom de domaine du proxy fourni |
+| `DOMAINE` | `localhost` | nom de domaine du proxy fourni, identique à celui de `URL_PUBLIQUE` |
 | `PROXYS_DE_CONFIANCE` | 1 si `URL_PUBLIQUE` est en https, sinon 0 | nombre de proxys devant l'application |
 | `HSTS` | éteint | durée en secondes pendant laquelle le navigateur n'accepte que le HTTPS |
 | `REDIRIGER_HTTPS` | éteint | `1` : l'application redirige HTTP vers HTTPS (inutile avec le proxy fourni) |
@@ -29,16 +38,10 @@ Conservez `CLE_SECRETE` avec les sauvegardes. Elle chiffre les secrets de double
 
 Laissez `ECOUTE` sur `127.0.0.1`. Avec une autre adresse, le port de l'application est joignable de l'extérieur et un visiteur peut falsifier son adresse IP. Limitez alors ce port à votre proxy avec un pare-feu ou, sans proxy, définissez `PROXYS_DE_CONFIANCE=0`.
 
-## E-mails
+## Variables reprises de la 0.1
 
-| Variable | Défaut | Rôle |
-| --- | --- | --- |
-| `SMTP_HOTE` | vide (pas d'e-mails) | serveur d'envoi |
-| `SMTP_PORT` | `587` | port ; `465` utilise SSL. Sinon, TLS est activé quand un utilisateur est indiqué |
-| `SMTP_UTILISATEUR` | vide | identifiant |
-| `SMTP_MDP` | vide | mot de passe |
-| `SMTP_EXPEDITEUR` | l'utilisateur SMTP, sinon `webmaster@localhost` | adresse d'expéditeur |
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` et `FUSEAU` sont copiées en base une seule fois, à la [mise à jour](mise-a-jour.md) ou à l'installation, puis ignorées. Le serveur d'e-mails se règle dans Réglages › Serveur d'e-mails, le fuseau dans Réglages › Général. `compose.yaml` transmet encore ces variables pendant la 0.2.0.
+
+## Saisie des valeurs
 
 Le générateur écrit les valeurs entre guillemets et échappe `\`, `"` et `$` par une barre oblique inverse. En saisie manuelle, entourez d'apostrophes toute valeur contenant `$` ou `#`.
-
-Les autres réglages (organisation, double authentification, conservation des données, sauvegardes) se font dans l'application, menu Réglages.

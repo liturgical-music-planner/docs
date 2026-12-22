@@ -4,7 +4,7 @@ Un modèle de droits est un gabarit de droits et de fonctions. Chaque compte a s
 
 ## Nom et prénom
 
-Ils sont obligatoires. Le premier administrateur, créé par `creer_responsable` (options `--prenom` et `--nom` facultatives), a des champs vides et doit les compléter à la connexion avant d'accéder au reste. Il en va de même si le nom ou le prénom vaut encore « Nom » ou « Prénom ». Seuls la déconnexion, la double authentification et le logo restent accessibles.
+Ils sont obligatoires. L'assistant d'installation les demande au premier administrateur. Un compte créé par `creer_responsable` sans les options `--prenom` et `--nom` a des champs vides et doit les compléter à la connexion avant d'accéder au reste. Il en va de même si le nom ou le prénom vaut encore « Nom » ou « Prénom ». Seuls la déconnexion, la double authentification et le logo restent accessibles.
 
 ## Administrateur
 

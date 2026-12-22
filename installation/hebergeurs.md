@@ -10,8 +10,8 @@ Ces procédures n'ont pas été testées avec LMP ; elles sont tirées de la doc
 
 - Un VPS avec Docker Compose et des volumes persistants.
 - Un nom de domaine avec un enregistrement DNS A vers le serveur, et les ports 80 et 443 ouverts.
-- Un fichier `.env` avec `BASE_MDP`, `CLE_SECRETE`, `COMPOSE_PROFILES=https`, `DOMAINE`, `URL_PUBLIQUE` et les `SMTP_*`. Le [générateur](docker-compose.md) le produit et chaque variable est décrite dans [Configuration](configuration.md).
-- Pour les e-mails, un service SMTP externe sur le port 587.
+- Un fichier `.env` avec `BASE_MDP`, `CLE_SECRETE`, `COMPOSE_PROFILES=https`, `DOMAINE` et `URL_PUBLIQUE`. Le [générateur](docker-compose.md) le produit et chaque variable est décrite dans [Configuration](configuration.md).
+- Pour les e-mails, un service SMTP externe sur le port 587, réglé dans l'application.
 
 ## Choisir
 
@@ -31,7 +31,7 @@ L'outil Docker Manager installe depuis le navigateur. La prise en charge du HTTP
 2. Ouvrez **Docker Manager > Compose**, puis « Compose manually » ou « Compose from URL ».
 3. Indiquez le contenu de `compose.yaml` et les variables du fichier `.env`, puis cliquez sur **Deploy**.
 
-La [création du premier compte](docker-compose.md) demande encore une commande, que nous n'avons pas vérifiée depuis Hostinger. L'envoi d'e-mails y est limité à 5 messages par minute.
+Le premier compte se crée avec l'[assistant d'installation](docker-compose.md). Définissez `JETON_INSTALLATION` dans les variables pour ne pas avoir à lire les journaux. L'envoi d'e-mails y est limité à 5 messages par minute.
 
 Sources (en anglais) : [premier conteneur avec Docker Manager](https://www.hostinger.com/support/12040815-how-to-deploy-your-first-container-with-hostinger-docker-manager/), [port 25 bloqué](https://www.hostinger.com/support/7854530-is-smtp-port-25-blocked-on-hostinger-vps/).
 
