@@ -77,11 +77,11 @@ Sur la page publique, si le genre et les précisions choisies (claviers, jeux, n
 
 ## Fiches des orgues
 
-Pour un **nouvel orgue**, l'import depuis l'Inventaire national est proposé en premier (saisie manuelle repliée) ; si un lien est saisi, l'enregistrement demande « Voulez-vous importer les informations de l'Inventaire ? ». Un orgue qui a servi ne peut pas être supprimé ; **archivez-le** après avoir annulé ses réservations à venir.
+Pour un **nouvel orgue**, l'import depuis l'Inventaire national est proposé en premier (saisie manuelle repliée), avec un lien vers l'Inventaire qui s'ouvre dans un nouvel onglet ; si un lien est saisi, l'enregistrement demande « Voulez-vous importer les informations de l'Inventaire ? ». Un orgue qui a servi ne peut pas être supprimé ; **archivez-le** après avoir annulé ses réservations à venir.
 
 ### Inventaire des orgues
 
-La fiche peut porter un lien vers [inventaire-des-orgues.fr](https://inventaire-des-orgues.fr/) : collez l'adresse de la page dans « Modifier ». Le bouton « Importer » remplit la composition, les caractéristiques et l'historique, et note la source et la date. Corrigez ensuite avec « Modifier ». Un nouvel import remplace ces trois textes après confirmation ; les informations absentes de l'Inventaire sont conservées. Les photos ne sont pas reprises.
+La fiche peut porter un lien vers [inventaire-des-orgues.fr](https://inventaire-des-orgues.fr/) : collez l'adresse de la page dans « Modifier ». Sur la fiche, ce lien s'ouvre dans un nouvel onglet. Le bouton « Importer » remplit la composition, les caractéristiques et l'historique, et note la source et la date. Corrigez ensuite avec « Modifier ». Un nouvel import remplace ces trois textes après confirmation ; les informations absentes de l'Inventaire sont conservées. Les photos ne sont pas reprises.
 
 ### Composition
 

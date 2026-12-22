@@ -4,13 +4,13 @@ Créez d'abord les lieux, les types d'office et les fonctions, puis les offices,
 
 ## 1. Lieux, types d'office et fonctions
 
-Créez les **Lieux**, puis les types dans **Structure des offices**, onglet **Types d'office**. Un type fixe la durée, le lieu, les langues et les besoins par défaut. Sa modification ne change pas les offices existants. Des offices équivalents (procession ou adoration eucharistique) peuvent partager un type, le champ **Titre** de l'office précisant lequel.
+Créez les **Lieux**, puis les types dans **Structure des offices**, onglet **Types d'office**. Un type fixe la durée, le lieu, les langues et les besoins par défaut. Sa modification ne change pas les offices existants. À la création d'un type, « Nouveau groupe » crée un groupe puis revient au formulaire. Ce que vous aviez déjà saisi n'est pas conservé : créez le groupe avant de remplir le reste. Des offices équivalents (procession ou adoration eucharistique) peuvent partager un type, le champ **Titre** de l'office précisant lequel.
 
 Pour réunir deux types utilisés, **Transférer** fait passer tous les offices de l'un à l'autre après confirmation, sans changer les équipes. Le type vidé peut ensuite être supprimé.
 
 Les **groupes** réunissent plusieurs types dans un onglet du planning. Ajoutez un type à un groupe par le bouton « + » du groupe, qui permet aussi d'en créer un, ou en le glissant dedans à la souris.
 
-La page **Fonctions** liste les compétences (organiste, chantre…). Leur ordre est celui de l'affichage et se modifie par la poignée ou les flèches du clavier. Les deux premières restent visibles quand la place manque dans le planning du mois. Une instance neuve ne contient que le type « Messe » et les fonctions « Animateur » et « Organiste ».
+La page **Fonctions** liste les compétences (organiste, chantre…). Leur ordre est celui de l'affichage et se modifie par la poignée ou les flèches du clavier. Sur un petit écran, les boutons Modifier, Transférer et Supprimer n'affichent que leur icône. Les deux premières restent visibles quand la place manque dans le planning du mois. Une instance neuve ne contient que le type « Messe » et les fonctions « Animateur » et « Organiste ».
 
 ## 2. Attribuer les fonctions
 

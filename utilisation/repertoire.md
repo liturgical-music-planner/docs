@@ -1,6 +1,6 @@
 # Répertoire
 
-La page **Répertoire** liste les chants. La recherche porte sur le titre, les auteurs, la cote ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
+La page **Répertoire** liste les chants. La recherche porte sur le titre, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
 
 ## Droits
 
@@ -19,7 +19,9 @@ Un chant a une seule fiche, avec autant de partitions que nécessaire. Un psaume
 
 La fiche n'affiche que les champs remplis ; complétez-les avec « Modifier ». Le titre saisi à la création permet de deviner le moment (Kyrie, Gloria, Credo, Sanctus, Agnus Dei, Alléluia, Notre Père), pré-coché si aucun ne l'est et modifiable.
 
-Si les couplets diffèrent du refrain, cochez en haut de la fiche ce qui change (texte, musique, arrangement, harmonisation). Chaque élément coché a alors deux champs, refrain et couplets, complétés d'après les noms connus. Les langues se cochent avec « + Langues », comme pour un office. Les anciennes valeurs « Plusieurs langues » ont été vidées et sont à recocher.
+Si les couplets diffèrent du refrain, cochez en haut de la fiche ce qui change (texte, musique, arrangement, harmonisation). Chaque élément coché a alors deux champs, refrain et couplets, complétés d'après les noms connus. Les langues se cochent comme pour un office : les plus courantes sont affichées, les autres sous « + Langues ». Les anciennes valeurs « Plusieurs langues » ont été vidées et sont à recocher.
+
+La note d'un chant est visible par toutes les personnes qui voient le chant. N'y écrivez rien de confidentiel.
 
 **Fusionner** réunit deux fiches en double : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
 

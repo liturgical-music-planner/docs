@@ -4,7 +4,7 @@ La page **Réglages** est divisée en rubriques, chacune soumise à un droit : o
 
 | Rubrique | Contenu |
 |---|---|
-| Identité | Nom, nom du service, logo, haut du menu, haut de la page de connexion (distinct si besoin), couleurs. |
+| Identité | Nom, nom du service, logo, icône d'onglet, haut du menu, haut de la page de connexion (distinct si besoin), couleurs. |
 | Général | Fuseau horaire, ordre des personnes (nom ou prénom), début de semaine des nouveaux comptes, « Écrire à », double authentification obligatoire, copie de débogage, actions qui demandent confirmation, niveau du journal et durée de conservation de chaque niveau. |
 | Planning | Mode d'affectation, plusieurs postes par personne, règles de charge, délais d'urgence et rappels, durée des liens des extérieurs (90 jours par défaut). |
 | Répertoire | Conservation de la dernière partition d'un chant déjà chanté, taille maximale d'un PDF (500 Mo par défaut, 1 000 au plus), format de la feuille de chants (A4 paysage plié en livret par défaut, A4 ou A5 portrait), import des références des lectures, avertissement de l'équipe quand un programme repasse en brouillon, contenu de la page de garde. |
@@ -15,6 +15,8 @@ La page **Réglages** est divisée en rubriques, chacune soumise à un droit : o
 ## Identité
 
 Le logo est une image PNG, JPEG ou WebP de 1 Mo au plus, visible dès la page de connexion. Il est stocké avec les fichiers envoyés et non dans la base ; les [sauvegardes](../installation/sauvegardes.md) le contiennent.
+
+L'icône d'onglet, affichée par le navigateur à côté du titre de la page, peut être remplacée par une image PNG, JPEG ou WebP de 1 Mo au plus, de préférence carrée. Les fichiers SVG et .ico sont refusés. « Revenir à l'icône par défaut » la retire. L'icône de l'application sur l'écran d'accueil du téléphone ne change pas.
 
 Le champ « Nom / service » s'affiche au-dessus du nom de l'organisation (« Service // Organisation ») dans le menu, les e-mails et les PDF. Il est vide par défaut.
 

@@ -5,6 +5,8 @@ Sur la page d'un office, **Composer** ouvre le programme sans quitter la page. I
 ## Composer
 
 - La recherche d'une ligne propose les seuls chants du moment, avec en tête ceux qu'un recueil prévoit pour la célébration du jour, puis ceux du temps liturgique. La saisie de quelques lettres filtre ces chants ; « Tout afficher » ouvre tout le répertoire.
+- Les chants proposés s'affichent sous la forme « Sigle numéro · titre » quand ils ont une référence.
+- Avec le droit « Gérer le répertoire », un lien « Créer … » termine la liste après une saisie. Il ouvre la fiche du nouveau chant dans un nouvel onglet ; le programme en cours reste ouvert.
 - Le moment « Personnalisé » est nommé à la main et cherche dans tout le répertoire.
 - La poignée ou les flèches changent l'ordre, « + » ajoute un chant au même moment, la croix retire la ligne. Une ligne peut ne contenir qu'un texte (« Silence »).
 - « Copier un autre programme » remplace les lignes affichées. Rien n'est enregistré avant le bouton.
