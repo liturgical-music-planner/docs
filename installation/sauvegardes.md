@@ -65,15 +65,20 @@ La restauration remplace toute la base et tous les fichiers. Elle demande de tap
 2. Listez les sauvegardes : `docker compose run --rm app python manage.py restaurer`. Chaque ligne indique où elle se trouve, par exemple `lmp-AAAAMMJJ-HHMMSS.sauvegarde  (local, webdav)`.
 3. Restaurez : `docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauvegarde`. Pour choisir où la prendre, ajoutez `--emplacement local`, `nextcloud` ou `webdav`.
 4. Relancez : `docker compose up -d`
+5. [Reprenez les envois](#reprendre-les-envois) de sauvegardes.
 
 Si la restauration est interrompue, laissez `app` arrêtée et relancez la commande affichée. Les fichiers d'avant sont gardés dans un dossier `.restauration-anciens-…`. La sauvegarde prise dans un emplacement est gardée, toujours chiffrée, dans `.restauration-archive`. Les deux sont effacés après la réussite. D'ici là, aucune sauvegarde n'est faite.
 
-Les emplacements et la phrase secrète redeviennent ceux de la date de la sauvegarde : vérifiez-les ensuite dans Réglages › Sauvegardes.
+### Reprendre les envois
+
+Après une restauration, même interrompue, les envois sont suspendus : aucune sauvegarde n'est faite ni effacée, et la phrase secrète ne peut pas être changée. Lister les sauvegardes et restaurer restent possibles. Un bandeau le rappelle aux administrateurs.
+
+Les emplacements et la phrase secrète redeviennent ceux de la date de la sauvegarde. Sur la vraie instance, vérifiez les emplacements dans Réglages › Sauvegardes, puis cliquez sur « Reprendre les envois » et saisissez votre mot de passe de connexion. Sur une copie d'essai, [retirez-les](#sur-une-copie-dessai).
 
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.
-2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe WebDAV, redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
+2. Recopiez l'ancien `.env`. À défaut, créez-en un avec le générateur ; il faudra alors reconnecter Nextcloud ou ressaisir le mot de passe WebDAV, [reprendre les envois](#reprendre-les-envois), redéfinir la phrase dans les réglages, et reconfigurer les seconds facteurs.
 3. Placez la sauvegarde (depuis Nextcloud ou votre copie) dans un dossier lisible par tous, par exemple `./recup` (`chmod -R a+rX recup`).
 4. Lancez :
 
@@ -84,18 +89,16 @@ docker compose run --rm -v "$PWD/recup:/recup:ro" app python manage.py restaurer
 docker compose up -d
 ```
 
+Puis [reprenez les envois](#reprendre-les-envois).
+
 ## Sur une copie d'essai
 
-Une copie restaurée reprend les emplacements de la vraie instance. Dès la première connexion, ou au bout d'une heure, elle peut y écrire ses propres sauvegardes et effacer les anciennes.
+Une copie restaurée reprend les emplacements de la vraie instance. Comme les [envois sont suspendus](#reprendre-les-envois), elle ne peut ni y écrire ni y effacer de sauvegarde. Ne cliquez pas sur « Reprendre les envois » : ouvrez Réglages › Sauvegardes et retirez chaque emplacement.
 
-Après la restauration, **avant** `docker compose up -d`, coupez les emplacements distants dans la base de la copie :
-
-```
-docker compose run --rm app python manage.py shell -c "from socle.models import EmplacementSauvegarde as E; E.objects.exclude(mode='local').delete()"
-```
+Tant que les envois sont suspendus, retirer ou reconnecter Nextcloud ne révoque pas l'accès de la vraie instance.
 
 ```{warning}
-N'utilisez ni « Retirer » ni la reconnexion à Nextcloud dans les réglages de la copie : elle partage l'accès de la vraie instance, qui serait révoqué. Si c'est arrivé, reconnectez Nextcloud depuis la vraie instance.
+Enregistrer la modification d'un emplacement y écrit puis efface un petit fichier, même quand les envois sont suspendus. Sur une copie, retirez l'emplacement plutôt que de le modifier.
 ```
 
 Donnez aussi à la copie son propre dossier de sauvegardes (`DOSSIER_HOTE_SAUVEGARDES`) si elle est sur le même serveur.

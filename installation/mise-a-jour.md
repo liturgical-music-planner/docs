@@ -32,4 +32,4 @@ docker compose run --rm app python manage.py restaurer lmp-AAAAMMJJ-HHMMSS.sauve
 docker compose up -d
 ```
 
-La commande demande de taper `RESTAURER`, puis la phrase secrète (voir [Restaurer](sauvegardes.md#restaurer)).
+La commande demande de taper `RESTAURER`, puis la phrase secrète (voir [Restaurer](sauvegardes.md#restaurer)). Si l'application affiche ensuite que les envois sont suspendus, [reprenez-les](sauvegardes.md#reprendre-les-envois).
