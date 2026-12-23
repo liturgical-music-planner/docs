@@ -6,7 +6,7 @@ Documentation : https://docs.liturgicalmusicplanner.org. Site : https://www.litu
 
 ## Versions
 
-Chaque version de l'application a sa branche de documentation (`0.1`, `0.2`…), qui contient les pages. La branche `main` contient les outils communs : `conf.py`, `_templates/`, `construire.sh` et `versions.json` (liste des versions, leur état, et celle qui est recommandée). Retirer une version revient à l'ôter de cette liste.
+Chaque version de l'application a sa branche de documentation (`0.1`, `0.2`…), qui contient les pages. La branche `main` contient les outils communs : `conf.py`, `langues.json`, `_templates/`, `construire.sh` et `versions.json` (liste des versions, leur état, et celle qui est recommandée). Retirer une version revient à l'ôter de cette liste.
 
 ## Construire en local
 
@@ -17,6 +17,8 @@ Docker, Git, Python 3 et un accès à Internet sont nécessaires.
 ```
 
 Chaque version de `versions.json` est construite à partir de ce qui est commité dans sa branche, dans `_build/<version>/`. `_build/actuelle/` est la copie de la version recommandée, et `_build/index.html` y renvoie.
+
+Les traductions (`it/`, `es/`, `en/`, `de/`, `nl/`, mêmes noms de fichiers qu'en français) sont construites à part, dans `_build/<version>/<langue>/`. Une version sans ces dossiers reste en français seul.
 
 La documentation est construite avec [Sphinx](https://www.sphinx-doc.org), le thème Read the Docs et des pages en Markdown ([MyST](https://myst-parser.readthedocs.io)). Un avertissement, par exemple un lien interne cassé, fait échouer la construction.
 
@@ -30,7 +32,7 @@ La documentation est construite avec [Sphinx](https://www.sphinx-doc.org), le th
 | `verifications/` | Une page par avertissement affiché par l'application |
 | `utilisation/` | Guide des utilisateurs |
 | `contribuer.md`, `nouveautes.md` | Pages du projet |
-| `conf.py`, `_templates/`, `versions.json`, `requirements.txt` | Configuration commune (branche `main`) |
+| `conf.py`, `_templates/`, `versions.json`, `langues.json`, `requirements.txt` | Configuration commune (branche `main`) |
 
 ## Contribuer
 

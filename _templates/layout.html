@@ -8,9 +8,9 @@
 {% block document %}
 {% if not courante.recommandee %}
 <div class="admonition warning">
-  <p class="admonition-title">Autre version</p>
-  <p>Vous lisez la documentation d'une autre version ({{ courante.version }}, {{ courante.etat }}).
-    <a href="{{ pathto('../actuelle/index.html', 1) }}">Voir la version recommandée</a>.</p>
+  <p class="admonition-title">{{ textes.autre }}</p>
+  <p>{{ textes.lisez }} ({{ courante.version }}, {{ courante.etat }}).
+    <a href="{{ pathto(racine ~ 'actuelle/index.html', 1) }}">{{ textes.voir }}</a>.</p>
 </div>
 {% endif %}
 {{ super() }}

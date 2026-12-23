@@ -1,0 +1,8 @@
+{
+  "fr": {"nom": "Français", "langue": "Langue", "versions": "Versions", "recommandee": "recommandée", "autre": "Autre version", "lisez": "Vous lisez la documentation d'une autre version", "voir": "Voir la version recommandée"},
+  "it": {"nom": "Italiano", "langue": "Lingua", "versions": "Versioni", "recommandee": "consigliata", "autre": "Altra versione", "lisez": "State leggendo la documentazione di un'altra versione", "voir": "Vedi la versione consigliata"},
+  "es": {"nom": "Español", "langue": "Idioma", "versions": "Versiones", "recommandee": "recomendada", "autre": "Otra versión", "lisez": "Está leyendo la documentación de otra versión", "voir": "Ver la versión recomendada"},
+  "en": {"nom": "English", "langue": "Language", "versions": "Versions", "recommandee": "recommended", "autre": "Another version", "lisez": "You are reading the documentation for another version", "voir": "See the recommended version"},
+  "de": {"nom": "Deutsch", "langue": "Sprache", "versions": "Versionen", "recommandee": "empfohlen", "autre": "Andere Version", "lisez": "Sie lesen die Dokumentation einer anderen Version", "voir": "Zur empfohlenen Version"},
+  "nl": {"nom": "Nederlands", "langue": "Taal", "versions": "Versies", "recommandee": "aanbevolen", "autre": "Andere versie", "lisez": "U leest de documentatie van een andere versie", "voir": "Naar de aanbevolen versie"}
+}

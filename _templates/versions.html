@@ -1,15 +1,23 @@
-<div class="rst-versions" data-toggle="rst-versions" role="navigation" aria-label="Versions">
+<div class="rst-versions" data-toggle="rst-versions" role="navigation" aria-label="{{ textes.versions }}">
   <button type="button" class="rst-current-version" data-toggle="rst-current-version" style="width: 100%; border: 0">
-    <span class="fa fa-book"> Versions</span>
-    {{ courante.version }} ({{ courante.etat }})
+    <span class="fa fa-book"> {{ textes.versions }}</span>
+    {{ courante.version }} ({{ courante.etat }}){% if langues|length > 1 %} · {{ textes.nom }}{% endif %}
     <span class="fa fa-caret-down"></span>
   </button>
   <div class="rst-other-versions">
     <dl>
-      <dt>Versions</dt>
+      <dt>{{ textes.versions }}</dt>
       {% for v in versions %}
-      <dd><a href="{{ pathto('../' ~ v.version ~ '/index.html', 1) }}">{{ v.version }} ({{ v.etat }}{% if v.recommandee %}, recommandée{% endif %})</a></dd>
+      <dd><a href="{{ pathto(racine ~ v.version ~ '/index.html', 1) }}">{{ v.version }} ({{ v.etat }}{% if v.recommandee %}, {{ textes.recommandee }}{% endif %})</a></dd>
       {% endfor %}
     </dl>
+    {% if langues|length > 1 %}
+    <dl>
+      <dt>{{ textes.langue }}</dt>
+      {% for code, nom in langues.items() %}
+      <dd><a lang="{{ code }}" href="{{ pathto(('' if langue == 'fr' else '../') ~ ('' if code == 'fr' else code ~ '/') ~ pagename ~ '.html', 1) }}">{{ nom }}</a></dd>
+      {% endfor %}
+    </dl>
+    {% endif %}
   </div>
 </div>
