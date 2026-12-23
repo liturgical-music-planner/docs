@@ -1,0 +1,66 @@
+# Programa de cantos de una celebración
+
+En la página de una celebración, **Componer** abre el programa sin salir de la página. Hace falta el permiso «Componer los programas», u ocupar en esa celebración un puesto cuya función tenga marcada la opción «compone el programa de sus celebraciones» (de forma predeterminada el director de coro, ajustable en Funciones).
+
+## Componer
+
+- La búsqueda de una línea propone solo los cantos del momento, con los que un cancionero prevé para la celebración litúrgica del día en primer lugar, y después los del tiempo litúrgico. Al escribir unas letras se filtran estos cantos; «Mostrar todo» abre todo el repertorio.
+- Los cantos propuestos se muestran con la forma «Sigla número · título» cuando tienen una referencia.
+- Con el permiso «Gestionar el repertorio», un enlace «Crear …» cierra la lista después de escribir. Abre la ficha del nuevo canto en una pestaña nueva; el programa en curso sigue abierto.
+- El momento personalizado se nombra a mano y busca en todo el repertorio.
+- El asidero o las flechas cambian el orden, «+» añade un canto al mismo momento, la cruz quita la línea. Una línea puede contener solo un texto («Silencio»).
+- «Copiar otro programa» sustituye las líneas mostradas. No se guarda nada antes de pulsar el botón.
+
+## Una misma partitura para dos momentos
+
+Cuando una misma página sirve para dos cantos, por ejemplo el salmo y la aclamación, el segundo puede retomar la partitura del primero. En la lista **Partitura** de la línea, elija «Misma partitura que «…»».
+
+Esta opción se propone cuando el momento tiene el ajuste **retoma la partitura de** (en **Estructura de las celebraciones**, sobre el momento). El programa la preselecciona y puede cambiarla en cada línea. El PDF imprime la página una sola vez. Hace lo mismo cuando dos cantos ocupan las mismas páginas de un cancionero.
+
+Una instalación nueva ya vincula la aclamación al salmo. Después de una actualización, haga usted este ajuste.
+
+## Programa hecho fuera de la aplicación (PDF)
+
+Si el programa se prepara en otro programa informático, las personas que componen los programas pueden enviarlo en un solo PDF con el botón **Enviar un PDF** de la celebración.
+
+- El PDF oculta el programa introducido en la aplicación. **Retirar el PDF** borra el archivo y hace volver el programa introducido.
+- Es visible desde el envío, sin paso de publicación.
+- Lo ven las personas conectadas que tienen acceso a la celebración, así como las personas externas asignadas, con su enlace, incluso sin permiso sobre las partituras. Nadie más lo ve.
+- **Ver el programa (PDF)**, **Descargar**, **Sustituir el PDF** y **Retirar el PDF** están en la celebración.
+
+## Publicación
+
+Un borrador solo lo ven las personas que componen. Una vez publicado el programa, cada guardado que lo modifica avisa a las personas asignadas. «Volver a borrador» lo oculta al equipo hasta la próxima publicación; se le avisa de ello, salvo si esta opción está desmarcada en Ajustes, Repertorio. Si otra persona ha modificado el programa entretanto, la aplicación lo señala antes de sobrescribir su trabajo.
+
+## Mis partituras (PDF)
+
+Cada persona esperada puede abrir y descargar un único archivo: una portada con el índice y después sus partituras en orden. Para cada canto se toma su partitura personal; en su defecto, la reservada a su función en esa celebración; en su defecto, la elegida en el programa. Un canto sin partitura sigue en el índice con una mención. Los números del índice son las páginas del archivo, repetidas arriba a la derecha de cada partitura. El índice conserva la referencia del cancionero («sigla número») cuando existe.
+
+El botón «Partituras (PDF)» produce la versión simple, sin páginas en blanco añadidas. Hay otros tres botones.
+
+Optimizado para imprimir en cuadernillo
+: El mismo archivo, pero una partitura de dos páginas o más empieza a la izquierda de una doble página, si hace falta tras una página en blanco sin numerar. Se conserva el orden del programa.
+
+Solo el programa
+: La portada sin partituras, visible para quien ve el programa.
+
+Hoja de cantos
+: Títulos, referencias y notas del programa, sin las letras. El formato se configura en Ajustes › Repertorio. En librito, cuatro páginas A5 se disponen en las dos caras de una hoja A4 apaisada, para imprimir por las dos caras y doblar.
+
+## Lecturas
+
+Para los tipos de celebración cuyo programa tipo lo pide, las referencias de las lecturas se muestran encima del programa. Se introducen a mano.
+
+## Lecturas de AELF
+
+En la página de una celebración o de su programa, el botón **Lecturas** muestra los textos de la misa o del oficio del día. Aparece cuando el tipo de celebración tiene relleno el campo **oficio AELF**.
+
+- La aplicación elige la celebración litúrgica según la hora y la celebración. Las pestañas permiten cambiarla. Si son posibles varios días o varias misas, le pide que elija.
+- Los textos se leen en el sitio de AELF en el momento de la petición. No se guardan ni se copian en los PDF, y llevan la mención «Textes liturgiques © AELF, Paris». Están en francés.
+- Hay que haber iniciado sesión con una cuenta. Los enlaces privados de las personas externas no los muestran.
+- La zona (Francia de forma predeterminada) se configura en Ajustes › General.
+- AELF publica sus textos con unos diez meses de antelación.
+
+## Personas externas
+
+Con su enlace de acceso, una persona externa ve el programa publicado de sus celebraciones (plegado; «Ver los cantos» lo abre), abre sus partituras y ve los nombres y funciones del resto del equipo, sin datos de contacto. Un programa en preparación muestra «Sin publicar». Si ocupa un puesto que compone, también puede modificar el programa hasta el final de la celebración. Este poder lo tiene cualquier persona que posea el enlace, que sigue siendo revocable y caduca.

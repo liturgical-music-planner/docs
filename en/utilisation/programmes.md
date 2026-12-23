@@ -1,0 +1,66 @@
+# A service's song programme
+
+On a service page, **Put together** opens the programme without leaving the page. You need the "Put together programmes" permission, or to hold at that service a position whose role is set to put together the programme for its services (by default the choir director; this can be changed in Roles).
+
+## Putting it together
+
+- A line's search offers only the songs for that part of the service, with first those that a songbook suggests for the day's celebration, then those of the liturgical season. Typing a few letters filters these songs; "Show all" opens the whole repertoire.
+- Suggested songs are shown as "Abbreviation number · title" when they have a reference.
+- With the "Manage the repertoire" permission, a "Create …" link ends the list after you have typed something. It opens the new song's record in a new tab; the programme in progress stays open.
+- The "Custom…" part of the service is named by hand and searches the whole repertoire.
+- The handle or arrows change the order, "+" adds a song to the same part, the cross removes the line. A line may contain only a text ("Silence").
+- "Copy another programme…" replaces the lines shown. Nothing is saved until you press the button.
+
+## One score for two parts of the service
+
+When the same page serves two songs, for example the psalm and the acclamation, the second can reuse the score of the first. In the line's **Score** list, choose "Same score as “…”".
+
+This choice is offered when the part of the service has the setting **reuses the score of** (in **Service structure**, on the part). The programme pre-selects it and you can change it on each line. The PDF prints the page only once. It does the same when two songs occupy the same pages of a songbook.
+
+A new installation already links the acclamation to the psalm. After an update, make this setting yourself.
+
+## A programme made outside the application (PDF)
+
+If the programme is prepared in other software, the people who put together programmes can send it as a single PDF with the service's **Send a PDF** button.
+
+- The PDF hides the programme entered in the application. **Remove the PDF** erases the file and brings back the programme entered.
+- It is visible as soon as it is sent, with no publication step.
+- Signed-in people who have access to the service see it, as do assigned guests, through their link, even without permission for scores. Nobody else sees it.
+- **View the programme (PDF)**, **Download**, **Replace the PDF** and **Remove the PDF** are on the service.
+
+## Publication
+
+A draft is visible only to the people who put programmes together. Once the programme is published, each save that changes it tells the people assigned. "Return to draft" hides it from the team until the next publication; they are told, unless that option is unticked in Settings, Repertoire. If someone else has changed the programme in the meantime, the application says so before overwriting their work.
+
+## My scores (PDF)
+
+Each person expected can open and download a single file: a cover page with the contents, then their scores in order. For each song, their personal score is used; failing that, the one reserved for their role at that service; failing that, the one chosen in the programme. A song with no score stays in the contents with a note. The numbers in the contents are the pages of the file, repeated at the top right of each score. The contents keep the songbook reference ("abbreviation number") where there is one.
+
+The "Scores (PDF)" button produces the simple version, with no blank pages added. Three other buttons are available.
+
+Optimised for booklet printing
+: The same file, but a score of two pages or more begins on the left of a double page, after an unnumbered blank page if necessary. The order of the programme is kept.
+
+Programme only
+: The cover page without scores, visible to whoever can see the programme.
+
+Song sheet
+: Titles, references and notes of the programme, without the words. The format is set in Settings › Repertoire. As a booklet, four A5 pages are laid out on both sides of a landscape A4 sheet, to be printed double-sided and folded.
+
+## Readings
+
+For service types whose standard programme asks for it, the references of the readings are shown above the programme. They are entered by hand.
+
+## AELF readings
+
+On the page of a service or of its programme, the **Readings** button shows the texts of the Mass or of the office of the day. It appears when the service type has its AELF office field filled in.
+
+- The application chooses the celebration from the time and celebration of the service. The tabs let you change it. If several days or several Masses are possible, it asks you to choose.
+- The texts are read from the AELF site when you ask for them. They are neither saved nor included in PDFs, and carry the notice "Textes liturgiques © AELF, Paris". They are in French.
+- You must be signed in with an account. Guests' private links do not show them.
+- The region (France by default) is set in Settings › General.
+- AELF publishes its texts about ten months ahead.
+
+## Guests
+
+Through their access link, a guest sees the published programme of their services (collapsed; "View the songs" opens it), opens their scores and sees the names and roles of the rest of the team, without contact details. A programme in preparation shows "Not published". If they hold a position that puts programmes together, they can also edit the programme until the end of the service. This power belongs to anyone who has the link, which can be revoked and expires.

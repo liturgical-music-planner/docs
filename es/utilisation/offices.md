@@ -1,0 +1,50 @@
+# Preparar las celebraciones
+
+Cree primero los lugares, los tipos de celebración y las funciones, después las celebraciones, y publíquelas.
+
+## 1. Lugares, tipos de celebración y funciones
+
+Cree los **Lugares** y después los tipos en **Estructura de las celebraciones**, pestaña **Tipos de celebración**. Un tipo fija la duración, el lugar, las necesidades predeterminadas y, si está marcada la opción [celebraciones en varios idiomas](../administration/reglages.md#idiomas-de-las-celebraciones), los idiomas. Su campo **oficio AELF** (Misa, Oficio de lecturas, Laudes, Tercia, Sexta, Nona, Vísperas, Completas o Ninguno) indica los textos que propone el botón [«Lecturas»](programmes.md#lecturas-de-aelf) de sus celebraciones. Modificarlo no cambia las celebraciones existentes. Al crear un tipo, «Nuevo grupo» crea un grupo y vuelve al formulario. Lo que ya había escrito no se conserva: cree el grupo antes de rellenar el resto. Las celebraciones equivalentes (procesión o adoración eucarística) pueden compartir un tipo; el campo **Título** de la celebración precisa cuál.
+
+Para reunir dos tipos usados, **Transferir** pasa todas las celebraciones de uno al otro tras confirmación, sin cambiar los equipos. El tipo vaciado se puede suprimir después.
+
+Los **grupos** reúnen varios tipos en una pestaña de la planificación. Añada un tipo a un grupo con el botón «+» del grupo, que también permite crear uno, o arrastrándolo dentro con el ratón.
+
+La página **Funciones** enumera las competencias (organista, cantor…). Su orden es el de la visualización y se modifica con el asidero o con las flechas del teclado. En una pantalla pequeña, los botones Modificar, Transferir y Suprimir solo muestran su icono. Las dos primeras siguen visibles cuando falta sitio en la planificación del mes. Una instancia nueva solo contiene el tipo «Misa» y las funciones «Animador» y «Organista».
+
+## 2. Atribuir las funciones
+
+Marque las funciones de cada persona en Usuarios o Personas externas. Sin función, nadie se propone para una asignación.
+
+Una función puede incluir otras. Si «director de coro» incluye «cantor», un director se propone para los puestos de cantor, pero un cantor no se propone para dirigir si esa función no está marcada.
+
+### Funciones otorgadas por los modelos de permisos
+
+El campo «Funciones otorgadas» de un modelo enumera las funciones que aporta (de forma predeterminada, el modelo «Organista» lleva la función del mismo nombre). Asignar el modelo a una cuenta le da esas funciones, necesarias para ofrecerse. Si una cuenta tiene el permiso de ofrecerse sin tener la función, la página de la celebración lo indica.
+
+Retirar el modelo solo retira las funciones que había dado y que ningún otro modelo de la cuenta lleva. Una función marcada a mano permanece, y desmarcar a mano una función dada por un modelo la desvincula de él.
+
+La modificación de un modelo asignado propone aplicarlo a los x usuarios que lo tienen. La lista, plegada, tiene una casilla por persona; las que tienen permisos personalizados a mano se señalan y aparecen desmarcadas. «Guardar y aplicar a» traslada a ellas solo los cambios (permisos y funciones). «Guardar sin tocar a los usuarios» solo afecta a las futuras asignaciones. Para abandonar un modelo usado, **Transferir** pasa las personas, los puestos y los tipos de celebración a otro y después lo suprime.
+
+## 3. Crear las celebraciones
+
+**Nueva celebración** crea una celebración sola o repetida, durante un año como máximo. Cada fecha es una celebración independiente.
+
+La repetición es habitual (cada semana, el último domingo…) o **personalizada**: cada x días, semanas (días marcados) o meses (mismo día del mes, mismo orden como el 2.º domingo, o el último), con fin en una fecha o tras n celebraciones.
+
+Los valores del tipo elegido (duración, necesidades de personas, programa tipo) se muestran como texto indicativo. Un valor introducido se aplica a toda la serie; para el programa tipo, marque al menos un momento. En la planificación, pulsar en una casilla vacía abre la creación con la fecha, el tipo y la hora rellenados.
+
+Cuando la opción «celebraciones en varios idiomas» está desmarcada, los idiomas no se piden ni se muestran. Cuando está marcada, los **idiomas** se marcan en la lista del botón «+ Idiomas», que permite buscar; sin elección, se aplican los del tipo. Sus iniciales siguen al nombre de la celebración, por ejemplo «Misa (FR, IT)». La planificación solo los muestra si difieren de los del tipo.
+
+## 4. Publicar
+
+**Publicar** un periodo. La vista previa enumera las celebraciones afectadas, los puestos por cubrir y las personas a las que se avisará. Antes de publicarse, las celebraciones son borradores, invisibles para los cantores y organistas, y no se avisa a nadie.
+
+## Modificar y suprimir
+
+- La modificación de una celebración de una serie solo afecta a ella, salvo si está marcada la opción «Trasladar estos cambios a las siguientes de la serie»; solo se trasladan los campos modificados.
+- Cambiar la fecha o la hora pide una nueva confirmación a las personas asignadas, salvo en modo «De oficio».
+- Retirar un puesto retira a la persona que lo ocupaba. Los puestos vacíos se retiran primero.
+- **Suprimir** se aplica, desde una celebración, a esa fecha, a las siguientes o a toda la serie; desde la planificación, a todas las celebraciones de uno o varios tipos (botón «Todos los tipos») en un periodo, con la lista para comprobar. La supresión es definitiva.
+- Un tipo, una función, un lugar o una persona externa en uso no se puede suprimir, pero se puede renombrar.
+- Si se modifica una celebración a la vez desde dos sitios, gana el último guardado.

@@ -1,0 +1,66 @@
+# Liederenprogramma van een viering
+
+Op de pagina van een viering opent **Samenstellen** het programma zonder de pagina te verlaten. U hebt het recht ‘De programma's samenstellen’ nodig, of bij die viering een taak waarvan de functie ‘stelt het programma van zijn vieringen samen’ heeft (standaard de koorleider, instelbaar bij Functies).
+
+## Samenstellen
+
+- Het zoeken in een regel stelt alleen de liederen van het moment voor, met bovenaan die welke een bundel voorziet voor de liturgische viering van de dag, daarna die van de liturgische tijd. Een paar letters typen filtert deze liederen; ‘Alles tonen’ opent het hele repertoire.
+- De voorgestelde liederen verschijnen als ‘Afkorting nummer · titel’ als ze een referentie hebben.
+- Met het recht ‘Het repertoire beheren’ sluit een link om het lied aan te maken de lijst af nadat u iets hebt getypt. Hij opent de fiche van het nieuwe lied in een nieuw tabblad; het programma blijft open.
+- Het moment ‘Aangepast’ wordt met de hand benoemd en zoekt in het hele repertoire.
+- De greep of de pijlen wijzigen de volgorde, ‘+’ voegt een lied toe aan hetzelfde moment, het kruisje verwijdert de regel. Een regel kan ook alleen een tekst bevatten (‘Stilte’).
+- ‘Een ander programma kopiëren’ vervangt de getoonde regels. Niets wordt opgeslagen vóór u op de knop klikt.
+
+## Eenzelfde partituur voor twee momenten
+
+Als eenzelfde pagina voor twee liederen dient, bijvoorbeeld de psalm en de acclamatie, kan het tweede de partituur van het eerste overnemen. Kies in de lijst **Partituur** van de regel ‘Zelfde partituur als …’.
+
+Deze keuze wordt aangeboden als het moment de instelling **neemt de partituur over van** heeft (bij **Opbouw van de vieringen**, op het moment). Het programma selecteert ze vooraf en u kunt dat per regel wijzigen. De PDF drukt de pagina maar één keer af. Dat gebeurt ook als twee liederen dezelfde pagina's van een bundel innemen.
+
+Een nieuwe installatie koppelt de acclamatie al aan de psalm. Na een update stelt u dit zelf in.
+
+## Programma dat buiten de toepassing is gemaakt (PDF)
+
+Als het programma in een ander programma is gemaakt, kunnen wie de programma's samenstellen het als één PDF versturen met de knop **Een PDF versturen** bij de viering.
+
+- De PDF verbergt het programma dat in de toepassing is ingevoerd. **De PDF verwijderen** wist het bestand en laat het ingevoerde programma terugkomen.
+- Hij is meteen na het versturen zichtbaar, zonder publicatiestap.
+- De aangemelde personen met toegang tot de viering zien hem, en ook de toegewezen externen, via hun link, zelfs zonder recht op de partituren. Niemand anders ziet hem.
+- **Het programma bekijken (PDF)**, **Downloaden**, **De PDF vervangen** en **De PDF verwijderen** staan bij de viering.
+
+## Publicatie
+
+Een concept is alleen zichtbaar voor wie samenstelt. Zodra het programma gepubliceerd is, verwittigt elke opslag die het wijzigt de toegewezen personen. ‘Terug naar concept’ verbergt het voor het team tot de volgende publicatie; het team wordt daarvan verwittigd, behalve als deze optie is uitgevinkt bij Instellingen, Repertoire. Als iemand anders het programma intussen heeft gewijzigd, meldt de toepassing dat voordat zijn werk wordt overschreven.
+
+## Mijn partituren (PDF)
+
+Elke verwachte persoon kan één bestand openen en downloaden: een voorblad met de inhoudstafel, daarna zijn partituren in volgorde. Voor elk lied wordt zijn persoonlijke partituur genomen, anders die voor zijn functie bij die viering, anders die welke in het programma is gekozen. Een lied zonder partituur blijft in de inhoudstafel staan met een vermelding. De nummers in de inhoudstafel zijn de pagina's van het bestand, die rechtsboven op elke partituur herhaald worden. De inhoudstafel behoudt de referentie van de bundel (afkorting en nummer) als die bestaat.
+
+De knop ‘Partituren (PDF)’ maakt de eenvoudige versie, zonder toegevoegde lege pagina's. Er zijn drie andere knoppen.
+
+Geoptimaliseerd voor afdruk als boekje
+: Hetzelfde bestand, maar een partituur van twee of meer pagina's begint links op een dubbele pagina, zo nodig na een ongenummerde lege pagina. De volgorde van het programma blijft behouden.
+
+Alleen het programma
+: Het voorblad zonder partituren, zichtbaar voor wie het programma ziet.
+
+Zangblad
+: Titels, referenties en notities van het programma, zonder de liedteksten. Het formaat stelt u in bij Instellingen › Repertoire. Als boekje staan vier A5-pagina's op beide zijden van een liggend A4-blad, dubbelzijdig af te drukken en te vouwen.
+
+## Lezingen
+
+Voor de soorten vieringen waarvan het standaardprogramma dat vraagt, staan de referenties van de lezingen boven het programma. Ze worden met de hand ingevoerd.
+
+## Lezingen van AELF
+
+Op de pagina van een viering of van haar programma toont de knop **Lezingen** de teksten van de mis of van het getijdengebed van de dag. Hij verschijnt als de soort viering een ingevuld veld **AELF-viering** heeft.
+
+- De toepassing kiest de liturgische viering volgens het uur en de liturgische viering van de viering. Met de tabbladen kunt u een andere kiezen. Als meerdere dagen of meerdere missen mogelijk zijn, vraagt ze u te kiezen.
+- De teksten worden op het moment van de aanvraag op de website van AELF gelezen. Ze worden niet opgeslagen en niet in de PDF's overgenomen, en dragen de vermelding ‘Liturgische teksten © AELF, Parijs’. Ze zijn in het Frans.
+- U moet aangemeld zijn met een account. De privélinks van externen tonen ze niet.
+- De zone (standaard Frankrijk) stelt u in bij Instellingen › Algemeen.
+- AELF publiceert zijn teksten ongeveer tien maanden op voorhand.
+
+## Externen
+
+Via zijn toegangslink ziet een externe het gepubliceerde programma van zijn vieringen (ingeklapt, ‘De liederen bekijken’ opent het), opent hij zijn partituren en ziet hij de namen en functies van de rest van het team, zonder contactgegevens. Een programma in voorbereiding toont ‘Niet gepubliceerd’. Als hij een taak heeft die samenstelt, kan hij het programma ook wijzigen tot het einde van de viering. Die mogelijkheid geldt voor iedereen die de link heeft; de link kan worden ingetrokken en verloopt.
