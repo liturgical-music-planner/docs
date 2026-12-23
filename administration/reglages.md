@@ -5,7 +5,7 @@ La page **Réglages** est divisée en rubriques, chacune soumise à un droit : o
 | Rubrique | Contenu |
 |---|---|
 | Identité | Nom, nom du service, logo, icône d'onglet, haut du menu, haut de la page de connexion (distinct si besoin), couleurs. |
-| Général | Fuseau horaire, ordre des personnes (nom ou prénom), début de semaine des nouveaux comptes, « Écrire à », double authentification obligatoire, copie de débogage, actions qui demandent confirmation, niveau du journal et durée de conservation de chaque niveau. |
+| Général | Fuseau horaire, ordre des personnes (nom ou prénom), début de semaine des nouveaux comptes, langue de l'application, langues des offices, zone AELF et comparaison du calendrier, recherche de nouvelles versions, « Écrire à », double authentification obligatoire, copie de débogage, actions qui demandent confirmation, niveau du journal et durée de conservation de chaque niveau. |
 | Planning | Mode d'affectation, plusieurs postes par personne, règles de charge, délais d'urgence et rappels, durée des liens des extérieurs (90 jours par défaut). |
 | Répertoire | Conservation de la dernière partition d'un chant déjà chanté, taille maximale d'un PDF (500 Mo par défaut, 1 000 au plus), format de la feuille de chants (A4 paysage plié en livret par défaut, A4 ou A5 portrait), import des références des lectures, avertissement de l'équipe quand un programme repasse en brouillon, contenu de la page de garde. |
 | Orgues | Réservation directe ou à valider (réglée à part pour les utilisateurs et les extérieurs), chevauchements, temps pris avant et après un office (20 et 0 minutes par défaut), délai des rappels d'entretien (30 jours). |
@@ -29,6 +29,26 @@ Chacun peut changer son début de semaine (lundi ou dimanche) dans son profil.
 Quitter une page dont une modification n'est pas enregistrée demande confirmation, dans toute l'application. La fermeture de l'onglet et le retour en arrière affichent la question du navigateur. « Annuler » dans un formulaire abandonne sans confirmation.
 
 Une action dont la confirmation est décochée s'exécute au clic. Certaines suppressions demandent toujours confirmation : vider une équipe, supprimer plusieurs dates d'une série, les offices d'un type, une partition, un recueil ou une ligne de son sommaire.
+
+### Langue de l'application
+
+L'application existe en français, italien, espagnol, anglais, allemand et néerlandais. L'administrateur choisit la « Langue de l'application » dans l'assistant d'installation, à l'étape « Organisation », puis dans Réglages › Général. Chacun peut en choisir une autre dans [Mon profil](../utilisation/menu.md).
+
+Les pages ouvertes sans connexion, dont les liens privés, suivent la langue du navigateur. Si l'application ne la connaît pas, elles utilisent la langue réglée par l'administrateur. Les notifications et les e-mails partent dans la langue du destinataire.
+
+À l'installation, les moments, les fonctions, les types d'office, les modèles de droits et le calendrier sont créés dans la langue choisie. Changer de langue ensuite ne les renomme pas. Une instance déjà installée garde ses noms.
+
+Les textes d'AELF restent en français. Les traductions sont automatiques, corrections bienvenues.
+
+### Langues des offices
+
+La case « offices en plusieurs langues » permet de choisir les langues de chaque office et de chaque type d'office. Décochée (cas d'une nouvelle installation), les langues ne sont ni demandées ni affichées, et chaque nouvel office reçoit la « Langue des offices » choisie en dessous. Les langues déjà notées sont gardées. Quand vous cochez la case, les types d'office sans langue reçoivent cette langue. Le répertoire n'est pas concerné. Après une mise à jour, la case est cochée.
+
+### AELF et nouvelles versions
+
+La **zone du calendrier AELF** (France par défaut) sert aux [lectures](../utilisation/programmes.md#lectures-daelf) et au [calendrier liturgique](../utilisation/calendrier-liturgique.md#comparer-avec-aelf). La comparaison quotidienne du calendrier avec AELF est cochée par défaut.
+
+L'application cherche une fois par jour, dans la liste publique des versions sur GitHub, si une nouvelle version est publiée, sans envoyer de données de l'instance. Décochez « chercher chaque jour si une nouvelle version est publiée » pour l'arrêter.
 
 ## Planning
 
@@ -111,6 +131,8 @@ Ce réglage (Réglages › Général) demande le droit « Régler la copie de d�
 ## Vue d'ensemble
 
 Réservée aux administrateurs, c'est le premier onglet, ouvert par « Réglages ». Elle liste les avertissements de sécurité et de configuration, du plus grave au moins grave (erreur, avertissement, information) : débogage, clé secrète et mot de passe de la base, HTTPS, adresse publique et proxys, e-mails, double authentification et nombre d'administrateurs, sauvegardes et `pg_dump`, migrations, dossier et espace des fichiers, effacement automatique des données. Seuls les problèmes détectés sont affichés, et chacun a sa [page d'explication](../verifications/index.md).
+
+La partie « Version de l'application » affiche la version installée. S'il en existe une plus récente, elle affiche ses nouveautés et les commandes à copier pour [mettre à jour](../installation/mise-a-jour.md). L'application ne se met jamais à jour seule. Les versions alpha et bêta ne sont proposées qu'à une instance qui en utilise déjà une.
 
 « Tester les envois » envoie un e-mail d'essai à l'administrateur connecté et teste les emplacements de sauvegarde (5 essais par 10 minutes). Le simple affichage de la page ne contacte aucun service.
 

@@ -4,7 +4,7 @@ Créez d'abord les lieux, les types d'office et les fonctions, puis les offices,
 
 ## 1. Lieux, types d'office et fonctions
 
-Créez les **Lieux**, puis les types dans **Structure des offices**, onglet **Types d'office**. Un type fixe la durée, le lieu, les langues et les besoins par défaut. Sa modification ne change pas les offices existants. À la création d'un type, « Nouveau groupe » crée un groupe puis revient au formulaire. Ce que vous aviez déjà saisi n'est pas conservé : créez le groupe avant de remplir le reste. Des offices équivalents (procession ou adoration eucharistique) peuvent partager un type, le champ **Titre** de l'office précisant lequel.
+Créez les **Lieux**, puis les types dans **Structure des offices**, onglet **Types d'office**. Un type fixe la durée, le lieu, les besoins par défaut et, si l'option [offices en plusieurs langues](../administration/reglages.md#langues-des-offices) est cochée, les langues. Son champ **Office AELF** (Messe, Office des lectures, Laudes, Tierce, Sexte, None, Vêpres, Complies ou Aucun) indique les textes proposés par le bouton [« Lectures »](programmes.md#lectures-daelf) de ses offices. Sa modification ne change pas les offices existants. À la création d'un type, « Nouveau groupe » crée un groupe puis revient au formulaire. Ce que vous aviez déjà saisi n'est pas conservé : créez le groupe avant de remplir le reste. Des offices équivalents (procession ou adoration eucharistique) peuvent partager un type, le champ **Titre** de l'office précisant lequel.
 
 Pour réunir deux types utilisés, **Transférer** fait passer tous les offices de l'un à l'autre après confirmation, sans changer les équipes. Le type vidé peut ensuite être supprimé.
 
@@ -34,7 +34,7 @@ La répétition est usuelle (chaque semaine, le dernier dimanche…) ou **person
 
 Les valeurs du type choisi (durée, besoins en personnes, programme type) s'affichent en texte indicatif. Une valeur saisie s'applique à toute la série ; pour le programme type, cochez au moins un moment. Dans le planning, un clic sur une case vide ouvre la création avec la date, le type et l'heure remplis.
 
-Les **langues** se cochent dans la liste du bouton « + Langues », qui permet la recherche ; sans choix, celles du type s'appliquent. Leurs initiales suivent le nom de l'office, par exemple « Messe (FR, IT) ». Le planning ne les affiche que si elles diffèrent de celles du type.
+Quand l'option « offices en plusieurs langues » est décochée, les langues ne sont ni demandées ni affichées. Quand elle est cochée, les **langues** se cochent dans la liste du bouton « + Langues », qui permet la recherche ; sans choix, celles du type s'appliquent. Leurs initiales suivent le nom de l'office, par exemple « Messe (FR, IT) ». Le planning ne les affiche que si elles diffèrent de celles du type.
 
 ## 4. Publier
 

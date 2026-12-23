@@ -37,6 +37,11 @@ La base de données est migrée au démarrage. Vérifiez ensuite Réglages › V
 - Seul le domaine de `URL_PUBLIQUE` est [accepté](configuration.md#domaine-accepté). Une connexion par `localhost`, par l'adresse IP ou par un autre nom donne une erreur 400. Avant la mise à jour, vérifiez `URL_PUBLIQUE`, `DOMAINE` avec le proxy fourni, ou la [transmission de l'en-tête `Host`](proxy-https.md#votre-propre-proxy) par votre proxy.
 - Les [sauvegardes](sauvegardes.md) partent désormais sans visite. La destination actuelle devient un emplacement, sans ressaisie. Une ancienne ligne de `crontab` `backup --if-due` est devenue inutile.
 - Le service `app` a un contrôle de santé, visible avec `docker compose ps`.
+- L'option [offices en plusieurs langues](../administration/reglages.md#langues-des-offices) reste cochée.
+- Si la gestion des orgues a saisi des réservations pour un nom tapé, l'effacement automatique des demandes d'orgue s'arrête. Vérifiez la liste « À effacer prochainement » et activez-le de nouveau dans Réglages › Données personnelles.
+- Le champ **Office AELF** est rempli pour les types d'office dont le nom commence par messe, laudes, vêpres, complies… Vérifiez-le.
+- Pour le psaume et l'acclamation, réglez « reprend la partition de » sur le moment.
+- Le serveur doit pouvoir joindre `api.aelf.org` (lectures et calendrier) et GitHub (recherche de nouvelles versions).
 
 ## Revenir à la version précédente
 

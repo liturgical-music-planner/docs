@@ -11,6 +11,23 @@ Sur la page d'un office, **Composer** ouvre le programme sans quitter la page. I
 - La poignée ou les flèches changent l'ordre, « + » ajoute un chant au même moment, la croix retire la ligne. Une ligne peut ne contenir qu'un texte (« Silence »).
 - « Copier un autre programme » remplace les lignes affichées. Rien n'est enregistré avant le bouton.
 
+## Une même partition pour deux moments
+
+Quand une même page sert à deux chants, par exemple le psaume et l'acclamation, le second peut reprendre la partition du premier. Dans la liste **Partition** de la ligne, choisissez « Même partition que « … » ».
+
+Ce choix est proposé quand le moment a le réglage **reprend la partition de** (dans **Structure des offices**, sur le moment). Le programme le présélectionne et vous pouvez le changer à chaque ligne. Le PDF n'imprime la page qu'une fois. Il fait de même quand deux chants occupent les mêmes pages d'un recueil.
+
+Une nouvelle installation relie déjà l'acclamation au psaume. Après une mise à jour, faites ce réglage vous-même.
+
+## Programme fait hors de l'application (PDF)
+
+Si le programme est préparé dans un autre logiciel, les personnes qui composent les programmes peuvent l'envoyer en un seul PDF avec le bouton **Envoyer un PDF** de l'office.
+
+- Le PDF masque le programme saisi dans l'application. **Retirer le PDF** efface le fichier et fait revenir le programme saisi.
+- Il est visible dès l'envoi, sans étape de publication.
+- Les personnes connectées qui ont accès à l'office le voient, ainsi que les extérieurs affectés, avec leur lien, même sans droit sur les partitions. Personne d'autre ne le voit.
+- **Voir le programme (PDF)**, **Télécharger**, **Remplacer le PDF** et **Retirer le PDF** se trouvent sur l'office.
+
 ## Publication
 
 Un brouillon n'est visible que des personnes qui composent. Une fois le programme publié, chaque enregistrement qui le modifie prévient les personnes affectées. « Repasser en brouillon » le masque à l'équipe jusqu'à la prochaine publication ; elle en est prévenue, sauf si cette option est décochée dans Réglages, Répertoire. Si quelqu'un d'autre a modifié le programme entre-temps, l'application le signale avant d'écraser son travail.
@@ -33,6 +50,16 @@ Feuille de chants
 ## Lectures
 
 Pour les types d'office dont le programme type le demande, les références des lectures s'affichent au-dessus du programme. Elles sont saisies à la main.
+
+## Lectures d'AELF
+
+Sur la page d'un office ou de son programme, le bouton **Lectures** affiche les textes de la messe ou de l'office du jour. Il apparaît quand le type d'office a un champ **Office AELF** rempli.
+
+- L'application choisit la célébration d'après l'heure et la célébration de l'office. Les onglets permettent d'en changer. Si plusieurs jours ou plusieurs messes sont possibles, elle vous demande de choisir.
+- Les textes sont lus sur le site d'AELF au moment de la demande. Ils ne sont ni enregistrés ni repris dans les PDF, et portent la mention « Textes liturgiques © AELF, Paris ».
+- Il faut être connecté avec un compte. Les liens privés des extérieurs ne les affichent pas.
+- La zone (France par défaut) se règle dans Réglages › Général.
+- AELF publie ses textes environ dix mois à l'avance.
 
 ## Extérieurs
 

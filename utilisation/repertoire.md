@@ -57,4 +57,6 @@ Ils se gèrent dans **Structure des offices**. Les listes fournies sont libremen
 
 Un moment porte des **étiquettes** (messe, procession…) : cochez les existantes ou saisissez-en de nouvelles, séparées par des virgules. Une étiquette sans moment disparaît.
 
+Le réglage **reprend la partition de** sert quand [une même page vaut pour deux moments](programmes.md), par exemple le psaume et l'acclamation. Le moment choisi ne doit pas reprendre lui-même un autre moment.
+
 Le **programme type** d'un type d'office (bouton « Programme type » sur sa ligne, dans Types d'office) définit les moments affichés au début d'un programme. Ordonnez-les par glisser-déposer, indépendamment de l'ordre des moments. Les moments à ajouter sont groupés par étiquette (groupes repliables, filtre). « Copier depuis… » remplace le programme type par celui d'un autre type, après confirmation.
