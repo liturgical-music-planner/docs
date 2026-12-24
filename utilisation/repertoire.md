@@ -1,6 +1,12 @@
 # Répertoire
 
-La page **Répertoire** liste les chants. La recherche porte sur le titre, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
+La page **Répertoire** liste les chants. La recherche porte sur le titre, le nom de la messe, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
+
+### Trier et grouper
+
+La première liste choisit l'ordre : « Par titre », « Pas chantés depuis longtemps », « Par référence » ou « Par cote ». La liste **Grouper par** range les chants sous des intertitres : messe, moment, temps liturgique, recueil ou langue. L'ordre choisi s'applique dans chaque groupe.
+
+Un chant qui a plusieurs moments, temps, recueils ou langues apparaît dans chacun de ces groupes. Les chants sans valeur sont à la fin, par exemple sous « Sans messe ».
 
 ## Droits
 
@@ -25,9 +31,21 @@ La note d'un chant est visible par toutes les personnes qui voient le chant. N'y
 
 **Fusionner** réunit deux fiches en double : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
 
+### Messe
+
+Le champ **Messe** est facultatif. Pour un chant du commun (Kyrie, Gloria…), saisissez le nom de sa messe. Le chant s'affiche alors « Kyrie · Messe du Jubilé 2025 ». Les noms déjà saisis sont proposés à la frappe.
+
+Deux chants de même titre qui appartiennent à deux messes différentes ne sont pas signalés comme des doublons.
+
 ### Paroles
 
-Au dépôt d'une partition du répertoire, si les paroles du chant sont vides, elles sont extraites du PDF. Vérifiez-les : sous une portée à plusieurs voix ou langues, les mots peuvent être mélangés. Un PDF scanné est une image, les paroles sont alors à saisir. Des paroles existantes ne sont jamais remplacées, et rien n'est extrait d'une partition personnelle.
+Au dépôt d'une partition du répertoire, si les paroles du chant sont vides, elles sont extraites du PDF. Vérifiez-les : sous une portée à plusieurs voix ou langues, les mots peuvent être mélangés. Un PDF scanné est une image, les paroles sont alors à saisir. Des paroles existantes ne sont pas remplacées au dépôt, et rien n'est extrait d'une partition personnelle.
+
+Le relevé écarte les titres, les accords, les crédits, les repères et les numéros de page. Les paroles déjà enregistrées ne changent pas. Pour les relever de nouveau, ouvrez la fiche du chant et cliquez sur « Relever les paroles ». Choisissez la partition, relisez le texte, puis « Enregistrer » : il remplace les paroles actuelles.
+
+Dans les paroles, un retour à la ligne est conservé. Écrivez `**mot**` pour mettre en gras et `*mot*` pour mettre en italique.
+
+Les paroles sont imprimées sur la [feuille de chants](programmes.md#feuille-de-chants).
 
 ## Partitions
 
@@ -46,6 +64,8 @@ Sur la fiche d'un chant, chacun peut ajouter sa partition annotée. Elle n'est v
 ## Recueils
 
 Un recueil a un nom, un sigle et, s'il est scanné, son PDF entier. Dans le sommaire, choisissez « Numéro » (un nombre), « Référence » (texte libre, par exemple « 10 bis ») ou « Célébration », remplissez le champ, cherchez le chant et cliquez dessus. S'il n'existe pas, « Créer » ouvre sa fiche sur place. Rien n'est enregistré avant « Ajouter au sommaire » ou « Créer le chant et l'ajouter ».
+
+Le champ **Catégorie** est facultatif. Les catégories déjà saisies sont proposées à la frappe. Une catégorie qui n'est plus attribuée à aucun recueil n'est plus proposée. La liste des recueils se trie « Par nom », « Par sigle » ou « Par nombre de chants ». « Grouper par catégorie » la range sous des intertitres, avec « Sans catégorie » à la fin.
 
 Si vous indiquez les pages, le chant reçoit aussi la partition extraite du recueil. Il s'agit des pages du PDF, non des numéros imprimés. Le PDF s'affiche à côté du formulaire et garde sa position pendant les ajouts et retraits ; « Première page » et « Dernière page » remplissent les champs avec la page affichée.
 
@@ -67,7 +87,7 @@ Les filtres portent sur le texte (titre, auteur, cote, recueil), les personnes (
 2. Vérifiez l'aperçu : chants à ajouter, chants déjà présents, recueils, moments et temps liturgiques à ajouter, fonctions inconnues.
 3. Cliquez sur « Ajouter au répertoire », ou sur « Abandonner cet import ».
 
-L'import ne modifie rien de ce qui existe. Un chant est déjà présent s'il a le même titre, les mêmes auteurs et la même cote, ou le même titre et le même numéro dans un recueil sans auteur contraire. Il est alors laissé tel quel, partitions comprises. Un chant ajouté qui porte le titre d'un autre est signalé. Les recueils sont reconnus à leur sigle.
+L'import ne modifie rien de ce qui existe. Un chant est déjà présent s'il a le même titre, les mêmes auteurs et la même cote, ou le même titre et le même numéro dans un recueil sans auteur contraire. Deux chants de messes différentes restent distincts. Un chant déjà présent est laissé tel quel, partitions comprises. Un chant ajouté qui porte le titre d'un autre est signalé. Les recueils sont reconnus à leur sigle.
 
 Une partition réservée à des fonctions qui n'existent pas ici sera proposée à tous. Pour l'éviter, créez d'abord ces fonctions, puis rechargez l'aperçu.
 

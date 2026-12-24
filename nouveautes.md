@@ -20,6 +20,13 @@ Les changements de chaque version sont sur la
 - Effacement automatique étendu aux réservations saisies par la gestion, et bouton « Effacer ce demandeur ».
 - Application en français, italien, espagnol, anglais, allemand et néerlandais (traductions automatiques, corrections bienvenues).
 
+### 0.2.0-alpha.11
+
+- Champ [« Messe »](utilisation/repertoire.md#messe) sur les chants.
+- [Paroles](utilisation/repertoire.md#paroles) en gras et italique ; relevé dans les partitions amélioré.
+- [Feuille de chants](utilisation/programmes.md#feuille-de-chants) avec les paroles, réglage activé par défaut.
+- Liste des chants groupée ; catégorie, tri et groupement des recueils.
+
 ### 0.2.0-alpha.10
 
 - [Export du répertoire](utilisation/repertoire.md) avec filtres ; import avec aperçu, historique et suppression d'un import.

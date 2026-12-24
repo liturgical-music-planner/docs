@@ -45,7 +45,20 @@ Programme seul
 : La page de garde sans partitions, visible de qui voit le programme.
 
 Feuille de chants
-: Titres, références et notes du programme, sans les paroles. Le format se règle dans Réglages › Répertoire. En livret, quatre pages A5 sont disposées sur les deux faces d'une feuille A4 paysage, à imprimer recto verso et plier.
+: Le programme en couverture, avec les titres, références et notes, puis les paroles des chants. Voir [Feuille de chants](#feuille-de-chants).
+
+## Feuille de chants
+
+La première page reprend le programme. Les pages suivantes donnent les paroles, dans l'ordre du programme. Un chant placé deux fois n'est imprimé qu'une fois. Un chant sans paroles figure seulement au programme.
+
+Les paroles sont imprimées comme elles sont dans la fiche du chant, y compris les paroles [relevées dans un PDF](repertoire.md#paroles) et pas encore relues. Relisez-les avant d'imprimer.
+
+Deux réglages sont dans Réglages › Répertoire :
+
+- « Imprimer les paroles sur la feuille de chants », coché par défaut. Décoché, la feuille ne contient que le programme.
+- Le format de la feuille de chants : A4 paysage plié en livret (par défaut), A4 portrait ou A5 portrait.
+
+En livret, deux pages A5 sont placées sur chaque face d'une feuille A4 paysage. Imprimez recto verso. S'il y a plusieurs feuilles, gardez-les dans l'ordre et pliez-les ensemble.
 
 ## Lectures
 
