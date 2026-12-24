@@ -49,15 +49,17 @@ L'en-tête de la page de garde et de la feuille de chants se modifie dans Régla
 
 Une ligne dont une variable est vide disparaît. Les éléments décochés dans « Page de garde des programmes » sont retirés de l'en-tête.
 
-L'en-tête d'origine est compact : la date, le lieu et les langues tiennent sur une ligne, sans le nom de l'organisation.
+L'en-tête d'origine est compact : le logo, le nom du service et de l'organisation, puis la date, le lieu et les langues sur une ligne.
 
 ## Exporter un programme
 
 Un programme ne s'exporte (PDF, feuille de chants, période) que si l'office est publié et que le programme est publié avec au moins un chant, ou remplacé par un PDF envoyé. Un brouillon ou un programme vide ne s'exporte pas, quel que soit le compte.
 
+Quand seul manque la publication de l'office, sa page le rappelle aux personnes qui composent les programmes ou publient le planning.
+
 ## Programmes d'une période
 
-Sur la page du planning, **Programmes (PDF)** réunit en un fichier les programmes d'une période, sans les partitions. Les dates proposées sont celles de la semaine ou du mois affiché. Le fichier contient les offices que vous pouvez ouvrir un à un, sans les offices annulés. Les programmes envoyés en PDF y sont repris tels quels.
+Sur la page du planning, **Programmes (PDF)** réunit en un fichier les programmes d'une période, sans les partitions. Les dates proposées sont celles de la semaine ou du mois affiché. Le fichier contient les offices que vous pouvez ouvrir un à un, sans les offices annulés. Les programmes envoyés en PDF y sont repris tels quels. Si des offices de la période ne peuvent pas être repris (office non publié, ou sans programme publié avec des chants), l'application les liste avant le téléchargement ; cliquez de nouveau sur **Télécharger** pour obtenir le fichier.
 
 La période est de 366 jours au plus. Les PDF envoyés qu'elle contient ne doivent pas dépasser 200 Mo au total.
 
