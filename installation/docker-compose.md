@@ -31,15 +31,24 @@ Il demande d'abord le jeton d'installation : la valeur de `JETON_INSTALLATION` d
 docker compose logs app
 ```
 
-Étapes :
+```{warning}
+Le jeton d'installation vaut un accès au serveur. Ne le partagez jamais.
+```
 
-1. compte administrateur, qui dispose de tous les droits ;
-2. nom de l'organisation et fuseau horaire ;
-3. serveur d'e-mails, facultatif. « Tester la connexion » et « Envoyer un essai » vérifient la saisie, comme dans Réglages › Serveur d'e-mails ;
-4. calendrier liturgique, facultatif : importer le calendrier de base et le [comparer chaque jour avec AELF](../utilisation/calendrier-liturgique.md#comparer-avec-aelf) ;
-5. fin.
+L'assistant pose une question par écran. Il propose d'abord « Nouvelle installation » ou « [Restaurer une sauvegarde](sauvegardes.md#depuis-le-navigateur-sur-une-instance-neuve) », puis demande le jeton.
 
-Après la création du compte, l'assistant répond 404 à toute autre personne. Si vous l'interrompez, terminez les réglages dans le menu Réglages.
+Pour une nouvelle installation, il demande ensuite :
+
+1. votre prénom et votre nom ;
+2. votre adresse e-mail ;
+3. votre mot de passe. Le compte administrateur, qui dispose de tous les droits, est créé à cette étape ;
+4. le nom de l'organisation ;
+5. la langue ;
+6. le fuseau horaire.
+
+Au dernier écran, « Configurer l'instance » ouvre l'[assistant de configuration](../administration/reglages.md#assistant-de-configuration). « Plus tard » mène à l'accueil. Le serveur d'e-mails et le calendrier liturgique se règlent dans l'assistant de configuration ou dans les réglages.
+
+Après la création du compte, l'assistant d'installation répond 404 à toute autre personne. Si vous l'interrompez, terminez les réglages dans le menu Réglages.
 
 ## 4. Vérifier
 

@@ -71,6 +71,35 @@ Si vous indiquez les pages, le chant reçoit aussi la partition extraite du recu
 
 Pour un psautier, « Célébration » propose les jours du calendrier liturgique : « 2e lundi avent » trouve « Lundi de la 2e semaine de l'Avent ». Ajoutez « , année A » si besoin. Un nom reconnu prend l'écriture du calendrier, un autre est conservé tel quel. Le sommaire est trié selon l'année liturgique et le chant est proposé en tête pour cette célébration.
 
+## Recueils personnalisés
+
+Un recueil personnalisé réunit des chants et des partitions déjà au répertoire, dans l'ordre voulu, par exemple pour un mariage ou un pèlerinage. Les droits sont ceux des recueils : « Voir les partitions » pour l'ouvrir, « Gérer le répertoire » pour le créer, le modifier ou le supprimer.
+
+1. Sur la page des recueils, cliquez sur « Nouveau recueil personnalisé ».
+2. Saisissez le titre et, si vous le souhaitez, le sous-titre, le lieu et la date.
+3. Ajoutez les chants avec « Ajouter un chant », puis mettez-les dans l'ordre avec la poignée ou les flèches.
+4. Pour chaque chant, cochez les partitions à inclure. Seules les partitions publiées sont proposées ; la principale est cochée d'office.
+5. Cliquez sur « Enregistrer ».
+
+Un recueil contient 300 chants au plus.
+
+Sur la page du recueil, « Partitions (PDF) » produit la version simple : page de garde, sommaire, puis partitions. « Optimisé pour impression en livret » fait commencer une partition de deux pages ou plus à gauche d'une double page, au besoin après une page blanche.
+
+### Page de garde
+
+Elle se modifie dans Réglages › Répertoire, champ de la page de garde des recueils personnalisés. Une ligne du champ donne une ligne du PDF. Champ vide : la page d'origine.
+
+| Variable | Remplacée par |
+|---|---|
+| `{logo}` | le logo |
+| `{equipe}` | le nom du service et de l'organisation |
+| `{titre}` | le titre du recueil |
+| `{lieu}` | le lieu |
+| `{date}` | la date |
+| `{livret}` | le sous-titre du recueil |
+
+Une ligne dont une variable est vide disparaît.
+
 ## Exporter et importer
 
 Ces deux boutons de la page **Répertoire** servent à copier des chants d'une instance à une autre.

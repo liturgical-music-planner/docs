@@ -26,6 +26,11 @@ Les changements de chaque version sont sur la
 - [Paroles](utilisation/repertoire.md#paroles) en gras et italique ; relevé dans les partitions amélioré.
 - [Feuille de chants](utilisation/programmes.md#feuille-de-chants) avec les paroles, réglage activé par défaut.
 - Liste des chants groupée ; catégorie, tri et groupement des recueils.
+- [Recueils personnalisés](utilisation/repertoire.md#recueils-personnalisés), en PDF simple ou à imprimer en livret.
+- [En-tête des programmes](utilisation/programmes.md#en-tête-du-pdf) modifiable, et [programmes d'une période](utilisation/programmes.md#programmes-dune-période) en un PDF.
+- [Réglages](administration/reglages.md) rangés en cartes, avec recherche.
+- [Installation](installation/docker-compose.md) une question par écran, avec restauration d'une sauvegarde.
+- [Assistant de configuration](administration/reglages.md#assistant-de-configuration).
 
 ### 0.2.0-alpha.10
 

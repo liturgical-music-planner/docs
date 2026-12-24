@@ -32,6 +32,28 @@ Si le programme est préparé dans un autre logiciel, les personnes qui composen
 
 Un brouillon n'est visible que des personnes qui composent. Une fois le programme publié, chaque enregistrement qui le modifie prévient les personnes affectées. « Repasser en brouillon » le masque à l'équipe jusqu'à la prochaine publication ; elle en est prévenue, sauf si cette option est décochée dans Réglages, Répertoire. Si quelqu'un d'autre a modifié le programme entre-temps, l'application le signale avant d'écraser son travail.
 
+## En-tête du PDF
+
+L'en-tête de la page de garde et de la feuille de chants se modifie dans Réglages › Répertoire, champ de l'en-tête des programmes. Une ligne du champ donne une ligne du PDF. Champ vide : l'en-tête d'origine.
+
+| Variable | Remplacée par |
+|---|---|
+| `{logo}` | le logo |
+| `{equipe}` | le nom du service et de l'organisation |
+| `{titre}` | l'office |
+| `{celebration}` | la célébration du jour |
+| `{date}` | la date et l'heure |
+| `{lieu}` | le lieu |
+| `{livret}` | les noms des recueils d'où viennent les chants |
+
+Une ligne dont une variable est vide disparaît. Les éléments décochés dans « Page de garde des programmes » sont retirés de l'en-tête.
+
+## Programmes d'une période
+
+Sur la page du planning, **Programmes (PDF)** réunit en un fichier les programmes d'une période, sans les partitions. Les dates proposées sont celles de la semaine ou du mois affiché. Le fichier contient les offices que vous pouvez ouvrir un à un, sans les offices annulés. Les programmes envoyés en PDF y sont repris tels quels.
+
+La période est de 366 jours au plus. Les PDF envoyés qu'elle contient ne doivent pas dépasser 200 Mo au total.
+
 ## Mes partitions (PDF)
 
 Chaque personne attendue peut ouvrir et télécharger un fichier unique : une page de garde avec le sommaire, puis ses partitions dans l'ordre. Pour chaque chant est retenue sa partition personnelle, à défaut celle réservée à sa fonction à cet office, à défaut celle choisie dans le programme. Un chant sans partition reste au sommaire avec une mention. Les numéros du sommaire sont les pages du fichier, rappelées en haut à droite de chaque partition. Le sommaire conserve la référence du recueil (« sigle numéro ») quand elle existe.
@@ -50,6 +72,8 @@ Feuille de chants
 ## Feuille de chants
 
 La première page reprend le programme. Les pages suivantes donnent les paroles, dans l'ordre du programme. Un chant placé deux fois n'est imprimé qu'une fois. Un chant sans paroles figure seulement au programme.
+
+Les paroles sont réservées aux personnes qui peuvent télécharger les partitions de l'office. Les autres obtiennent la feuille avec le programme seul.
 
 Les paroles sont imprimées comme elles sont dans la fiche du chant, y compris les paroles [relevées dans un PDF](repertoire.md#paroles) et pas encore relues. Relisez-les avant d'imprimer.
 
@@ -71,7 +95,7 @@ Sur la page d'un office ou de son programme, le bouton **Lectures** affiche les 
 - L'application choisit la célébration d'après l'heure et la célébration de l'office. Les onglets permettent d'en changer. Si plusieurs jours ou plusieurs messes sont possibles, elle vous demande de choisir.
 - Les textes sont lus sur le site d'AELF au moment de la demande. Ils ne sont ni enregistrés ni repris dans les PDF, et portent la mention « Textes liturgiques © AELF, Paris ».
 - Il faut être connecté avec un compte. Les liens privés des extérieurs ne les affichent pas.
-- La zone (France par défaut) se règle dans Réglages › Général.
+- La zone (France par défaut) se règle dans Réglages › Langue et calendrier.
 - AELF publie ses textes environ dix mois à l'avance.
 
 ## Extérieurs

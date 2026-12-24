@@ -183,6 +183,16 @@ Après une restauration, même interrompue, les envois sont suspendus : aucune s
 
 Les emplacements et la phrase secrète redeviennent ceux de la date de la sauvegarde. Sur la vraie instance, vérifiez les emplacements dans Réglages › Sauvegardes, puis cliquez sur « Reprendre les envois » et saisissez votre mot de passe de connexion. Sur une copie d'essai, [retirez-les](#sur-une-copie-dessai).
 
+## Depuis le navigateur, sur une instance neuve
+
+Tant qu'aucun compte n'existe, l'[assistant d'installation](docker-compose.md) propose « Restaurer une sauvegarde ». Il demande le jeton d'installation, le fichier `lmp-….sauvegarde` et la phrase secrète.
+
+- Recopiez d'abord la `CLE_SECRETE` de l'ancien `.env`. Sans elle, les mots de passe des services et la double authentification par application sont perdus.
+- Le fichier est limité à 2 Go. Le serveur doit avoir au moins quatre fois sa taille en place libre. Au-delà, utilisez la [commande](#sur-un-serveur-neuf).
+- Le dossier des fichiers envoyés doit être vide.
+
+Connectez-vous ensuite avec un compte de la sauvegarde, puis [reprenez les envois](#reprendre-les-envois).
+
 ## Sur un serveur neuf
 
 1. Installez Docker et récupérez `compose.yaml`.

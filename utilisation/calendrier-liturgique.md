@@ -8,7 +8,7 @@ La page **Calendrier liturgique** (droit donné au maître de chapelle) présent
 
 Dans l'onglet « Célébrations à régler », cliquez sur « Importer ou vérifier le calendrier ». La page liste les célébrations du calendrier de base (romain général et propre de France) qui manquent. Laissez cochées celles que vous voulez, puis cliquez sur « Importer les célébrations cochées ». Sans import, seuls les dimanches, les temps et la Semaine sainte s'affichent.
 
-L'assistant d'installation propose aussi cet import, à l'étape « Calendrier liturgique ». Un bandeau le rappelle aux personnes qui gèrent le calendrier, tant qu'il est à importer ou à vérifier.
+L'[assistant de configuration](../administration/reglages.md#assistant-de-configuration) propose aussi cet import. Un bandeau le rappelle aux personnes qui gèrent le calendrier, tant qu'il est à importer ou à vérifier.
 
 ## Comparer avec AELF
 
@@ -21,7 +21,7 @@ Rien ne change sans votre accord. Vos ajouts, modifications et suppressions l'em
 
 Le bouton « Revenir au calendrier calculé » retire tout ce qui a été repris d'AELF. Vos célébrations ne changent pas. Sans réponse d'AELF, ou au-delà de ce qu'il a publié (environ dix mois à l'avance), l'application calcule elle-même le calendrier.
 
-L'application compare aussi chaque jour les dates qu'AELF vient de publier, après l'import du calendrier de base. Une différence est signalée par le bandeau et attend votre accord. Cette comparaison est activée par défaut et se désactive dans Réglages › Général. La zone (France par défaut) s'y règle aussi.
+L'application compare aussi chaque jour les dates qu'AELF vient de publier, après l'import du calendrier de base. Une différence est signalée par le bandeau et attend votre accord. Cette comparaison est activée par défaut et se désactive dans Réglages › Langue et calendrier. La zone (France par défaut) s'y règle aussi.
 
 ## Adapter
 

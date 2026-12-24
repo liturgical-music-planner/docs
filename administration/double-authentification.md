@@ -24,7 +24,7 @@ Chaque moyen affiche « activé depuis le [date] », sauf ceux activés avant l'
 
 ## Obligation
 
-Elle se règle dans Réglages › Général › Connexion (personne, administrateurs, tous). Les personnes concernées voient un rappel pendant 14 jours à compter de leur première page vue, après quoi seule l'activation reste accessible. Les extérieurs ne sont pas concernés.
+Elle se règle dans Réglages › Sécurité (personne, administrateurs, tous). Les personnes concernées voient un rappel pendant 14 jours à compter de leur première page vue, après quoi seule l'activation reste accessible. Les extérieurs ne sont pas concernés.
 
 Un administrateur soumis à l'obligation doit avoir l'application et ne peut pas la retirer. L'e-mail seul ne suffit pas, mais peut s'y ajouter : un administrateur qui n'a que l'e-mail se connecte encore par code e-mail, puis, passé le délai, n'accède qu'à la page d'ajout de l'application. Pour les autres comptes, l'un ou l'autre moyen suffit. Sans obligation, un administrateur garde le choix.
 
