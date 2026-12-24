@@ -2,7 +2,7 @@
 
 La page **Répertoire** liste les chants. La recherche porte sur le titre, le nom de la messe, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
 
-### Trier et grouper
+## Trier et grouper
 
 La première liste choisit l'ordre : « Par titre », « Pas chantés depuis longtemps », « Par référence » ou « Par cote ». La liste **Grouper par** range les chants sous des intertitres : messe, moment, temps liturgique, recueil ou langue. L'ordre choisi s'applique dans chaque groupe.
 
