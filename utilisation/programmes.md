@@ -44,9 +44,16 @@ L'en-tête de la page de garde et de la feuille de chants se modifie dans Régla
 | `{celebration}` | la célébration du jour |
 | `{date}` | la date et l'heure |
 | `{lieu}` | le lieu |
+| `{langues}` | les langues de l'office |
 | `{livret}` | les noms des recueils d'où viennent les chants |
 
 Une ligne dont une variable est vide disparaît. Les éléments décochés dans « Page de garde des programmes » sont retirés de l'en-tête.
+
+L'en-tête d'origine est compact : la date, le lieu et les langues tiennent sur une ligne, sans le nom de l'organisation.
+
+## Exporter un programme
+
+Un programme ne s'exporte (PDF, feuille de chants, période) que si l'office est publié et que le programme est publié avec au moins un chant, ou remplacé par un PDF envoyé. Un brouillon ou un programme vide ne s'exporte pas, quel que soit le compte.
 
 ## Programmes d'une période
 
