@@ -1,4 +1,4 @@
-# Commandes en ligne
+# Administrer depuis le serveur
 
 Ces commandes se lancent sur le serveur, dans le dossier qui contient `compose.yaml`. L'usage courant se fait dans l'application : les commandes servent au dépannage, à la restauration et aux scripts.
 

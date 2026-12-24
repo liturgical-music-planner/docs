@@ -7,7 +7,7 @@ La page **Répertoire** liste les chants. La recherche porte sur le titre, les a
 | Droit | Ce qu'il permet |
 |---|---|
 | Voir les partitions | Parcourir tout le répertoire. |
-| Gérer le répertoire | Chants, partitions, recueils, dépôt en lot, moments, temps et programmes types. |
+| Gérer le répertoire | Chants, partitions, recueils, dépôt en lot, export et import, moments, temps et programmes types. |
 | Publier les partitions proposées | Accepter ou refuser les demandes. |
 | Composer les programmes | Les programmes de tous les offices. |
 
@@ -50,6 +50,32 @@ Un recueil a un nom, un sigle et, s'il est scanné, son PDF entier. Dans le somm
 Si vous indiquez les pages, le chant reçoit aussi la partition extraite du recueil. Il s'agit des pages du PDF, non des numéros imprimés. Le PDF s'affiche à côté du formulaire et garde sa position pendant les ajouts et retraits ; « Première page » et « Dernière page » remplissent les champs avec la page affichée.
 
 Pour un psautier, « Célébration » propose les jours du calendrier liturgique : « 2e lundi avent » trouve « Lundi de la 2e semaine de l'Avent ». Ajoutez « , année A » si besoin. Un nom reconnu prend l'écriture du calendrier, un autre est conservé tel quel. Le sommaire est trié selon l'année liturgique et le chant est proposé en tête pour cette célébration.
+
+## Exporter et importer
+
+Ces deux boutons de la page **Répertoire** servent à copier des chants d'une instance à une autre.
+
+### Exporter
+
+**Exporter** produit un fichier zip des chants choisis, avec leurs partitions publiées. Les partitions personnelles non publiées n'y sont pas. Le PDF d'un recueil est joint en entier s'il sert à un chant exporté.
+
+Les filtres portent sur le texte (titre, auteur, cote, recueil), les personnes (auteur, compositeur, arrangeur, harmonisateur), les recueils, les moments, les temps liturgiques, les langues, la présence d'une partition et les chants archivés. Plusieurs choix dans un même filtre s'ajoutent ; des filtres différents se cumulent. Sans filtre, tous les chants non archivés sont exportés. Le nombre de chants retenus s'affiche avant le bouton « Télécharger ».
+
+### Importer
+
+1. Ouvrez **Importer**, choisissez le fichier zip et cliquez sur « Envoyer et vérifier ». Rien n'est encore ajouté.
+2. Vérifiez l'aperçu : chants à ajouter, chants déjà présents, recueils, moments et temps liturgiques à ajouter, fonctions inconnues.
+3. Cliquez sur « Ajouter au répertoire », ou sur « Abandonner cet import ».
+
+L'import ne modifie rien de ce qui existe. Un chant est déjà présent s'il a le même titre, les mêmes auteurs et la même cote, ou le même titre et le même numéro dans un recueil sans auteur contraire. Il est alors laissé tel quel, partitions comprises. Un chant ajouté qui porte le titre d'un autre est signalé. Les recueils sont reconnus à leur sigle.
+
+Une partition réservée à des fonctions qui n'existent pas ici sera proposée à tous. Pour l'éviter, créez d'abord ces fonctions, puis rechargez l'aperçu.
+
+Le fichier est limité à 2 Go et 10 000 fichiers, et chaque PDF à la taille maximale réglée dans l'application. Au-delà de 2 Go, exportez en plusieurs fois avec les filtres. Un nouvel envoi remplace votre import non confirmé.
+
+### Historique et suppression d'un import
+
+La page **Importer** liste les imports. Ouvrez-en un pour voir les chants ajoutés. « Supprimer cet import » affiche ce qui sera supprimé avant confirmation. Les chants placés dans un programme ou modifiés depuis l'import sont gardés.
 
 ## Moments, temps et programmes types
 

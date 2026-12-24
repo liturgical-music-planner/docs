@@ -20,4 +20,11 @@ Les changements de chaque version sont sur la
 - Effacement automatique étendu aux réservations saisies par la gestion, et bouton « Effacer ce demandeur ».
 - Application en français, italien, espagnol, anglais, allemand et néerlandais (traductions automatiques, corrections bienvenues).
 
+### 0.2.0-alpha.10
+
+- [Export du répertoire](utilisation/repertoire.md) avec filtres ; import avec aperçu, historique et suppression d'un import.
+- Planning du mois : sélection de plusieurs offices pour [affecter ou supprimer](utilisation/affecter.md), et affectation sur toute une série.
+- Serveur d'e-mails : certificat d'une autorité interne, et « Tester la connexion ».
+- Expérimental, versions alpha et bêta seulement : [connecteur MCP pour assistants](administration/assistants.md), réservé aux administrateurs.
+
 Avant de mettre à jour, lisez [Passer de la 0.1 à la 0.2.0](installation/mise-a-jour.md).

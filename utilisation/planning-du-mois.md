@@ -17,6 +17,8 @@ Les onglets affichent un groupe ou un type d'office. Seuls les types déjà util
 
 Avec le droit d'affecter, un clic sur un nom ou sur « À pourvoir » modifie l'affectation sur place. Un clic dans le reste de la case ouvre l'office ; la flèche à gauche de son titre ramène à la page précédente.
 
+« Sélectionner » permet d'[affecter une personne à plusieurs offices ou d'en supprimer plusieurs](affecter.md).
+
 ## Affichage
 
 Pour chaque type, « Dans le planning du mois » choisit l'affichage en colonnes, sur une ligne propre, ou en résumé (état seulement).

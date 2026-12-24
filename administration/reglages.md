@@ -117,12 +117,15 @@ Réservée aux administrateurs. Sans serveur, aucun e-mail ne part.
 | Champ | Contenu |
 |---|---|
 | Serveur | Nom du serveur SMTP. Vide : aucun envoi. |
-| Port | 587 par défaut. 465 utilise SSL ; sur les autres ports, TLS est activé quand un identifiant est indiqué. |
+| Port | 587 par défaut. 465 utilise SSL ; sur les autres ports, TLS est activé quand un identifiant ou un certificat d'autorité est indiqué. |
 | Identifiant | Facultatif. |
 | Mot de passe | Chiffré en base, jamais réaffiché. Vide : le mot de passe enregistré est gardé. Si le serveur ou le port change, il faut le ressaisir ou l'effacer. |
 | Expéditeur | Une adresse, ou `Nom <adresse>`. Vide : l'identifiant, sinon `webmaster@localhost`. |
+| Certificat d'autorité | Facultatif, au format PEM. Voir ci-dessous. |
 
-« Tester la connexion » vérifie la connexion et l'authentification avec la saisie en cours. « Envoyer un essai » envoie un e-mail à l'adresse du compte connecté. Ces deux boutons n'enregistrent rien et partagent la limite d'essais de « Tester les envois ». Les trois actions demandent le mot de passe du compte.
+Remplissez **Certificat d'autorité** seulement si une autorité interne a émis le certificat du serveur. Collez le certificat de cette autorité, de `-----BEGIN CERTIFICATE-----` à `-----END CERTIFICATE-----`, sans clé privée. Il s'ajoute aux autorités habituelles, pour les e-mails seulement. La connexion est alors toujours chiffrée, même sans identifiant.
+
+« Tester la connexion » vérifie, avec la saisie en cours, la connexion, l'authentification et l'acceptation de l'expéditeur et de votre adresse par le serveur. Aucun message ne part. « Envoyer un essai » envoie un e-mail à l'adresse du compte connecté. Ces deux boutons n'enregistrent rien et partagent la limite d'essais de « Tester les envois ». Les trois actions demandent le mot de passe du compte.
 
 ## Copie de débogage
 
@@ -135,6 +138,10 @@ Réservée aux administrateurs, c'est le premier onglet, ouvert par « Réglages
 La partie « Version de l'application » affiche la version installée. S'il en existe une plus récente, elle affiche ses nouveautés et les commandes à copier pour [mettre à jour](../installation/mise-a-jour.md). L'application ne se met jamais à jour seule. Les versions alpha et bêta ne sont proposées qu'à une instance qui en utilise déjà une.
 
 « Tester les envois » envoie un e-mail d'essai à l'administrateur connecté et teste les emplacements de sauvegarde (5 essais par 10 minutes). Le simple affichage de la page ne contacte aucun service.
+
+## Fonctionnalités expérimentales
+
+Réservée aux administrateurs, dans les versions alpha et bêta seulement. Elle active le [connecteur pour assistants](assistants.md). Ne l'activez pas sur une instance en service réel.
 
 ## Sauvegardes
 

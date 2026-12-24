@@ -213,4 +213,4 @@ Donnez aussi à la copie son propre dossier de sauvegardes (`DOSSIER_HOTE_SAUVEG
 
 ## Après une restauration
 
-L'effacement automatique des données est relancé. Refaites les anonymisations et effacements manuels postérieurs à la date de la sauvegarde. Tous les utilisateurs doivent se reconnecter.
+L'effacement automatique des données est relancé. Refaites les anonymisations et effacements manuels postérieurs à la date de la sauvegarde. Tous les utilisateurs doivent se reconnecter. Les [assistants](../administration/assistants.md) perdent leur accès : chaque administrateur doit autoriser les siens de nouveau.

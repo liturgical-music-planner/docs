@@ -13,6 +13,29 @@ Ces règles s'appliquent aussi au déplacement ou au rétablissement d'un office
 
 Une personne choisie à un poste disparaît des autres listes du même office. Un réglage permet de lui attribuer plusieurs postes, mais jamais deux fois le même.
 
+## Plusieurs offices à la fois
+
+Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices.
+
+### Affecter
+
+1. Cochez les offices, puis cliquez sur « Affecter à… ».
+2. Choisissez la fonction et la personne. La liste indique sur combien d'offices chacun est disponible et son nombre de services sur la période.
+3. Cliquez sur « Voir l'aperçu ». Il donne, office par office, ce qui empêche l'affectation et les alertes. Les offices passés ne sont pas cochés d'avance.
+4. Cliquez sur « Affecter aux offices cochés ».
+
+La personne prend un poste libre de cette fonction partout où c'est possible et reçoit un seul message. Les offices non traités sont listés avec la raison.
+
+Sur la page d'un office en série, « Affecter quelqu'un sur toute la série » ouvre le même écran.
+
+### Supprimer
+
+1. Cochez les offices, puis cliquez sur « Supprimer ».
+2. Vérifiez la liste et cochez la case de confirmation.
+3. Cliquez sur « Supprimer les offices cochés ».
+
+Les offices et leurs équipes sont supprimés définitivement. Un office passé ne peut pas être supprimé.
+
 ## Règles de charge
 
 Elles portent sur le repos minimal entre deux jours de service, le nombre maximal de services par jour et par semaine et le nombre minimal de jours sans service par semaine. Elles se règlent dans Réglages, « Planning » (0 : aucune limite). Par défaut, seul le repos est défini, à 11 h. Si l'administrateur l'autorise (désactivé par défaut), la fiche d'un compte ou d'un extérieur peut avoir ses propres limites (vide : réglage général). Sur le planning, un bouton compte les dépassements et les met en évidence.
