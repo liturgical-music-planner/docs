@@ -13,42 +13,13 @@ Ces règles s'appliquent aussi au déplacement ou au rétablissement d'un office
 
 Une personne choisie à un poste disparaît des autres listes du même office. Un réglage permet de lui attribuer plusieurs postes, mais jamais deux fois le même.
 
-## Attribution des rôles
-
-Sur le planning, **Attribuer les rôles** ouvre les offices de la semaine ou du mois affiché. Il faut le droit d'affecter. Les champs de date changent la période, d'un an au plus. Les offices annulés ne sont pas affichés.
-
-Chaque choix est enregistré aussitôt. Personne n'est prévenu avant le bouton **Prévenir**.
-
-Deux vues sont proposées. L'application retient la dernière choisie.
-
-Grille
-: Une ligne par office, une colonne par fonction. Cliquez sur un nom ou sur « À pourvoir » pour changer l'affectation. « x postes à pourvoir » met ces postes en évidence.
-
-Par personne
-: Choisissez un rôle, puis une personne, et cliquez sur « Afficher ». La liste montre les offices où ce rôle existe. Cochez ou décochez chaque office. Sous chaque ligne : la raison d'un empêchement, les alertes et les autres personnes prévues à ce rôle.
-
-### Alertes et charge
-
-Le cadre **Alertes** liste, pour les offices à venir, les absences, les affectations au même moment et les personnes qui ont plusieurs rôles au même office. **Charge sur la période** donne le nombre d'offices de chaque personne et les [règles de charge](#règles-de-charge) dépassées.
-
-### Prévenir
-
-**Prévenir (n)** envoie à chaque personne concernée une seule notification, et un e-mail si l'instance en envoie. Les noms sont indiqués après « Pas encore prévenus ». La liste comprend les changements en attente sur les offices que vous voyez, y compris ceux faits par d'autres personnes. Un changement annulé avant l'envoi n'est pas annoncé. Les offices en brouillon sont annoncés à leur publication.
+Pour affecter plusieurs offices, ou une personne à toute une série, utilisez la page [Attribution des rôles](attribution.md).
 
 ## Plusieurs offices à la fois
 
-Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices, ou de composer des programmes. La sélection sert aussi à [préparer les programmes](programmes.md#préparer-les-programmes).
+Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices, ou de composer des programmes.
 
-### Affecter
-
-1. Cochez les offices, puis cliquez sur « Affecter à… ».
-2. Choisissez la fonction et la personne. La liste indique sur combien d'offices chacun est disponible et son nombre de services sur la période.
-3. Cliquez sur « Voir l'aperçu ». Il donne, office par office, ce qui empêche l'affectation et les alertes. Les offices passés ne sont pas cochés d'avance.
-4. Cliquez sur « Affecter aux offices cochés ».
-
-La personne prend un poste libre de cette fonction partout où c'est possible et reçoit un seul message. Les offices non traités sont listés avec la raison.
-
-Sur la page d'un office en série, « Affecter quelqu'un sur toute la série » ouvre le même écran.
+La sélection sert à [affecter une personne](attribution.md#par-personne) (« Affecter à… »), à [préparer les programmes](preparer-programmes.md) et à supprimer des offices.
 
 ### Supprimer
 

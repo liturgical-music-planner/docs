@@ -20,13 +20,29 @@ Les changements de chaque version sont sur la
 - Effacement automatique étendu aux réservations saisies par la gestion, et bouton « Effacer ce demandeur ».
 - Application en français, italien, espagnol, anglais, allemand et néerlandais (traductions automatiques, corrections bienvenues).
 
+### 0.2.0-alpha.13
+
+- [Recherche des chants par leurs paroles](utilisation/repertoire.md), et recherche à la saisie pour [fusionner](utilisation/repertoire.md#chants) deux fiches.
+- [Export du répertoire](utilisation/repertoire.md#exporter) : « Tout exporter » et filtres repliés.
+- [Attribution des rôles](utilisation/attribution.md) : filtres, choix direct dans la grille, charge en barres ou en tableau, vue « Par personne » en calendrier, qui remplace « Affecter à plusieurs offices ».
+- [Habitudes](utilisation/attribution.md#habitudes) d'affectation.
+- [Préparer les programmes](utilisation/preparer-programmes.md) : vues Composer, Liste et Récapitulatif, choix sur un agenda.
+- Moments du programme type et [postes](utilisation/offices.md#postes-selon-le-jour) réglés selon le jour.
+- [Répétition](utilisation/offices.md#3-créer-les-offices) d'un office revue.
+- [Programmes en PDF](utilisation/programmes.md#programmes-dune-période) : filtres et « Mes programmes ».
+- [Fiche de recueil](utilisation/repertoire.md#fiche-dun-recueil), couvertures, [annexes](utilisation/repertoire.md#annexes) et [actions sur plusieurs éléments](utilisation/repertoire.md#agir-sur-plusieurs-éléments).
+- [Lieux liés](utilisation/offices.md#lieux-liés) et [frise des orgues](utilisation/orgues.md#frise-par-orgue).
+- [Annuaire](utilisation/annuaire.md) : chaque ligne ouvre une fiche.
+- [Extérieurs](utilisation/exterieurs.md#supprimer-une-fiche) : un seul bouton « Supprimer ».
+- [Réglages](administration/reglages.md) regroupés.
+
 ### 0.2.0-alpha.12
 
-- Écran d'[attribution des rôles](utilisation/affecter.md#attribution-des-rôles), en grille ou par personne, avec alertes et envoi groupé des avis.
-- Page [« Préparer les programmes »](utilisation/programmes.md#préparer-les-programmes) : trois vues, messe entière, notes de réunion, publication groupée.
+- Écran d'[attribution des rôles](utilisation/attribution.md), en grille ou par personne, avec alertes et envoi groupé des avis.
+- Page [« Préparer les programmes »](utilisation/preparer-programmes.md) : trois vues, messe entière, notes de réunion, publication groupée.
 - Nouvelles installations : l'application n'a plus de [droits d'administration sur la base](installation/docker-compose.md#comptes-de-la-base-de-données).
 - Page [« Avant d'installer »](installation/avant-d-installer.md).
-- Seuils [« Chanté récemment » et « Bien connu »](utilisation/programmes.md#choisir-les-chants) réglables dans Réglages › Répertoire (8 semaines et 5 fois par défaut).
+- Seuils [« Chanté récemment » et « Bien connu »](utilisation/preparer-programmes.md#composer-un-programme) réglables dans Réglages › Répertoire (8 semaines et 5 fois par défaut).
 - [Changement d'adresse e-mail](administration/double-authentification.md#changement-dadresse-e-mail) : un avis part à l'ancienne adresse, sauf quand un administrateur change celle d'une autre personne.
 - [Lectures](utilisation/programmes.md#lectures-daelf) : aux premières vêpres, l'en-tête indique « Premières vêpres : » suivi du nom du jour suivant.
 - Pages plus rapides.

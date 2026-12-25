@@ -11,50 +11,9 @@ Sur la page d'un office, **Composer** ouvre le programme sans quitter la page. I
 - La poignée ou les flèches changent l'ordre, « + » ajoute un chant au même moment, la croix retire la ligne. Une ligne peut ne contenir qu'un texte (« Silence »).
 - « Copier un autre programme » remplace les lignes affichées. Rien n'est enregistré avant le bouton.
 
-## Préparer les programmes
+La recherche porte aussi sur les paroles.
 
-Cette page sert à préparer les programmes de plusieurs offices, par exemple en réunion. Elle demande le droit « Composer les programmes », ou un poste dont la fonction compose le programme de ses offices. Seuls les offices que vous pouvez composer sont proposés, sans les offices annulés.
-
-Il y a deux façons de choisir les offices :
-
-- dans le menu, **Préparer les programmes** : indiquez les dates et les types d'office, puis « Commencer » ;
-- dans la vue **Mois** du planning : « Sélectionner », cochez les offices, puis « Préparer les programmes ».
-
-### Les trois vues
-
-Un office
-: Un programme à la fois, avec « Précédent » et « Suivant ».
-
-Liste
-: La liste des offices et leur état reste affichée à côté du programme.
-
-Tableau
-: Les moments en lignes, les offices en colonnes. Cliquez sur un office pour le modifier.
-
-L'application retient la vue choisie.
-
-### Choisir les chants
-
-La recherche **Chercher un chant** reste ouverte à côté du programme. La ligne en cours est indiquée en haut. Un clic sur un chant le place sur cette ligne et passe à la suivante.
-
-Les chants prévus pour le jour viennent en tête, puis ceux du temps liturgique. Ensuite, un chant chanté dans les 8 semaines avant l'office descend, et un chant chanté 5 fois ou plus remonte. Ces deux seuils se règlent dans Réglages › Répertoire. Chaque chant indique son usage passé, avec les mentions « Prévu pour ce jour », « Chanté récemment » et « Bien connu ». « Tout afficher » ouvre tout le répertoire.
-
-La partition et la note sont repliées sous **Partition et note**.
-
-### Autour du programme
-
-Le jour et le temps liturgiques sont indiqués en haut. Les autres aides sont à côté du programme, ou au-dessus sur un écran étroit.
-
-- **Offices voisins** : les programmes précédent et suivant qui contiennent des chants.
-- **Notes de réunion** : un texte propre à l'office, enregistré automatiquement, visible des seuls comptes qui composent ce programme.
-- **Messe entière** : choisissez une messe, puis « Poser sur cet office ». Ses chants sont placés sur les moments correspondants. Les lignes déjà remplies sont gardées, sauf si vous cochez « Remplacer aussi les lignes déjà remplies ». Cette aide apparaît quand des chants ont une [messe](repertoire.md#messe) et un moment.
-- **Lectures** : les références et, si le type d'office le permet, les [textes d'AELF](#lectures-daelf).
-
-### Enregistrement et publication
-
-Sur un brouillon, chaque choix est enregistré aussitôt et personne n'est prévenu. Sur un programme déjà publié, rien n'est enregistré avant « Enregistrer » ; les personnes affectées sont alors prévenues.
-
-Pour publier plusieurs brouillons, cliquez sur **Publier…**, cochez les programmes, puis « Publier les programmes cochés ». Chaque personne affectée reçoit un seul avis pour tous ses offices. Aucun avis ne part pour un office en brouillon ou terminé. Un programme sans chant ne peut pas être coché. Un programme modifié entre-temps n'est pas publié : relisez-le, puis recommencez.
+Pour préparer plusieurs offices à la suite, voir [Préparer les programmes](preparer-programmes.md).
 
 ## Une même partition pour deux moments
 
@@ -104,7 +63,17 @@ Quand seul manque la publication de l'office, sa page le rappelle aux personnes 
 
 ## Programmes d'une période
 
-Sur la page du planning, **Programmes (PDF)** réunit en un fichier les programmes d'une période, sans les partitions. Les dates proposées sont celles de la semaine ou du mois affiché. Le fichier contient les offices que vous pouvez ouvrir un à un, sans les offices annulés. Les programmes envoyés en PDF y sont repris tels quels. Si des offices de la période ne peuvent pas être repris (office non publié, ou sans programme publié avec des chants), l'application les liste avant le téléchargement ; cliquez de nouveau sur **Télécharger** pour obtenir le fichier.
+Sur la page du planning, **Programmes (PDF)** réunit en un fichier les programmes d'une période, sans les partitions. Les dates proposées sont celles de la semaine ou du mois affiché.
+
+Trois filtres réduisent le fichier :
+
+- **Offices** : un groupe ou un type d'office ;
+- **Dimanches et fêtes seulement** ;
+- **Seulement ceux qui me concernent** : les offices où vous tenez un poste.
+
+Sur l'accueil, **Mes programmes (PDF)** ouvre la même page avec ce dernier filtre coché.
+
+Le fichier contient les offices que vous pouvez ouvrir un à un, sans les offices annulés. Les programmes envoyés en PDF y sont repris tels quels. Si des offices de la période ne peuvent pas être repris (office non publié, ou sans programme publié avec des chants), l'application les liste avant le téléchargement ; cliquez de nouveau sur **Télécharger** pour obtenir le fichier.
 
 La période est de 366 jours au plus. Les PDF envoyés qu'elle contient ne doivent pas dépasser 200 Mo au total.
 

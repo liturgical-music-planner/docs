@@ -1,6 +1,8 @@
 # Réglages de l'instance
 
-La page **Réglages** présente une carte par rubrique. Cliquez sur une carte pour ouvrir sa page. Le champ « Chercher un réglage » trouve une rubrique ou un réglage d'après les mots saisis et mène à sa page.
+La page **Réglages** présente une carte par rubrique. « Vue d'ensemble » est en tête. Les autres cartes sont groupées : Application, Modules, Personnes et données, Envois, Maintenance. Le lien vers l'assistant de configuration est en bas de page.
+
+Cliquez sur une carte pour ouvrir sa page. Le champ « Chercher un réglage » trouve une rubrique ou un réglage d'après son nom ou des mots voisins et mène à sa page.
 
 Chaque rubrique est soumise à un droit : on peut confier « Identité » à quelqu'un sans lui ouvrir le reste. « Langue et calendrier », « Personnes et confirmations », « E-mails », « Données personnelles », « Sécurité », « Journal et débogage » et « Nouvelles versions » partagent le même droit. Les administrateurs ont en plus « Vue d'ensemble », « [Assistant de configuration](#assistant-de-configuration) », « Serveur d'e-mails » et « Sauvegardes ».
 
@@ -22,7 +24,7 @@ Seul un administrateur peut changer la langue de l'application, le fuseau horair
 
 ## Assistant de configuration
 
-L'assistant de configuration pose des questions une par une, puis prépare les réglages et une partie du contenu. Il est réservé aux administrateurs. Ouvrez-le par la carte « Assistant de configuration » des Réglages, ou à la fin de l'[installation](../installation/docker-compose.md). Vous pouvez le relancer à tout moment.
+L'assistant de configuration pose des questions une par une, puis prépare les réglages et une partie du contenu. Il est réservé aux administrateurs. Ouvrez-le par le lien « Assistant de configuration » en bas des Réglages, ou à la fin de l'[installation](../installation/docker-compose.md). Vous pouvez le relancer à tout moment.
 
 Les questions portent sur :
 

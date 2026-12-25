@@ -22,3 +22,5 @@ Absences à valider
 
 Vos offices suivants
 : Affiché seulement aux personnes qui n'ont pas le droit de voir le planning.
+
+Le bouton **Mes programmes (PDF)** réunit les [programmes des offices où vous tenez un poste](programmes.md#programmes-dune-période).

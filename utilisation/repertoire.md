@@ -1,12 +1,24 @@
 # Répertoire
 
-La page **Répertoire** liste les chants. La recherche porte sur le titre, le nom de la messe, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
+La page **Répertoire** liste les chants. La recherche porte sur le titre, les paroles, le nom de la messe, les auteurs, la cote, les notes ou la référence d'un recueil (« ABC 123 »), sans tenir compte des accents ni des majuscules. Un chant trouvé par ses paroles est affiché avec un extrait du passage. La même recherche sert dans les programmes, les sommaires, les recueils personnalisés, la fusion et l'export. Les suggestions de chants s'affichent sous la forme « Sigle numéro · titre », ce qui distingue les chants de même titre qui ont une référence. Les filtres portent sur le moment et le temps liturgique. « Pas chantés depuis longtemps » place en tête les chants oubliés, « Sans partition » ne garde que ceux sans aucune partition au répertoire.
 
 ## Trier et grouper
 
 La première liste choisit l'ordre : « Par titre », « Pas chantés depuis longtemps », « Par référence » ou « Par cote ». La liste **Grouper par** range les chants sous des intertitres : messe, moment, temps liturgique, recueil ou langue. L'ordre choisi s'applique dans chaque groupe.
 
 Un chant qui a plusieurs moments, temps, recueils ou langues apparaît dans chacun de ces groupes. Les chants sans valeur sont à la fin, par exemple sous « Sans messe ».
+
+## Agir sur plusieurs éléments
+
+Avec le droit « Gérer le répertoire », cochez des lignes : une barre affiche le nombre d'éléments cochés et les actions possibles. « Vider la sélection » décoche tout.
+
+| Liste | Actions |
+|---|---|
+| Chants | Ajouter ou retirer un moment, un temps liturgique ou une messe ; ajouter à un recueil personnalisé ; archiver ou désarchiver ; supprimer. |
+| Recueils | Classer dans une catégorie ou la retirer ; rattacher comme annexe ; supprimer. |
+| Moments | Ajouter ou retirer une étiquette ; supprimer. |
+| Temps liturgiques | Supprimer. |
+| Types d'office | Ranger dans un groupe ; supprimer. |
 
 ## Droits
 
@@ -29,7 +41,7 @@ Si les couplets diffèrent du refrain, cochez en haut de la fiche ce qui change 
 
 La note d'un chant est visible par toutes les personnes qui voient le chant. N'y écrivez rien de confidentiel.
 
-**Fusionner** réunit deux fiches en double : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
+**Fusionner** réunit deux fiches en double. Cherchez l'autre chant par son titre, ses paroles ou sa référence, puis confirmez : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
 
 ### Messe
 
@@ -63,7 +75,25 @@ Sur la fiche d'un chant, chacun peut ajouter sa partition annotée. Elle n'est v
 
 ## Recueils
 
-Un recueil a un nom, un sigle et, s'il est scanné, son PDF entier. Dans le sommaire, choisissez « Numéro » (un nombre), « Référence » (texte libre, par exemple « 10 bis ») ou « Célébration », remplissez le champ, cherchez le chant et cliquez dessus. S'il n'existe pas, « Créer » ouvre sa fiche sur place. Rien n'est enregistré avant « Ajouter au sommaire » ou « Créer le chant et l'ajouter ».
+Un recueil a un nom, un sigle et, s'il est scanné, son PDF entier.
+
+La liste des recueils affiche les couvertures ; un bouton à icône passe à la vue liste. La recherche porte sur le nom, le sigle ou la catégorie. Vous pouvez aussi filtrer par catégorie et n'afficher que les recueils « Scannés ».
+
+### Fiche d'un recueil
+
+Un clic sur un recueil ouvre sa fiche : couverture, sigle, catégorie, nombre de chants, PDF, annexes et sommaire. « Modifier le sommaire » ouvre la page d'ajout des chants.
+
+La couverture est l'image envoyée dans « Modifier » (JPEG, PNG ou WebP, 15 Mo au plus). Sans image, c'est la première page du PDF, ou à défaut un dessin avec le titre et le sigle.
+
+Pour corriger le PDF, utilisez le lien « Remplacer le PDF » de la fiche. L'application demande confirmation : si les pages sont décalées, les chants du sommaire renvoient à la mauvaise page.
+
+### Annexes
+
+Un recueil peut être l'annexe d'un autre, par exemple un recueil de contrechants. Choisissez le recueil principal dans « Annexe de ». L'annexe reste dans la liste des recueils, marquée comme annexe, et figure sur la fiche du recueil principal. Une annexe ne peut pas avoir d'annexe, et un recueil qui a des annexes ne peut pas en devenir une.
+
+### Sommaire
+
+Dans le sommaire, choisissez « Numéro » (un nombre), « Référence » (texte libre, par exemple « 10 bis ») ou « Célébration », remplissez le champ, cherchez le chant et cliquez dessus. S'il n'existe pas, « Créer » ouvre sa fiche sur place. Rien n'est enregistré avant « Ajouter au sommaire » ou « Créer le chant et l'ajouter ».
 
 Le champ **Catégorie** est facultatif. Les catégories déjà saisies sont proposées à la frappe. Une catégorie qui n'est plus attribuée à aucun recueil n'est plus proposée. La liste des recueils se trie « Par nom », « Par sigle » ou « Par nombre de chants ». « Grouper par catégorie » la range sous des intertitres, avec « Sans catégorie » à la fin.
 
@@ -106,9 +136,11 @@ Ces deux boutons de la page **Répertoire** servent à copier des chants d'une i
 
 ### Exporter
 
-**Exporter** produit un fichier zip des chants choisis, avec leurs partitions publiées. Les partitions personnelles non publiées n'y sont pas. Le PDF d'un recueil est joint en entier s'il sert à un chant exporté.
+**Tout exporter** télécharge tous les chants non archivés, sans filtre. Sinon, choisissez les chants avec les filtres, dont les listes sont repliées, puis cliquez sur « Télécharger la sélection ».
 
-Les filtres portent sur le texte (titre, auteur, cote, recueil), les personnes (auteur, compositeur, arrangeur, harmonisateur), les recueils, les moments, les temps liturgiques, les langues, la présence d'une partition et les chants archivés. Plusieurs choix dans un même filtre s'ajoutent ; des filtres différents se cumulent. Sans filtre, tous les chants non archivés sont exportés. Le nombre de chants retenus s'affiche avant le bouton « Télécharger ».
+L'export produit un fichier zip des chants choisis, avec leurs partitions publiées. Les partitions personnelles non publiées n'y sont pas. Le PDF d'un recueil est joint en entier s'il sert à un chant exporté.
+
+Les filtres portent sur le texte (titre, paroles, auteur, cote, recueil), les personnes (auteur, compositeur, arrangeur, harmonisateur), les recueils, les moments, les temps liturgiques, les langues, la présence d'une partition et les chants archivés. Plusieurs choix dans un même filtre s'ajoutent ; des filtres différents se cumulent. Sans filtre, tous les chants non archivés sont exportés. Le nombre de chants retenus s'affiche avant le bouton.
 
 ### Importer
 
@@ -135,3 +167,13 @@ Un moment porte des **étiquettes** (messe, procession…) : cochez les existant
 Le réglage **reprend la partition de** sert quand [une même page vaut pour deux moments](programmes.md), par exemple le psaume et l'acclamation. Le moment choisi ne doit pas reprendre lui-même un autre moment.
 
 Le **programme type** d'un type d'office (bouton « Programme type » sur sa ligne, dans Types d'office) définit les moments affichés au début d'un programme. Ordonnez-les par glisser-déposer, indépendamment de l'ordre des moments. Les moments à ajouter sont groupés par étiquette (groupes repliables, filtre). « Copier depuis… » remplace le programme type par celui d'un autre type, après confirmation.
+
+Sur une nouvelle installation, les moments de la messe portent l'étiquette « Messe ». Une mise à jour ne change pas vos étiquettes.
+
+### Jours d'un moment
+
+Sous chaque moment du programme type, choisissez les jours où il est prévu : tous les jours, « Dimanches », « Dimanches et solennités », « Dimanches, solennités et fêtes » ou « En semaine (hors solennités et fêtes) », et si besoin « sauf pendant l'Avent » ou « sauf pendant le Carême ». Ces exclusions ne s'appliquent ni aux solennités ni aux fêtes. La Semaine sainte compte avec le Carême.
+
+Pour une messe, « Appliquer les règles habituelles de la messe » règle le Gloria (dimanches, solennités et fêtes, sauf Avent et Carême) et la Prière universelle (dimanches et solennités). Une nouvelle installation a déjà ces règles.
+
+Un changement de règle ne modifie pas les programmes existants. L'application propose d'adapter les programmes à venir qui n'ont encore aucun chant ni texte : décochez ceux à laisser, puis cliquez sur « Adapter ces programmes ».

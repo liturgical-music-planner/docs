@@ -4,9 +4,13 @@
 
 **Occupation** affiche une semaine, pour tous les orgues, ceux d'un lieu ou un seul ; choisissez dans le menu, et une date pour afficher sa semaine. Les autres pages se filtrent de même : demandes et conflits par orgue ou lieu et par période, signalements par orgue ou lieu, genre et état, fiches par lieu ou par recherche.
 
-Tout office non annulé occupe tous les orgues de son lieu, même sans organiste et même en brouillon. Les personnes qui ne peuvent pas voir l'office lisent « Occupé ». Un office sans lieu n'occupe rien. Le temps pris avant et après l'office est réglable.
+Tout office non annulé occupe tous les orgues de son lieu, même sans organiste et même en brouillon. Un événement dans un [lieu lié](offices.md#lieux-liés) qui occupe le lieu de l'orgue compte aussi. Les personnes qui ne peuvent pas voir l'office lisent « Occupé ». Un office sans lieu n'occupe rien. Le temps pris avant et après l'office est réglable.
 
 Au-delà de six créneaux dans un jour, les cinq premiers sont affichés ; « Voir … de plus » déplie les autres et « Réduire » les replie. Les cases « offices », « réservations internes », « réservations publiques » et « entretiens » se cumulent pour filtrer par type ; aucune cochée affiche tout.
+
+### Frise par orgue
+
+Deux boutons à icône changent de vue : « Semaine en colonnes » et « Frise par orgue ». La frise a une ligne par orgue, groupée par lieu, et chaque lieu se replie. L'échelle est **Jour**, **Semaine** ou **Mois**. Les offices sont en trait plein, les réservations en pointillés, les entretiens en hachures. Un clic sur un créneau libre ouvre la réservation de cet orgue à cette date.
 
 ## Réserver
 
