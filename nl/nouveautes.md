@@ -3,7 +3,7 @@
 De wijzigingen van elke versie staan op de
 [pagina met versies](https://github.com/liturgical-music-planner/lmp/releases).
 
-### 0.2.0-alpha.13
+## 0.2.0-alpha.13
 
 - [Liederen zoeken op hun tekst](utilisation/repertoire.md), en zoeken tijdens het typen om twee fiches [samen te voegen](utilisation/repertoire.md#liederen).
 - [Export van het repertoire](utilisation/repertoire.md#exporteren): ‘Alles exporteren’ en ingeklapte filters.
