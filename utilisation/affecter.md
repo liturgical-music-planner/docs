@@ -29,7 +29,7 @@ Par personne
 
 ### Alertes et charge
 
-Le cadre **Alertes** liste, pour les offices à venir, les absences, les affectations au même moment et les personnes qui ont plusieurs rôles au même office. **Charge sur la période** donne le nombre d'offices de chaque personne et les [règles de charge](#regles-de-charge) dépassées.
+Le cadre **Alertes** liste, pour les offices à venir, les absences, les affectations au même moment et les personnes qui ont plusieurs rôles au même office. **Charge sur la période** donne le nombre d'offices de chaque personne et les [règles de charge](#règles-de-charge) dépassées.
 
 ### Prévenir
 
@@ -37,7 +37,7 @@ Le cadre **Alertes** liste, pour les offices à venir, les absences, les affecta
 
 ## Plusieurs offices à la fois
 
-Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices, ou de composer des programmes. La sélection sert aussi à [préparer les programmes](programmes.md#preparer-les-programmes).
+Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices, ou de composer des programmes. La sélection sert aussi à [préparer les programmes](programmes.md#préparer-les-programmes).
 
 ### Affecter
 

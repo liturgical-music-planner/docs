@@ -22,9 +22,9 @@ Les changements de chaque version sont sur la
 
 ### 0.2.0-alpha.12
 
-- Écran d'[attribution des rôles](utilisation/affecter.md#attribution-des-roles), en grille ou par personne, avec alertes et envoi groupé des avis.
-- Page [« Préparer les programmes »](utilisation/programmes.md#preparer-les-programmes) : trois vues, messe entière, notes de réunion, publication groupée.
-- Nouvelles installations : l'application n'a plus de [droits d'administration sur la base](installation/docker-compose.md#comptes-de-la-base-de-donnees).
+- Écran d'[attribution des rôles](utilisation/affecter.md#attribution-des-rôles), en grille ou par personne, avec alertes et envoi groupé des avis.
+- Page [« Préparer les programmes »](utilisation/programmes.md#préparer-les-programmes) : trois vues, messe entière, notes de réunion, publication groupée.
+- Nouvelles installations : l'application n'a plus de [droits d'administration sur la base](installation/docker-compose.md#comptes-de-la-base-de-données).
 
 ### 0.2.0-alpha.11
 
