@@ -21,7 +21,9 @@ Niets verandert zonder uw toestemming. Wat u zelf hebt toegevoegd, gewijzigd of 
 
 De knop ‘Terug naar de berekende kalender’ verwijdert alles wat van AELF is overgenomen. Uw liturgische vieringen veranderen niet. Zonder antwoord van AELF, of voorbij wat AELF heeft gepubliceerd (ongeveer tien maanden op voorhand), berekent de toepassing de kalender zelf.
 
-De toepassing vergelijkt ook elke dag de data die AELF net heeft gepubliceerd, na de import van de basiskalender. Een verschil wordt met de balk gemeld en wacht op uw toestemming. Deze vergelijking staat standaard aan en kunt u uitzetten bij Instellingen › Algemeen. De zone (standaard Frankrijk) stelt u daar ook in.
+De toepassing vergelijkt ook elke dag de data die AELF net heeft gepubliceerd, na de import van de basiskalender. Een verschil wordt met de balk gemeld en wacht op uw toestemming. Deze vergelijking staat standaard aan en kunt u uitzetten bij Instellingen › Taal en kalender. De zone (standaard Frankrijk) stelt u daar ook in.
+
+*Automatische vertaling, verbeteringen welkom.*
 
 ## Aanpassen
 

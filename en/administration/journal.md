@@ -9,6 +9,8 @@ The **Log** page is open to people who have the permission. Each line is one act
 | Info | Also: publications, cancellations, settings changes, accounts created. Default level. | 30 days |
 | Debug | Also: every creation, change and assignment. The log grows quickly. | 15 days |
 
-The level is chosen in Settings, "General". It applies only to new lines, and lower levels are not shown. Passwords, telephone numbers, reasons for absence and contacts are never copied; only the fact that they changed is noted.
+The level is chosen in Settings, "Log and debugging". It applies only to new lines, and lower levels are not shown. Passwords, telephone numbers, reasons for absence and contacts are never copied; only the fact that they changed is noted.
 
 Retention periods are set in the same place, in days, one per level (0: never erased), with no overall ceiling. The CNIL (the French data protection authority) recommends keeping a log for 6 months to 1 year. Expired lines are erased once a day, at the first visit. The log is stored in the database and included in backups; no file rotation is needed.
+
+*Automatic translation, corrections welcome.*

@@ -33,7 +33,7 @@ The database is migrated at start-up. Then check Settings › Overview.
 
 At step 3, replace the whole `compose.yaml` file with the 0.2.0 one, not just the version number. Keep your `.env` file: do not replace it with a generated file. If you have changed `compose.yaml`, carry your changes over.
 
-- The `SMTP_*` and `FUSEAU` variables are copied into the database at the first start, then ignored. Then check Settings › E-mail server and Settings › General.
+- The `SMTP_*` and `FUSEAU` variables are copied into the database at the first start, then ignored. Then check Settings › E-mail server and Settings › Language and calendar.
 - Only the domain of `URL_PUBLIQUE` is [accepted](configuration.md#accepted-domain). Connecting by `localhost`, by the IP address or by another name gives a 400 error. Before updating, check `URL_PUBLIQUE`, `DOMAINE` if you use the supplied proxy, or that your proxy [passes on the `Host` header](proxy-https.md#your-own-proxy).
 - [Backups](sauvegardes.md) now run without anyone visiting. The current destination becomes a location, with nothing to type again. An old `crontab` line with `backup --if-due` is no longer needed.
 - The `app` service has a health check, visible with `docker compose ps`.
@@ -55,3 +55,5 @@ docker compose up -d
 ```
 
 The command asks you to type `RESTAURER`, then the passphrase (see [Restore](sauvegardes.md#restore)). If the application then shows that sending is suspended, [resume it](sauvegardes.md#resume-sending).
+
+*Automatic translation, corrections welcome.*

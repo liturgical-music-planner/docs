@@ -8,4 +8,6 @@ Die Zwei-Faktor-Authentifizierung wird von keinem Konto verlangt.
 
 ## Wie man es behebt
 
-Verlangen Sie sie unter Einstellungen › Allgemein mindestens von den Administratoren (nur ein Administrator kann diese Einstellung ändern).
+Verlangen Sie sie unter Einstellungen › Sicherheit mindestens von den Administratoren (nur ein Administrator kann diese Einstellung ändern).
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

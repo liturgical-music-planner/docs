@@ -21,7 +21,9 @@ Nada cambia sin su acuerdo. Sus adiciones, modificaciones y supresiones tienen s
 
 El botón «Volver al calendario calculado» retira todo lo tomado de AELF. Sus celebraciones no cambian. Sin respuesta de AELF, o más allá de lo que ha publicado (unos diez meses de antelación), la aplicación calcula ella misma el calendario.
 
-La aplicación compara además cada día las fechas que AELF acaba de publicar, después de importar el calendario base. Una diferencia se señala con la banda y espera su acuerdo. Esta comparación está activada de forma predeterminada y se desactiva en Ajustes › General. La zona (Francia de forma predeterminada) también se configura allí.
+La aplicación compara además cada día las fechas que AELF acaba de publicar, después de importar el calendario base. Una diferencia se señala con la banda y espera su acuerdo. Esta comparación está activada de forma predeterminada y se desactiva en Ajustes › Idioma y calendario. La zona (Francia de forma predeterminada) también se configura allí.
+
+*Traducción automática, correcciones bienvenidas.*
 
 ## Adaptar
 

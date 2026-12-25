@@ -24,7 +24,7 @@ Bei jeder Aktivierung, jedem Hinzufügen, Entfernen, Ersetzen, Neuerzeugen der C
 
 ## Pflicht
 
-Sie wird unter Einstellungen › Allgemein › Anmeldung eingestellt (niemand, Administratoren, alle). Die betroffenen Personen sehen 14 Tage lang, ab ihrer ersten angesehenen Seite, eine Erinnerung; danach ist nur noch die Aktivierung zugänglich. Externe sind nicht betroffen.
+Sie wird unter Einstellungen › Sicherheit eingestellt (niemand, Administratoren, alle). Die betroffenen Personen sehen 14 Tage lang, ab ihrer ersten angesehenen Seite, eine Erinnerung; danach ist nur noch die Aktivierung zugänglich. Externe sind nicht betroffen.
 
 Ein Administrator, für den die Pflicht gilt, muss die App haben und kann sie nicht entfernen. E-Mail allein genügt nicht, kann aber hinzukommen: Ein Administrator, der nur E-Mail hat, meldet sich noch mit E-Mail-Code an und hat nach Ablauf der Frist nur noch Zugriff auf die Seite zum Hinzufügen der App. Für andere Konten genügt das eine oder das andere Verfahren. Ohne Pflicht behält ein Administrator die Wahl.
 
@@ -38,3 +38,5 @@ Um die Adresse eines Kontos zu ändern, das seine Codes per E-Mail erhält, brau
 - Nach 30 abgelehnten Codes innerhalb von 24 Stunden wird das Konto 24 Stunden gesperrt. Die Person erhält bei der ersten Sperre eine E-Mail. „Passwort vergessen“ (neues Passwort) hebt die Sperre auf.
 - Hat die Person keinen Zugriff mehr auf ihr Konto, klickt ein Administrator (Recht „Rechte zuweisen“) unter Benutzer auf „Zwei-Faktor-Authentifizierung entfernen“ und sendet dann einen neuen Zugangslink.
 - Für den letzten Administrator führen Sie auf dem Server folgenden Befehl aus, der das Konto auch zum Administrator macht: `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

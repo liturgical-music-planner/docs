@@ -24,7 +24,7 @@ At each activation, addition, removal, replacement, regeneration of codes or rem
 
 ## Making it compulsory
 
-This is set in Settings › General (nobody, administrators, everyone). The people concerned see a reminder for 14 days from the first page they view, after which only the activation page is accessible. Guests are not concerned.
+This is set in Settings › Security (nobody, administrators, everyone). The people concerned see a reminder for 14 days from the first page they view, after which only the activation page is accessible. Guests are not concerned.
 
 An administrator subject to the requirement must have the app and cannot remove it. E-mail alone is not enough, but can be added to it: an administrator who has only e-mail still signs in with an e-mailed code, then, once the period has passed, can reach only the page for adding the app. For other accounts, either method is enough. Where there is no requirement, an administrator may choose.
 
@@ -38,3 +38,5 @@ Changing the address of an account that receives its codes by e-mail also requir
 - After 30 refused codes in 24 hours, the account is blocked for 24 hours. The person receives an e-mail at the first block. "Forgotten password" (new password) lifts the block.
 - If the person can no longer access their account, an administrator ("Assign permissions" permission) clicks "Remove two-factor authentication" in Users, then sends a new access link.
 - For the last administrator, run the following command on the server, which also makes the account an administrator: `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.
+
+*Automatic translation, corrections welcome.*

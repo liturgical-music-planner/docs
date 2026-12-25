@@ -33,7 +33,7 @@ De database wordt bij het starten omgezet. Controleer daarna Instellingen › Ov
 
 Vervang in stap 3 het hele bestand `compose.yaml` door dat van 0.2.0, niet alleen het versienummer. Houd uw bestand `.env`: vervang het niet door een gegenereerd bestand. Hebt u `compose.yaml` aangepast, neem uw wijzigingen dan over.
 
-- De variabelen `SMTP_*` en `FUSEAU` worden bij de eerste start naar de database gekopieerd en daarna genegeerd. Controleer daarna Instellingen › E-mailserver en Instellingen › Algemeen.
+- De variabelen `SMTP_*` en `FUSEAU` worden bij de eerste start naar de database gekopieerd en daarna genegeerd. Controleer daarna Instellingen › E-mailserver en Instellingen › Taal en kalender.
 - Alleen het domein van `URL_PUBLIQUE` wordt [aanvaard](configuration.md#aanvaard-domein). Een verbinding via `localhost`, het IP-adres of een andere naam geeft een fout 400. Controleer vóór het bijwerken `URL_PUBLIQUE`, `DOMAINE` met de meegeleverde proxy, of het [doorgeven van de header `Host`](proxy-https.md#uw-eigen-proxy) door uw proxy.
 - De [back-ups](sauvegardes.md) vertrekken nu zonder bezoek. De huidige bestemming wordt een locatie, zonder opnieuw in te voeren. Een oude `crontab`-regel `backup --if-due` is niet meer nodig.
 - De dienst `app` heeft een gezondheidscontrole, zichtbaar met `docker compose ps`.
@@ -55,3 +55,5 @@ docker compose up -d
 ```
 
 De opdracht vraagt u `RESTAURER` te typen en daarna de wachtwoordzin (zie [Terugzetten](sauvegardes.md#terugzetten)). Als de toepassing daarna zegt dat de verzendingen onderbroken zijn, [hervat ze dan](sauvegardes.md#verzendingen-hervatten).
+
+*Automatische vertaling, verbeteringen welkom.*

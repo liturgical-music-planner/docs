@@ -33,7 +33,7 @@ Il database viene migrato all'avvio. Controllate poi Impostazioni › Panoramica
 
 Al passaggio 3, sostituite l'intero file `compose.yaml` con quello della 0.2.0, non solo il numero di versione. Tenete il vostro file `.env`: non sostituitelo con un file generato. Se avevate modificato `compose.yaml`, riportate le vostre modifiche.
 
-- Le variabili `SMTP_*` e `FUSEAU` sono copiate nel database al primo avvio, poi ignorate. Controllate poi Impostazioni › Server di posta e Impostazioni › Generale.
+- Le variabili `SMTP_*` e `FUSEAU` sono copiate nel database al primo avvio, poi ignorate. Controllate poi Impostazioni › Server di posta e Impostazioni › Lingua e calendario.
 - È [accettato](configuration.md#dominio-accettato) solo il dominio di `URL_PUBLIQUE`. Un accesso tramite `localhost`, l'indirizzo IP o un altro nome dà un errore 400. Prima di aggiornare, controllate `URL_PUBLIQUE`, `DOMAINE` con il proxy fornito, o la [trasmissione dell'intestazione `Host`](proxy-https.md#il-vostro-proxy) da parte del vostro proxy.
 - I [backup](sauvegardes.md) ora partono senza bisogno di visite. La destinazione attuale diventa una destinazione dell'elenco, senza inserire di nuovo i dati. Una vecchia riga di `crontab` con `backup --if-due` non serve più.
 - Il servizio `app` ha un controllo di integrità, visibile con `docker compose ps`.
@@ -55,3 +55,5 @@ docker compose up -d
 ```
 
 Il comando chiede di digitare `RESTAURER`, poi la passphrase (vedi [Ripristinare](sauvegardes.md#ripristinare)). Se poi l'applicazione indica che gli invii sono sospesi, [riprendeteli](sauvegardes.md#riprendere-gli-invii).
+
+*Traduzione automatica, correzioni benvenute.*

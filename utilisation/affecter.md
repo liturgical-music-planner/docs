@@ -13,9 +13,31 @@ Ces règles s'appliquent aussi au déplacement ou au rétablissement d'un office
 
 Une personne choisie à un poste disparaît des autres listes du même office. Un réglage permet de lui attribuer plusieurs postes, mais jamais deux fois le même.
 
+## Attribution des rôles
+
+Sur le planning, **Attribuer les rôles** ouvre les offices de la semaine ou du mois affiché. Il faut le droit d'affecter. Les champs de date changent la période, d'un an au plus. Les offices annulés ne sont pas affichés.
+
+Chaque choix est enregistré aussitôt. Personne n'est prévenu avant le bouton **Prévenir**.
+
+Deux vues sont proposées. L'application retient la dernière choisie.
+
+Grille
+: Une ligne par office, une colonne par fonction. Cliquez sur un nom ou sur « À pourvoir » pour changer l'affectation. « x postes à pourvoir » met ces postes en évidence.
+
+Par personne
+: Choisissez un rôle, puis une personne, et cliquez sur « Afficher ». La liste montre les offices où ce rôle existe. Cochez ou décochez chaque office. Sous chaque ligne : la raison d'un empêchement, les alertes et les autres personnes prévues à ce rôle.
+
+### Alertes et charge
+
+Le cadre **Alertes** liste, pour les offices à venir, les absences, les affectations au même moment et les personnes qui ont plusieurs rôles au même office. **Charge sur la période** donne le nombre d'offices de chaque personne et les [règles de charge](#regles-de-charge) dépassées.
+
+### Prévenir
+
+**Prévenir (n)** envoie à chaque personne concernée une seule notification, et un e-mail si l'instance en envoie. Les noms sont indiqués après « Pas encore prévenus ». La liste comprend les changements en attente sur les offices que vous voyez, y compris ceux faits par d'autres personnes. Un changement annulé avant l'envoi n'est pas annoncé. Les offices en brouillon sont annoncés à leur publication.
+
 ## Plusieurs offices à la fois
 
-Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices.
+Dans la vue **Mois** du planning, « Sélectionner » affiche des cases à cocher : par office, par jour, par colonne ou pour tous les offices affichés. « Avec toute leur série à venir » ajoute les offices à venir des mêmes séries. « Quitter la sélection » revient au planning. Le bouton demande le droit d'affecter ou de supprimer des offices, ou de composer des programmes. La sélection sert aussi à [préparer les programmes](programmes.md#preparer-les-programmes).
 
 ### Affecter
 

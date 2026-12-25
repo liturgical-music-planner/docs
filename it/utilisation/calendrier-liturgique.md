@@ -21,7 +21,9 @@ Nulla cambia senza il vostro consenso. Le vostre aggiunte, modifiche ed eliminaz
 
 Il pulsante «Tornare al calendario calcolato» rimuove tutto ciò che è stato ripreso da AELF. Le vostre celebrazioni non cambiano. Senza risposta di AELF, o oltre quanto AELF ha pubblicato (circa dieci mesi in anticipo), l'applicazione calcola da sé il calendario.
 
-L'applicazione confronta inoltre ogni giorno le date che AELF ha appena pubblicato, dopo l'importazione del calendario di base. Una differenza è segnalata dalla fascia di avviso e attende il vostro consenso. Questo confronto è attivato per impostazione predefinita e si disattiva in Impostazioni › Generale. Lì si imposta anche la zona (Francia per impostazione predefinita).
+L'applicazione confronta inoltre ogni giorno le date che AELF ha appena pubblicato, dopo l'importazione del calendario di base. Una differenza è segnalata dalla fascia di avviso e attende il vostro consenso. Questo confronto è attivato per impostazione predefinita e si disattiva in Impostazioni › Lingua e calendario. Lì si imposta anche la zona (Francia per impostazione predefinita).
+
+*Traduzione automatica, correzioni benvenute.*
 
 ## Adattare
 

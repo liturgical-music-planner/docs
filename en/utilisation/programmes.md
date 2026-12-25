@@ -58,9 +58,11 @@ On the page of a service or of its programme, the **Readings** button shows the 
 - The application chooses the celebration from the time and celebration of the service. The tabs let you change it. If several days or several Masses are possible, it asks you to choose.
 - The texts are read from the AELF site when you ask for them. They are neither saved nor included in PDFs, and carry the notice "Textes liturgiques © AELF, Paris". They are in French.
 - You must be signed in with an account. Guests' private links do not show them.
-- The region (France by default) is set in Settings › General.
+- The region (France by default) is set in Settings › Language and calendar.
 - AELF publishes its texts about ten months ahead.
 
 ## Guests
 
 Through their access link, a guest sees the published programme of their services (collapsed; "View the songs" opens it), opens their scores and sees the names and roles of the rest of the team, without contact details. A programme in preparation shows "Not published". If they hold a position that puts programmes together, they can also edit the programme until the end of the service. This power belongs to anyone who has the link, which can be revoked and expires.
+
+*Automatic translation, corrections welcome.*

@@ -58,9 +58,11 @@ En la página de una celebración o de su programa, el botón **Lecturas** muest
 - La aplicación elige la celebración litúrgica según la hora y la celebración. Las pestañas permiten cambiarla. Si son posibles varios días o varias misas, le pide que elija.
 - Los textos se leen en el sitio de AELF en el momento de la petición. No se guardan ni se copian en los PDF, y llevan la mención «Textes liturgiques © AELF, Paris». Están en francés.
 - Hay que haber iniciado sesión con una cuenta. Los enlaces privados de las personas externas no los muestran.
-- La zona (Francia de forma predeterminada) se configura en Ajustes › General.
+- La zona (Francia de forma predeterminada) se configura en Ajustes › Idioma y calendario.
 - AELF publica sus textos con unos diez meses de antelación.
 
 ## Personas externas
 
 Con su enlace de acceso, una persona externa ve el programa publicado de sus celebraciones (plegado; «Ver los cantos» lo abre), abre sus partituras y ve los nombres y funciones del resto del equipo, sin datos de contacto. Un programa en preparación muestra «Sin publicar». Si ocupa un puesto que compone, también puede modificar el programa hasta el final de la celebración. Este poder lo tiene cualquier persona que posea el enlace, que sigue siendo revocable y caduca.
+
+*Traducción automática, correcciones bienvenidas.*

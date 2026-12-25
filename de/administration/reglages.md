@@ -1,16 +1,20 @@
 # Einstellungen der Instanz
 
-Die Seite **Einstellungen** ist in Rubriken unterteilt, für die jeweils ein Recht gilt: Man kann jemandem „Identität“ anvertrauen, ohne ihm den Rest zu öffnen. „Allgemein“, „E-Mails“ und „Personenbezogene Daten“ teilen dasselbe Recht. Die Administratoren haben zusätzlich „Übersicht“, „E-Mail-Server“ und „Sicherungen“.
+Die Seite **Einstellungen** ist in Rubriken unterteilt, für die jeweils ein Recht gilt: Man kann jemandem „Identität“ anvertrauen, ohne ihm den Rest zu öffnen. „Sprache und Kalender“, „Personen und Bestätigungen“, „E-Mails“, „Personenbezogene Daten“, „Sicherheit“, „Protokoll und Fehlersuche“ und „Neue Versionen“ teilen dasselbe Recht. Die Administratoren haben zusätzlich „Übersicht“, „E-Mail-Server“ und „Sicherungen“.
 
 | Rubrik | Inhalt |
 |---|---|
 | Identität | Name, Name des Dienstes, Logo, Symbol des Reiters, oberer Teil des Menüs, oberer Teil der Anmeldeseite (bei Bedarf abweichend), Farben. |
-| Allgemein | Zeitzone, Reihenfolge der Personen (Name oder Vorname), Wochenbeginn neuer Konten, Sprache der Anwendung, Sprachen der Gottesdienste, AELF-Region und Kalendervergleich, Suche nach neuen Versionen, „Schreiben an“, verpflichtende Zwei-Faktor-Authentifizierung, Debug-Kopie, Aktionen mit Rückfrage, Stufe des Protokolls und Aufbewahrungsdauer jeder Stufe. |
+| Sprache und Kalender | Sprache der Anwendung, Wochenbeginn neuer Konten, Zeitzone, Sprachen der Gottesdienste, AELF-Region und Kalendervergleich. |
+| Personen und Bestätigungen | Reihenfolge der Personen (Name oder Vorname), „Schreiben an“, Aktionen mit Rückfrage. |
 | Planung | Einteilungsmodus, mehrere Stellen je Person, Belastungsregeln, Fristen für Dringlichkeit und Erinnerungen, Gültigkeit der Links der Externen (standardmäßig 90 Tage). |
 | Repertoire | Aufbewahrung der letzten Noten eines bereits gesungenen Gesangs, Höchstgröße eines PDF (standardmäßig 500 MB, höchstens 1 000), Format des Liedblatts (standardmäßig A4 quer als Broschüre gefaltet, A4 oder A5 hoch), Import der Lesungsstellen, Benachrichtigung des Teams, wenn ein Programm wieder Entwurf wird, Inhalt des Deckblatts. |
 | Orgeln | Direkte oder zu bestätigende Reservierung (getrennt für Benutzer und Externe), Überschneidungen, Zeit vor und nach einem Gottesdienst (standardmäßig 20 und 0 Minuten), Vorlauf der Wartungserinnerungen (30 Tage). |
 | E-Mails | Layout, Fußzeile, Texte und Versand der E-Mails. |
 | Personenbezogene Daten | Rechtliche Seiten, Einwilligung, Aufbewahrungsdauern. |
+| Sicherheit | Verpflichtende Zwei-Faktor-Authentifizierung. |
+| Protokoll und Fehlersuche | Stufe des Protokolls, Aufbewahrungsdauer jeder Stufe, Debug-Kopie der E-Mails. |
+| Neue Versionen | Suche nach neuen Versionen und angekündigte Versionen. |
 
 ## Identität
 
@@ -20,19 +24,21 @@ Das Symbol des Reiters, das der Browser neben dem Seitentitel anzeigt, kann durc
 
 Das Feld für Name und Dienst wird über dem Namen der Organisation („Dienst // Organisation“) im Menü, in den E-Mails und in den PDF-Dateien angezeigt. Es ist standardmäßig leer.
 
-## Allgemein
-
-Die Zeitzone gilt für die angezeigten und per E-Mail gesendeten Uhrzeiten. Nach einer Änderung werden bereits eingegebene Gottesdienste verschoben angezeigt.
-
-Jede Person kann in ihrem Profil ihren Wochenbeginn (Montag oder Sonntag) ändern.
+## Personen und Bestätigungen
 
 Wer eine Seite mit nicht gespeicherten Änderungen verlässt, wird in der gesamten Anwendung um Bestätigung gebeten. Beim Schließen des Reiters und beim Zurückgehen erscheint die Frage des Browsers. „Abbrechen“ in einem Formular verwirft ohne Rückfrage.
 
 Eine Aktion, deren Rückfrage abgewählt ist, wird beim Klick ausgeführt. Manche Löschungen fragen immer nach: ein Team leeren, mehrere Termine einer Serie, die Gottesdienste einer Art, eine Notenausgabe, eine Sammlung oder eine Zeile ihres Inhaltsverzeichnisses löschen.
 
+## Sprache und Kalender
+
+Die Zeitzone gilt für die angezeigten und per E-Mail gesendeten Uhrzeiten. Nach einer Änderung werden bereits eingegebene Gottesdienste verschoben angezeigt.
+
+Jede Person kann in ihrem Profil ihren Wochenbeginn (Montag oder Sonntag) ändern.
+
 ### Sprache der Anwendung
 
-Die Anwendung gibt es auf Französisch, Italienisch, Spanisch, Englisch, Deutsch und Niederländisch. Der Administrator wählt die „Sprache der Anwendung“ im Installationsassistenten im Schritt „Organisation“ und danach unter Einstellungen › Allgemein. Jede Person kann unter [Mein Profil](../utilisation/menu.md) eine andere wählen.
+Die Anwendung gibt es auf Französisch, Italienisch, Spanisch, Englisch, Deutsch und Niederländisch. Der Administrator wählt die „Sprache der Anwendung“ im Installationsassistenten im Schritt „Organisation“ und danach unter Einstellungen › Sprache und Kalender. Jede Person kann unter [Mein Profil](../utilisation/menu.md) eine andere wählen.
 
 Die ohne Anmeldung geöffneten Seiten, darunter die privaten Links, richten sich nach der Sprache des Browsers. Kennt die Anwendung diese nicht, verwendet sie die vom Administrator eingestellte Sprache. Benachrichtigungen und E-Mails werden in der Sprache des Empfängers versendet.
 
@@ -126,7 +132,7 @@ Nur für Administratoren. Ohne Server wird keine E-Mail gesendet.
 
 ## Debug-Kopie
 
-Diese Einstellung (Einstellungen › Allgemein) verlangt das Recht „Debug-Kopie der E-Mails einstellen“, das nur Administratoren haben. Die angegebene Adresse erhält die Orgel-E-Mails als Blindkopie, nie die Konto-E-Mails (Codes, Zugangslinks, Passwort vergessen). Sie ist standardmäßig leer. Ein Hinweisbalken weist in den Einstellungen auf die Kopie hin; jede Änderung der Adresse und jede Kopie werden protokolliert.
+Diese Einstellung (Einstellungen › Protokoll und Fehlersuche) verlangt das Recht „Debug-Kopie der E-Mails einstellen“, das nur Administratoren haben. Die angegebene Adresse erhält die Orgel-E-Mails als Blindkopie, nie die Konto-E-Mails (Codes, Zugangslinks, Passwort vergessen). Sie ist standardmäßig leer. Ein Hinweisbalken weist in den Einstellungen auf die Kopie hin; jede Änderung der Adresse und jede Kopie werden protokolliert.
 
 ## Übersicht
 
@@ -143,3 +149,5 @@ Nur für Administratoren. Hier fügt man einen oder mehrere Speicherorte hinzu (
 Der Geheimsatz wird nicht aufbewahrt. Ohne ihn sind die Sicherungen unlesbar: Notieren Sie ihn außerhalb des Servers und bewahren Sie auch `.env` auf. Jeder Schritt verlangt erneut das Passwort des Kontos. Wird der Geheimsatz neu erzeugt, werden alle alten Sicherungen gelöscht, sobald eine neue gelungen ist.
 
 Die Seite zeigt je Speicherort den letzten Erfolg, den letzten Fehlschlag und die Liste der Sicherungen sowie die Schaltfläche „Jetzt sichern“. Die Sicherung läuft im Hintergrund: Laden Sie die Seite neu. Die Administratoren sehen einen Hinweisbalken, solange nichts eingerichtet ist, nach einem Fehlschlag oder wenn der letzte Erfolg älter ist als die Häufigkeit plus ein Tag. Ein Fehlschlag sendet ihnen außerdem eine Benachrichtigung und, wenn die Instanz E-Mails verschickt, eine E-Mail. Die [Wiederherstellung](../installation/sauvegardes.md) erfolgt über die Befehlszeile.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

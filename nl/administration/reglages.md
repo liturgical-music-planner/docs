@@ -1,16 +1,20 @@
 # Instellingen van de installatie
 
-De pagina **Instellingen** is in rubrieken verdeeld, elk met een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Algemeen’, ‘E-mails’ en ‘Persoonsgegevens’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘E-mailserver’ en ‘Back-ups’.
+De pagina **Instellingen** is in rubrieken verdeeld, elk met een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Taal en kalender’, ‘Personen en bevestigingen’, ‘E-mails’, ‘Persoonsgegevens’, ‘Beveiliging’, ‘Logboek en foutopsporing’ en ‘Nieuwe versies’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘E-mailserver’ en ‘Back-ups’.
 
 | Rubriek | Inhoud |
 |---|---|
 | Identiteit | Naam, naam van de dienst, logo, tabbladpictogram, bovenkant van het menu, bovenkant van de aanmeldpagina (zo nodig anders), kleuren. |
-| Algemeen | Tijdzone, volgorde van de personen (naam of voornaam), begindag van de week van nieuwe accounts, taal van de toepassing, talen van de vieringen, AELF-zone en vergelijking van de kalender, zoeken naar nieuwe versies, ‘Schrijven aan’, verplichte tweestapsverificatie, debugkopie, acties die een bevestiging vragen, niveau van het logboek en bewaartermijn per niveau. |
+| Taal en kalender | Taal van de toepassing, begindag van de week van nieuwe accounts, tijdzone, talen van de vieringen, AELF-zone en vergelijking van de kalender. |
+| Personen en bevestigingen | Volgorde van de personen (naam of voornaam), ‘Schrijven aan’, acties die een bevestiging vragen. |
 | Planning | Manier van toewijzen, meerdere taken per persoon, belastingregels, termijnen voor dringendheid en herinneringen, geldigheidsduur van de links van externen (standaard 90 dagen). |
 | Repertoire | Behoud van de laatste partituur van een al gezongen lied, maximale grootte van een PDF (standaard 500 MB, hoogstens 1 000), formaat van het zangblad (standaard liggend A4 gevouwen als boekje, of staand A4 of A5), import van de referenties van de lezingen, waarschuwing van het team als een programma weer concept wordt, inhoud van het voorblad. |
 | Orgels | Rechtstreekse reservering of na goedkeuring (apart ingesteld voor gebruikers en externen), overlappingen, tijd vóór en na een viering (standaard 20 en 0 minuten), termijn voor herinneringen aan onderhoud (30 dagen). |
 | E-mails | Opmaak, voettekst, teksten en verzendingen van de e-mails. |
 | Persoonsgegevens | Wettelijke pagina's, toestemming, bewaartermijnen. |
+| Beveiliging | Verplichte tweestapsverificatie. |
+| Logboek en foutopsporing | Niveau van het logboek, bewaartermijn per niveau, debugkopie van de e-mails. |
+| Nieuwe versies | Zoeken naar nieuwe versies en aangekondigde versies. |
 
 ## Identiteit
 
@@ -20,19 +24,21 @@ Het tabbladpictogram, dat de browser naast de titel van de pagina toont, kunt u 
 
 Het veld ‘Naam / dienst’ staat boven de naam van de organisatie (‘Dienst // Organisatie’) in het menu, de e-mails en de PDF's. Standaard is het leeg.
 
-## Algemeen
-
-De tijdzone geldt voor de uren die worden getoond en per e-mail verstuurd. Na een wijziging worden de al ingevoerde vieringen verschoven getoond.
-
-Iedereen kan in zijn profiel zijn begindag van de week wijzigen (maandag of zondag).
+## Personen en bevestigingen
 
 Als u een pagina verlaat met een niet opgeslagen wijziging, wordt overal in de toepassing om bevestiging gevraagd. Bij het sluiten van het tabblad en bij teruggaan verschijnt de vraag van de browser. ‘Annuleren’ in een formulier stopt zonder bevestiging.
 
 Een actie waarvan de bevestiging is uitgevinkt, wordt bij de klik uitgevoerd. Sommige verwijderingen vragen altijd een bevestiging: een team leegmaken, meerdere data van een reeks, de vieringen van een soort, een partituur, een bundel of een regel van zijn inhoudstafel verwijderen.
 
+## Taal en kalender
+
+De tijdzone geldt voor de uren die worden getoond en per e-mail verstuurd. Na een wijziging worden de al ingevoerde vieringen verschoven getoond.
+
+Iedereen kan in zijn profiel zijn begindag van de week wijzigen (maandag of zondag).
+
 ### Taal van de toepassing
 
-De toepassing bestaat in het Frans, Italiaans, Spaans, Engels, Duits en Nederlands. De beheerder kiest de ‘Taal van de toepassing’ in de installatieassistent, in de stap ‘Organisatie’, en daarna bij Instellingen › Algemeen. Iedereen kan in [Mijn profiel](../utilisation/menu.md) een andere kiezen.
+De toepassing bestaat in het Frans, Italiaans, Spaans, Engels, Duits en Nederlands. De beheerder kiest de ‘Taal van de toepassing’ in de installatieassistent, in de stap ‘Organisatie’, en daarna bij Instellingen › Taal en kalender. Iedereen kan in [Mijn profiel](../utilisation/menu.md) een andere kiezen.
 
 Pagina's die zonder aanmelding worden geopend, ook de privélinks, volgen de taal van de browser. Als de toepassing die niet kent, gebruiken ze de taal die de beheerder heeft ingesteld. Meldingen en e-mails vertrekken in de taal van de ontvanger.
 
@@ -126,7 +132,7 @@ Alleen voor beheerders. Zonder server vertrekt er geen enkele e-mail.
 
 ## Debugkopie
 
-Voor deze instelling (Instellingen › Algemeen) is het recht ‘De debugkopie van de e-mails instellen’ nodig, dat alleen beheerders hebben. Het opgegeven adres krijgt een verborgen kopie van de orgel-e-mails, nooit van die over accounts (codes, toegangslinks, vergeten wachtwoord). Standaard is het leeg. Een balk in de instellingen meldt de kopie; elke wijziging van het adres en elke kopie worden in het logboek geschreven.
+Voor deze instelling (Instellingen › Logboek en foutopsporing) is het recht ‘De debugkopie van de e-mails instellen’ nodig, dat alleen beheerders hebben. Het opgegeven adres krijgt een verborgen kopie van de orgel-e-mails, nooit van die over accounts (codes, toegangslinks, vergeten wachtwoord). Standaard is het leeg. Een balk in de instellingen meldt de kopie; elke wijziging van het adres en elke kopie worden in het logboek geschreven.
 
 ## Overzicht
 
@@ -143,3 +149,5 @@ Alleen voor beheerders. U voegt er een of meer locaties toe (map op de server, N
 De zin wordt niet bewaard. Zonder die zin zijn de back-ups onleesbaar: noteer hem buiten de server en bewaar ook `.env`. Bij elke stap wordt het wachtwoord van het account opnieuw gevraagd. Als u de zin opnieuw genereert, worden alle oude back-ups gewist zodra een nieuwe gelukt is.
 
 De pagina toont per locatie het laatste succes, de laatste mislukking en de lijst van back-ups, en de knop ‘Nu een back-up maken’. De back-up loopt op de achtergrond: ververs de pagina. Beheerders zien een balk zolang er niets is ingesteld, na een mislukking, of als het laatste succes ouder is dan de frequentie plus een dag. Bij een mislukking krijgen ze ook een melding en, als de installatie e-mails verstuurt, een e-mail. Het [terugzetten](../installation/sauvegardes.md) gebeurt op de opdrachtregel.
+
+*Automatische vertaling, verbeteringen welkom.*

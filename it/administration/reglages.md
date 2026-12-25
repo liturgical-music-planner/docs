@@ -1,16 +1,20 @@
 # Impostazioni dell'istanza
 
-La pagina **Impostazioni** è divisa in sezioni, ognuna soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Generale», «E-mail» e «Dati personali» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «Server di posta» e «Backup».
+La pagina **Impostazioni** è divisa in sezioni, ognuna soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Lingua e calendario», «Persone e conferme», «E-mail», «Dati personali», «Sicurezza», «Registro e debug» e «Nuove versioni» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «Server di posta» e «Backup».
 
 | Sezione | Contenuto |
 |---|---|
 | Identità | Nome, nome del servizio, logo, icona della scheda, parte alta del menu, parte alta della pagina di accesso (diversa se necessario), colori. |
-| Generale | Fuso orario, ordine delle persone (cognome o nome), inizio della settimana dei nuovi account, lingua dell'applicazione, lingue delle celebrazioni, zona AELF e confronto del calendario, ricerca di nuove versioni, «Scrivi a», autenticazione a due fattori obbligatoria, copia di debug, azioni che richiedono conferma, livello del diario e durata di conservazione di ogni livello. |
+| Lingua e calendario | Lingua dell'applicazione, inizio della settimana dei nuovi account, fuso orario, lingue delle celebrazioni, zona AELF e confronto del calendario. |
+| Persone e conferme | Ordine delle persone (cognome o nome), «Scrivi a», azioni che richiedono conferma. |
 | Calendario delle celebrazioni | Modalità di assegnazione, più posti per persona, regole di carico, scadenze di urgenza e promemoria, durata dei link degli esterni (90 giorni per impostazione predefinita). |
 | Repertorio | Conservazione dell'ultimo spartito di un canto già cantato, dimensione massima di un PDF (500 MB per impostazione predefinita, al massimo 1 000), formato del foglio dei canti (A4 orizzontale piegato a libretto per impostazione predefinita, A4 o A5 verticale), importazione dei riferimenti delle letture, avviso all'équipe quando un programma torna in bozza, contenuto della pagina di copertina. |
 | Organi | Prenotazione diretta o da approvare (impostata separatamente per utenti ed esterni), sovrapposizioni, tempo occupato prima e dopo una celebrazione (20 e 0 minuti per impostazione predefinita), anticipo dei promemoria di manutenzione (30 giorni). |
 | E-mail | Impaginazione, piè di pagina, testi e invii delle e-mail. |
 | Dati personali | Pagine legali, consenso, durate di conservazione. |
+| Sicurezza | Autenticazione a due fattori obbligatoria. |
+| Registro e debug | Livello del diario, durata di conservazione di ogni livello, copia di debug delle e-mail. |
+| Nuove versioni | Ricerca di nuove versioni e versioni annunciate. |
 
 ## Identità
 
@@ -20,19 +24,21 @@ L'icona della scheda, mostrata dal browser accanto al titolo della pagina, può 
 
 Il campo «Nome / servizio» compare sopra il nome dell'organizzazione («Servizio // Organizzazione») nel menu, nelle e-mail e nei PDF. È vuoto per impostazione predefinita.
 
-## Generale
-
-Il fuso orario si applica agli orari mostrati e inviati per e-mail. Dopo un cambio, le celebrazioni già inserite risultano spostate.
-
-Ognuno può cambiare il proprio inizio della settimana (lunedì o domenica) nel profilo.
+## Persone e conferme
 
 Lasciare una pagina con una modifica non salvata richiede conferma, in tutta l'applicazione. La chiusura della scheda e il ritorno indietro mostrano la domanda del browser. «Annulla» in un modulo abbandona senza conferma.
 
 Un'azione la cui conferma è deselezionata viene eseguita al clic. Alcune eliminazioni richiedono sempre conferma: svuotare un'équipe, eliminare più date di una serie, le celebrazioni di un tipo, uno spartito, una raccolta o una riga del suo indice.
 
+## Lingua e calendario
+
+Il fuso orario si applica agli orari mostrati e inviati per e-mail. Dopo un cambio, le celebrazioni già inserite risultano spostate.
+
+Ognuno può cambiare il proprio inizio della settimana (lunedì o domenica) nel profilo.
+
 ### Lingua dell'applicazione
 
-L'applicazione esiste in francese, italiano, spagnolo, inglese, tedesco e olandese. L'amministratore sceglie la «Lingua dell'applicazione» nella procedura guidata di installazione, al passaggio «Organizzazione», poi in Impostazioni › Generale. Ognuno può sceglierne un'altra in [Il mio profilo](../utilisation/menu.md).
+L'applicazione esiste in francese, italiano, spagnolo, inglese, tedesco e olandese. L'amministratore sceglie la «Lingua dell'applicazione» nella procedura guidata di installazione, al passaggio «Organizzazione», poi in Impostazioni › Lingua e calendario. Ognuno può sceglierne un'altra in [Il mio profilo](../utilisation/menu.md).
 
 Le pagine aperte senza accesso, compresi i link privati, seguono la lingua del browser. Se l'applicazione non la conosce, usano la lingua impostata dall'amministratore. Le notifiche e le e-mail partono nella lingua del destinatario.
 
@@ -126,7 +132,7 @@ Riservata agli amministratori. Senza server non parte nessuna e-mail.
 
 ## Copia di debug
 
-Questa impostazione (Impostazioni › Generale) richiede il permesso «Impostare la copia di debug delle e-mail», dato solo agli amministratori. L'indirizzo indicato riceve in copia nascosta le e-mail degli organi, mai quelle dell'account (codici, link di accesso, password dimenticata). È vuoto per impostazione predefinita. Una fascia di avviso segnala la copia nelle impostazioni; ogni cambio di indirizzo e ogni copia sono registrati nel diario.
+Questa impostazione (Impostazioni › Registro e debug) richiede il permesso «Impostare la copia di debug delle e-mail», dato solo agli amministratori. L'indirizzo indicato riceve in copia nascosta le e-mail degli organi, mai quelle dell'account (codici, link di accesso, password dimenticata). È vuoto per impostazione predefinita. Una fascia di avviso segnala la copia nelle impostazioni; ogni cambio di indirizzo e ogni copia sono registrati nel diario.
 
 ## Panoramica
 
@@ -143,3 +149,5 @@ Riservata agli amministratori. Vi si aggiungono una o più destinazioni (cartell
 La passphrase non è conservata. Senza di essa i backup sono illeggibili: annotatela fuori dal server e conservate anche `.env`. Ogni passaggio richiede di nuovo la password dell'account. Rigenerare la passphrase cancella tutti i vecchi backup appena ne riesce uno nuovo.
 
 La pagina mostra, per destinazione, l'ultima riuscita, l'ultimo errore e l'elenco dei backup, oltre al pulsante «Esegui un backup ora». Il backup viene eseguito in secondo piano: ricaricate la pagina. Gli amministratori vedono una fascia di avviso finché nulla è configurato, dopo un errore, o quando l'ultima riuscita è più vecchia della frequenza più un giorno. Un errore invia loro anche una notifica e, se l'istanza invia e-mail, un'e-mail. Il [ripristino](../installation/sauvegardes.md) si fa da terminale.
+
+*Traduzione automatica, correzioni benvenute.*

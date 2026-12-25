@@ -15,6 +15,8 @@ Access to the server gives full rights over the application. Restrict it to peop
 | [`restore`](#restore) | list the backups, restore one |
 | [`erase_data`](#erase-data) | erase personal data that has reached its time limit |
 | [`duplicate_emails`](#duplicate-emails) | list duplicated e-mail addresses |
+| [`import_calendar`](#import-calendar) | read the AELF calendar |
+| [`check_version`](#check-version) | look for a new version |
 | [`demo`](#demo) | reset a demonstration site |
 
 (create-admin)=
@@ -107,6 +109,28 @@ docker compose exec app python manage.py duplicate_emails
 
 No options of its own. The "Guests" page shows the same warning.
 
+(import-calendar)=
+## import_calendar
+
+Reads the AELF calendar when a period has been requested or AELF has published new days. Does not change the calendar: the differences await your approval in the application.
+
+```
+docker compose exec app python manage.py import_calendar
+```
+
+No options of its own. The application runs it itself every hour. You should not normally need to run it.
+
+(check-version)=
+## check_version
+
+Looks on GitHub for a newer version, once a day at most. Installs nothing. Has no effect if the search is turned off in Settings › New versions.
+
+```
+docker compose exec app python manage.py check_version
+```
+
+No options of its own. The application runs it itself every hour. You should not normally need to run it.
+
 (demo)=
 ## demo
 
@@ -121,3 +145,5 @@ docker compose exec app python manage.py demo
 ```
 
 No options of its own. It refuses to run if the `DEMO` setting is not turned on, or if the database contains an account whose address does not end in `@exemple.org`. No page of the application replaces it.
+
+*Automatic translation, corrections welcome.*

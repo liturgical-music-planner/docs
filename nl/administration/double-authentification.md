@@ -24,7 +24,7 @@ Bij elke activering, toevoeging, verwijdering, vervanging, nieuwe reeks codes of
 
 ## Verplichting
 
-U stelt ze in bij Instellingen › Algemeen › Aanmelden (niemand, beheerders, iedereen). De betrokkenen zien gedurende 14 dagen na hun eerste bezochte pagina een herinnering; daarna is alleen nog het activeren toegankelijk. Externen vallen er niet onder.
+U stelt ze in bij Instellingen › Beveiliging (niemand, beheerders, iedereen). De betrokkenen zien gedurende 14 dagen na hun eerste bezochte pagina een herinnering; daarna is alleen nog het activeren toegankelijk. Externen vallen er niet onder.
 
 Een beheerder die onder de verplichting valt, moet de app hebben en kan ze niet verwijderen. E-mail alleen is niet genoeg, maar mag erbij komen: een beheerder die alleen e-mail heeft, meldt zich nog met een e-mailcode aan en kan na de termijn alleen de pagina openen om de app toe te voegen. Voor de andere accounts is een van beide middelen genoeg. Zonder verplichting kiest een beheerder zelf.
 
@@ -38,3 +38,5 @@ Om het adres te veranderen van een account dat zijn codes per e-mail krijgt, heb
 - Na 30 geweigerde codes in 24 uur wordt het account 24 uur geblokkeerd. De persoon krijgt bij de eerste blokkering een e-mail. ‘Wachtwoord vergeten’ (nieuw wachtwoord) heft de blokkering op.
 - Als de persoon niet meer bij zijn account kan, klikt een beheerder (recht ‘Rechten toekennen’) bij Gebruikers op ‘De tweestapsverificatie verwijderen’ en stuurt daarna een nieuwe toegangslink.
 - Voor de laatste beheerder voert u op de server de volgende opdracht uit, die het account ook beheerder maakt: `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.
+
+*Automatische vertaling, verbeteringen welkom.*

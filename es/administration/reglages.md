@@ -1,16 +1,20 @@
 # Ajustes de la instancia
 
-La página **Ajustes** está dividida en secciones, cada una sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «General», «Correos electrónicos» y «Datos personales» comparten el mismo permiso. Los administradores tienen además «Vista general», «Servidor de correo» y «Copias de seguridad».
+La página **Ajustes** está dividida en secciones, cada una sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «Idioma y calendario», «Personas y confirmaciones», «Correos electrónicos», «Datos personales», «Seguridad», «Registro y depuración» y «Versiones nuevas» comparten el mismo permiso. Los administradores tienen además «Vista general», «Servidor de correo» y «Copias de seguridad».
 
 | Sección | Contenido |
 |---|---|
 | Identidad | Nombre, nombre del servicio, logotipo, icono de pestaña, parte superior del menú, parte superior de la página de conexión (distinta si hace falta), colores. |
-| General | Zona horaria, orden de las personas (apellido o nombre), inicio de semana de las cuentas nuevas, idioma de la aplicación, idiomas de las celebraciones, zona AELF y comparación del calendario, búsqueda de versiones nuevas, «Escribir a», autenticación en dos pasos obligatoria, copia de depuración, acciones que piden confirmación, nivel del diario y duración de conservación de cada nivel. |
+| Idioma y calendario | Idioma de la aplicación, inicio de semana de las cuentas nuevas, zona horaria, idiomas de las celebraciones, zona AELF y comparación del calendario. |
+| Personas y confirmaciones | Orden de las personas (apellido o nombre), «Escribir a», acciones que piden confirmación. |
 | Planificación | Modo de asignación, varios puestos por persona, reglas de carga, plazos de urgencia y recordatorios, duración de los enlaces de los externos (90 días de forma predeterminada). |
 | Repertorio | Conservación de la última partitura de un canto ya cantado, tamaño máximo de un PDF (500 MB de forma predeterminada, 1 000 como máximo), formato de la hoja de cantos (A4 apaisado plegado en librito de forma predeterminada, A4 o A5 vertical), importación de las referencias de las lecturas, aviso al equipo cuando un programa vuelve a borrador, contenido de la portada. |
 | Órganos | Reserva directa o sujeta a validación (configurada por separado para usuarios y externos), solapamientos, tiempo ocupado antes y después de una celebración (20 y 0 minutos de forma predeterminada), plazo de los recordatorios de mantenimiento (30 días). |
 | Correos electrónicos | Diseño, pie de página, textos y envíos de los correos. |
 | Datos personales | Páginas legales, consentimiento, duraciones de conservación. |
+| Seguridad | Autenticación en dos pasos obligatoria. |
+| Registro y depuración | Nivel del diario, duración de conservación de cada nivel, copia de depuración de los correos. |
+| Versiones nuevas | Búsqueda de versiones nuevas y versiones anunciadas. |
 
 ## Identidad
 
@@ -20,19 +24,21 @@ El icono de pestaña, que el navegador muestra junto al título de la página, s
 
 El campo «Nombre / servicio» se muestra encima del nombre de la organización («Servicio // Organización») en el menú, los correos y los PDF. Está vacío de forma predeterminada.
 
-## General
-
-La zona horaria se aplica a las horas mostradas y enviadas por correo. Después de cambiarla, las celebraciones ya introducidas se muestran desplazadas.
-
-Cada persona puede cambiar su inicio de semana (lunes o domingo) en su perfil.
+## Personas y confirmaciones
 
 Salir de una página con un cambio sin guardar pide confirmación, en toda la aplicación. Cerrar la pestaña o volver atrás muestran la pregunta del navegador. «Cancelar» en un formulario abandona sin confirmación.
 
 Una acción cuya confirmación está desmarcada se ejecuta al pulsar. Algunas supresiones piden siempre confirmación: vaciar un equipo, suprimir varias fechas de una serie, las celebraciones de un tipo, una partitura, un cancionero o una línea de su índice.
 
+## Idioma y calendario
+
+La zona horaria se aplica a las horas mostradas y enviadas por correo. Después de cambiarla, las celebraciones ya introducidas se muestran desplazadas.
+
+Cada persona puede cambiar su inicio de semana (lunes o domingo) en su perfil.
+
 ### Idioma de la aplicación
 
-La aplicación existe en francés, italiano, español, inglés, alemán y neerlandés. El administrador elige el «Idioma de la aplicación» en el asistente de instalación, en el paso «Organización», y después en Ajustes › General. Cada persona puede elegir otro en [Mi perfil](../utilisation/menu.md).
+La aplicación existe en francés, italiano, español, inglés, alemán y neerlandés. El administrador elige el «Idioma de la aplicación» en el asistente de instalación, en el paso «Organización», y después en Ajustes › Idioma y calendario. Cada persona puede elegir otro en [Mi perfil](../utilisation/menu.md).
 
 Las páginas que se abren sin conexión, incluidos los enlaces privados, siguen el idioma del navegador. Si la aplicación no lo conoce, usan el idioma configurado por el administrador. Las notificaciones y los correos se envían en el idioma del destinatario.
 
@@ -126,7 +132,7 @@ Reservada a los administradores. Sin servidor, no se envía ningún correo.
 
 ## Copia de depuración
 
-Este ajuste (Ajustes › General) requiere el permiso «Configurar la copia de depuración de los correos», concedido solo a los administradores. La dirección indicada recibe en copia oculta los correos de órgano, nunca los de cuenta (códigos, enlaces de acceso, contraseña olvidada). Está vacía de forma predeterminada. Una banda avisa de la copia en los ajustes; cada cambio de dirección y cada copia se anotan en el diario.
+Este ajuste (Ajustes › Registro y depuración) requiere el permiso «Configurar la copia de depuración de los correos», concedido solo a los administradores. La dirección indicada recibe en copia oculta los correos de órgano, nunca los de cuenta (códigos, enlaces de acceso, contraseña olvidada). Está vacía de forma predeterminada. Una banda avisa de la copia en los ajustes; cada cambio de dirección y cada copia se anotan en el diario.
 
 ## Vista general
 
@@ -143,3 +149,5 @@ Reservada a los administradores. En ella se añaden una o varias ubicaciones (ca
 La frase no se conserva. Sin ella, las copias son ilegibles: anótela fuera del servidor y conserve también `.env`. Cada paso vuelve a pedir la contraseña de la cuenta. Regenerar la frase borra todas las copias antiguas en cuanto una nueva se ha completado.
 
 La página muestra, por ubicación, el último éxito, el último fallo y la lista de copias, además del botón «Hacer una copia ahora». La copia se ejecuta en segundo plano: actualice la página. Los administradores ven una banda mientras no haya nada configurado, después de un fallo, o cuando el último éxito es más antiguo que la frecuencia más un día. Un fallo les envía además una notificación y, si la instancia envía correos, un correo. La [restauración](../installation/sauvegardes.md) se hace en línea de comandos.
+
+*Traducción automática, correcciones bienvenidas.*

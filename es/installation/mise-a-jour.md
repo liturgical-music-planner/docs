@@ -33,7 +33,7 @@ La base de datos se migra al arrancar. Compruebe después Ajustes › Vista gene
 
 En el paso 3, sustituya todo el archivo `compose.yaml` por el de la 0.2.0, y no solo el número de versión. Conserve su archivo `.env`: no lo sustituya por un archivo generado. Si había modificado `compose.yaml`, traslade sus cambios.
 
-- Las variables `SMTP_*` y `FUSEAU` se copian en la base de datos en el primer arranque y después se ignoran. Compruebe después Ajustes › Servidor de correo y Ajustes › General.
+- Las variables `SMTP_*` y `FUSEAU` se copian en la base de datos en el primer arranque y después se ignoran. Compruebe después Ajustes › Servidor de correo y Ajustes › Idioma y calendario.
 - Solo se [acepta](configuration.md#dominio-aceptado) el dominio de `URL_PUBLIQUE`. Una conexión por `localhost`, por la dirección IP o por otro nombre da un error 400. Antes de actualizar, compruebe `URL_PUBLIQUE`, `DOMAINE` con el proxy incluido, o la [transmisión del encabezado `Host`](proxy-https.md#su-propio-proxy) por su proxy.
 - Las [copias de seguridad](sauvegardes.md) se envían ahora sin necesidad de visitas. El destino actual pasa a ser una ubicación, sin volver a introducir nada. Una antigua línea de `crontab` `backup --if-due` ha dejado de ser necesaria.
 - El servicio `app` tiene un control de salud, visible con `docker compose ps`.
@@ -55,3 +55,5 @@ docker compose up -d
 ```
 
 El comando pide que escriba `RESTAURER` y después la frase secreta (véase [Restaurar](sauvegardes.md#restaurar)). Si la aplicación indica después que los envíos están suspendidos, [reanúdelos](sauvegardes.md#reanudar-los-envíos).
+
+*Traducción automática, correcciones bienvenidas.*

@@ -15,6 +15,8 @@ El acceso al servidor concede todos los permisos sobre la aplicación. Resérvel
 | [`restore`](#restore) | listar las copias y restaurar una |
 | [`erase_data`](#erase-data) | borrar los datos personales que han vencido |
 | [`duplicate_emails`](#duplicate-emails) | listar los correos duplicados |
+| [`import_calendar`](#import-calendar) | leer el calendario de AELF |
+| [`check_version`](#check-version) | buscar una versión nueva |
 | [`demo`](#demo) | reiniciar un sitio de demostración |
 
 (create-admin)=
@@ -107,6 +109,28 @@ docker compose exec app python manage.py duplicate_emails
 
 No tiene opciones propias. La página «Personas externas» muestra la misma advertencia.
 
+(import-calendar)=
+## import_calendar
+
+Lee el calendario de AELF cuando se ha pedido un periodo o AELF ha publicado días nuevos. No cambia el calendario: las diferencias esperan su acuerdo en la aplicación.
+
+```
+docker compose exec app python manage.py import_calendar
+```
+
+No tiene opciones propias. La aplicación lo lanza ella misma cada hora. Normalmente no tiene que ejecutarlo.
+
+(check-version)=
+## check_version
+
+Busca en GitHub si hay publicada una versión más reciente, una vez al día como máximo. No instala nada. No tiene efecto si la búsqueda está desactivada en Ajustes › Versiones nuevas.
+
+```
+docker compose exec app python manage.py check_version
+```
+
+No tiene opciones propias. La aplicación lo lanza ella misma cada hora. Normalmente no tiene que ejecutarlo.
+
 (demo)=
 ## demo
 
@@ -121,3 +145,5 @@ docker compose exec app python manage.py demo
 ```
 
 No tiene opciones propias. Se niega a ejecutarse si el ajuste `DEMO` no está activado, o si la base contiene una cuenta cuya dirección no termina en `@exemple.org`. Ninguna página de la aplicación lo sustituye.
+
+*Traducción automática, correcciones bienvenidas.*

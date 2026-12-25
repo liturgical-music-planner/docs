@@ -46,8 +46,10 @@ Deje `ECOUTE` en `127.0.0.1`. Con otra dirección, el puerto de la aplicación e
 
 ## Variables heredadas de la 0.1
 
-`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` y `FUSEAU` se copian en la base de datos una sola vez, en el primer arranque, y después se ignoran. El generador no pide ni el servidor de correo ni la zona horaria. Si su `.env` ya contiene estas variables, se recogen durante la [actualización](mise-a-jour.md). El servidor de correo se configura en Ajustes › Servidor de correo, y la zona horaria en Ajustes › General. `compose.yaml` sigue transmitiendo estas variables durante la 0.2.0.
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` y `FUSEAU` se copian en la base de datos una sola vez, en el primer arranque, y después se ignoran. El generador no pide ni el servidor de correo ni la zona horaria. Si su `.env` ya contiene estas variables, se recogen durante la [actualización](mise-a-jour.md). El servidor de correo se configura en Ajustes › Servidor de correo, y la zona horaria en Ajustes › Idioma y calendario. `compose.yaml` sigue transmitiendo estas variables durante la 0.2.0.
 
 ## Introducción de los valores
 
 El generador escribe los valores entre comillas y escapa `\`, `"` y `$` con una barra invertida. Si escribe a mano, ponga entre comillas simples todo valor que contenga `$` o `#`.
+
+*Traducción automática, correcciones bienvenidas.*

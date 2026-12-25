@@ -46,8 +46,10 @@ Lassen Sie `ECOUTE` auf `127.0.0.1`. Mit einer anderen Adresse ist der Port der 
 
 ## Aus der 0.1 übernommene Variablen
 
-`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` und `FUSEAU` werden beim ersten Start einmalig in die Datenbank kopiert und danach ignoriert. Der Generator fragt weder nach dem E-Mail-Server noch nach der Zeitzone. Enthält Ihre `.env` diese Variablen schon, werden sie bei der [Aktualisierung](mise-a-jour.md) übernommen. Der E-Mail-Server wird unter Einstellungen › E-Mail-Server eingestellt, die Zeitzone unter Einstellungen › Allgemein. `compose.yaml` gibt diese Variablen während der 0.2.0 noch weiter.
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` und `FUSEAU` werden beim ersten Start einmalig in die Datenbank kopiert und danach ignoriert. Der Generator fragt weder nach dem E-Mail-Server noch nach der Zeitzone. Enthält Ihre `.env` diese Variablen schon, werden sie bei der [Aktualisierung](mise-a-jour.md) übernommen. Der E-Mail-Server wird unter Einstellungen › E-Mail-Server eingestellt, die Zeitzone unter Einstellungen › Sprache und Kalender. `compose.yaml` gibt diese Variablen während der 0.2.0 noch weiter.
 
 ## Eingabe der Werte
 
 Der Generator schreibt die Werte in Anführungszeichen und maskiert `\`, `"` und `$` mit einem umgekehrten Schrägstrich. Bei der Eingabe von Hand setzen Sie jeden Wert, der `$` oder `#` enthält, in einfache Anführungszeichen.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

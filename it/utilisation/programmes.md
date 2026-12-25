@@ -58,9 +58,11 @@ Sulla pagina di una celebrazione o del suo programma, il pulsante **Letture** mo
 - L'applicazione sceglie la celebrazione liturgica in base all'ora e alla celebrazione liturgica indicata. Le schede permettono di cambiarla. Se sono possibili più giorni o più messe, vi chiede di scegliere.
 - I testi sono letti sul sito di AELF al momento della richiesta. Non sono salvati né ripresi nei PDF, e portano la dicitura «Testi liturgici © AELF, Paris».
 - Bisogna aver effettuato l'accesso con un account. I link privati degli esterni non li mostrano.
-- La zona (Francia per impostazione predefinita) si imposta in Impostazioni › Generale.
+- La zona (Francia per impostazione predefinita) si imposta in Impostazioni › Lingua e calendario.
 - AELF pubblica i suoi testi circa dieci mesi in anticipo.
 
 ## Esterni
 
 Con il suo link di accesso, un esterno vede il programma pubblicato delle sue celebrazioni (richiuso, «Vedi i canti» lo apre), apre i suoi spartiti e vede i nomi e ruoli del resto dell'équipe, senza recapiti. Un programma in preparazione mostra «Non pubblicato». Se occupa un posto che compone, può anche modificare il programma fino alla fine della celebrazione. Questa facoltà appartiene a chiunque possieda il link, che resta revocabile e scade.
+
+*Traduzione automatica, correzioni benvenute.*

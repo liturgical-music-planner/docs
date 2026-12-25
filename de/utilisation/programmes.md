@@ -58,9 +58,11 @@ Auf der Seite eines Gottesdienstes oder seines Programms zeigt die Schaltfläche
 - Die Anwendung wählt die Feier nach der Uhrzeit und der Feier des Gottesdienstes. Über die Reiter lässt sie sich wechseln. Sind mehrere Tage oder mehrere Messen möglich, bittet sie Sie zu wählen.
 - Die Texte werden beim Aufruf von der Website von AELF gelesen. Sie werden weder gespeichert noch in die PDF-Dateien übernommen und tragen den Vermerk „Liturgische Texte © AELF, Paris“. Sie sind auf Französisch.
 - Man muss mit einem Konto angemeldet sein. Die privaten Links der Externen zeigen sie nicht an.
-- Die Region (standardmäßig Frankreich) wird unter Einstellungen › Allgemein eingestellt.
+- Die Region (standardmäßig Frankreich) wird unter Einstellungen › Sprache und Kalender eingestellt.
 - AELF veröffentlicht seine Texte etwa zehn Monate im Voraus.
 
 ## Externe
 
 Über ihren Zugangslink sieht eine externe Person das veröffentlichte Programm ihrer Gottesdienste (eingeklappt, „Gesänge ansehen“ öffnet es), öffnet ihre Noten und sieht Namen und Dienste des übrigen Teams, ohne Kontaktdaten. Ein Programm in Vorbereitung zeigt „Nicht veröffentlicht“. Hat sie eine Stelle, die das Programm zusammenstellt, kann sie es auch bis zum Ende des Gottesdienstes ändern. Diese Befugnis hat jede Person, die den Link besitzt; er kann widerrufen werden und läuft ab.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

@@ -24,7 +24,7 @@ En cada activación, adición, retirada, sustitución, regeneración de códigos
 
 ## Obligación
 
-Se configura en Ajustes › General, apartado de conexión (persona, administradores, todos). Las personas afectadas ven un recordatorio durante 14 días a partir de su primera página vista; después solo queda accesible la activación. Los externos no están afectados.
+Se configura en Ajustes › Seguridad (persona, administradores, todos). Las personas afectadas ven un recordatorio durante 14 días a partir de su primera página vista; después solo queda accesible la activación. Los externos no están afectados.
 
 Un administrador sujeto a la obligación debe tener la aplicación y no puede retirarla. El correo solo no basta, pero puede añadirse a ella: un administrador que solo tiene el correo se sigue conectando con un código por correo y, pasado el plazo, solo accede a la página para añadir la aplicación. Para las demás cuentas basta cualquiera de los dos medios. Sin obligación, un administrador puede elegir.
 
@@ -38,3 +38,5 @@ Cambiar la dirección de una cuenta que recibe sus códigos por correo exige ade
 - Tras 30 códigos rechazados en 24 horas, la cuenta se bloquea 24 horas. La persona recibe un correo en el primer bloqueo. «He olvidado la contraseña» (contraseña nueva) levanta el bloqueo.
 - Si la persona ya no tiene acceso a su cuenta, un administrador (permiso «Asignar permisos») pulsa «Retirar la autenticación en dos pasos» en Usuarios y después envía un nuevo enlace de acceso.
 - Para el último administrador, ejecute en el servidor el comando siguiente, que además hace administradora la cuenta: `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.
+
+*Traducción automática, correcciones bienvenidas.*

@@ -8,4 +8,6 @@ Un indirizzo riceve in copia nascosta le e-mail degli organi (mai quelle dell'ac
 
 ## Come correggere
 
-Risolto il problema, svuotate il campo «copia di debug delle e-mail degli organi» del riquadro «Debug», in Impostazioni › Generale. Serve il permesso «Impostare la copia di debug delle e-mail».
+Risolto il problema, svuotate il campo «copia di debug delle e-mail degli organi» del riquadro «Debug», in Impostazioni › Registro e debug. Serve il permesso «Impostare la copia di debug delle e-mail».
+
+*Traduzione automatica, correzioni benvenute.*

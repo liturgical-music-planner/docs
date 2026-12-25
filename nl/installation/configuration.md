@@ -46,8 +46,10 @@ Laat `ECOUTE` op `127.0.0.1`. Met een ander adres is de poort van de toepassing 
 
 ## Variabelen uit 0.1
 
-`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` en `FUSEAU` worden één keer naar de database gekopieerd, bij de eerste start, en daarna genegeerd. De generator vraagt de e-mailserver en de tijdzone niet. Als uw `.env` deze variabelen al bevat, worden ze bij het [bijwerken](mise-a-jour.md) overgenomen. De e-mailserver stelt u in bij Instellingen › E-mailserver, de tijdzone bij Instellingen › Algemeen. `compose.yaml` geeft deze variabelen tijdens 0.2.0 nog door.
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` en `FUSEAU` worden één keer naar de database gekopieerd, bij de eerste start, en daarna genegeerd. De generator vraagt de e-mailserver en de tijdzone niet. Als uw `.env` deze variabelen al bevat, worden ze bij het [bijwerken](mise-a-jour.md) overgenomen. De e-mailserver stelt u in bij Instellingen › E-mailserver, de tijdzone bij Instellingen › Taal en kalender. `compose.yaml` geeft deze variabelen tijdens 0.2.0 nog door.
 
 ## Waarden invoeren
 
 De generator zet de waarden tussen aanhalingstekens en plaatst een omgekeerde schuine streep vóór `\`, `"` en `$`. Voert u met de hand in, zet dan elke waarde met `$` of `#` tussen enkele aanhalingstekens.
+
+*Automatische vertaling, verbeteringen welkom.*

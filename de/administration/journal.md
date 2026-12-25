@@ -9,6 +9,8 @@ Die Seite **Protokoll** ist für Personen mit dem entsprechenden Recht zugängli
 | Info | Zusätzlich: Veröffentlichungen, Absagen, Änderungen der Einstellungen, angelegte Konten. Standardstufe. | 30 Tage |
 | Debug | Zusätzlich: jedes Anlegen, Ändern und Einteilen. Das Protokoll wächst schnell. | 15 Tage |
 
-Die Stufe wird unter Einstellungen, „Allgemein“, gewählt. Sie gilt nur für neue Zeilen, und niedrigere Stufen werden nicht angezeigt. Passwörter, Telefonnummern, Gründe für Abwesenheiten und Kontaktdaten werden nie übernommen; nur ihre Änderung wird vermerkt.
+Die Stufe wird unter Einstellungen, „Protokoll und Fehlersuche“, gewählt. Sie gilt nur für neue Zeilen, und niedrigere Stufen werden nicht angezeigt. Passwörter, Telefonnummern, Gründe für Abwesenheiten und Kontaktdaten werden nie übernommen; nur ihre Änderung wird vermerkt.
 
 Die Aufbewahrungsdauern werden an derselben Stelle in Tagen festgelegt, eine je Stufe (0: nie gelöscht), ohne gemeinsame Obergrenze. Die französische Datenschutzbehörde CNIL empfiehlt, ein Protokoll 6 Monate bis 1 Jahr aufzubewahren. Abgelaufene Zeilen werden einmal täglich beim ersten Besuch gelöscht. Das Protokoll liegt in der Datenbank und ist in den Sicherungen enthalten; eine Dateirotation ist nicht nötig.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

@@ -46,8 +46,10 @@ Lasciate `ECOUTE` su `127.0.0.1`. Con un altro indirizzo, la porta dell'applicaz
 
 ## Variabili riprese dalla 0.1
 
-`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` e `FUSEAU` sono copiate nel database una sola volta, al primo avvio, poi ignorate. Il generatore non chiede né il server di posta né il fuso orario. Se il vostro `.env` contiene già queste variabili, vengono riprese durante l'[aggiornamento](mise-a-jour.md). Il server di posta si imposta in Impostazioni › Server di posta, il fuso orario in Impostazioni › Generale. `compose.yaml` trasmette ancora queste variabili durante la 0.2.0.
+`SMTP_HOTE`, `SMTP_PORT`, `SMTP_UTILISATEUR`, `SMTP_MDP`, `SMTP_EXPEDITEUR` e `FUSEAU` sono copiate nel database una sola volta, al primo avvio, poi ignorate. Il generatore non chiede né il server di posta né il fuso orario. Se il vostro `.env` contiene già queste variabili, vengono riprese durante l'[aggiornamento](mise-a-jour.md). Il server di posta si imposta in Impostazioni › Server di posta, il fuso orario in Impostazioni › Lingua e calendario. `compose.yaml` trasmette ancora queste variabili durante la 0.2.0.
 
 ## Inserimento dei valori
 
 Il generatore scrive i valori tra virgolette e antepone una barra rovesciata a `\`, `"` e `$`. Se scrivete a mano, racchiudete tra apostrofi ogni valore che contiene `$` o `#`.
+
+*Traduzione automatica, correzioni benvenute.*

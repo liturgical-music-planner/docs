@@ -21,7 +21,9 @@ Nichts ändert sich ohne Ihre Zustimmung. Ihre Ergänzungen, Änderungen und Lö
 
 Die Schaltfläche „Zum berechneten Kalender zurückkehren“ entfernt alles, was von AELF übernommen wurde. Ihre Feiern ändern sich nicht. Ohne Antwort von AELF oder über das hinaus, was AELF veröffentlicht hat (etwa zehn Monate im Voraus), berechnet die Anwendung den Kalender selbst.
 
-Nach dem Import des Grundkalenders vergleicht die Anwendung außerdem jeden Tag die von AELF neu veröffentlichten Daten. Ein Unterschied wird im Hinweisbalken gemeldet und wartet auf Ihre Zustimmung. Dieser Vergleich ist standardmäßig aktiviert und lässt sich unter Einstellungen › Allgemein deaktivieren. Dort wird auch die Region (standardmäßig Frankreich) eingestellt.
+Nach dem Import des Grundkalenders vergleicht die Anwendung außerdem jeden Tag die von AELF neu veröffentlichten Daten. Ein Unterschied wird im Hinweisbalken gemeldet und wartet auf Ihre Zustimmung. Dieser Vergleich ist standardmäßig aktiviert und lässt sich unter Einstellungen › Sprache und Kalender deaktivieren. Dort wird auch die Region (standardmäßig Frankreich) eingestellt.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*
 
 ## Anpassen
 

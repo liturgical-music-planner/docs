@@ -24,7 +24,7 @@ A ogni attivazione, aggiunta, rimozione, sostituzione, rigenerazione dei codici 
 
 ## Obbligo
 
-Si imposta in Impostazioni › Generale › Accesso (nessuno, amministratori, tutti). Le persone interessate vedono un promemoria per 14 giorni a partire dalla prima pagina visualizzata, dopo di che resta accessibile solo l'attivazione. Gli esterni non sono interessati.
+Si imposta in Impostazioni › Sicurezza (nessuno, amministratori, tutti). Le persone interessate vedono un promemoria per 14 giorni a partire dalla prima pagina visualizzata, dopo di che resta accessibile solo l'attivazione. Gli esterni non sono interessati.
 
 Un amministratore soggetto all'obbligo deve avere l'applicazione e non può rimuoverla. L'e-mail da sola non basta, ma può aggiungersi: un amministratore che ha solo l'e-mail accede ancora con il codice per e-mail, poi, trascorso il termine, può aprire solo la pagina di aggiunta dell'applicazione. Per gli altri account basta l'uno o l'altro mezzo. Senza obbligo, un amministratore mantiene la scelta.
 
@@ -38,3 +38,5 @@ Per cambiare l'indirizzo di un account che riceve i codici per e-mail serve anch
 - Dopo 30 codici rifiutati in 24 ore, l'account è bloccato per 24 ore. La persona riceve un'e-mail al primo blocco. «Password dimenticata» (nuova password) toglie il blocco.
 - Se la persona non ha più accesso al suo account, un amministratore (permesso «Assegnare permessi») clicca su «Rimuovi l'autenticazione a due fattori» in Utenti, poi invia un nuovo link di accesso.
 - Per l'ultimo amministratore, eseguite sul server il comando seguente, che rende anche l'account amministratore: `docker compose exec app python manage.py create_admin adresse --remove-two-factor`.
+
+*Traduzione automatica, correzioni benvenute.*

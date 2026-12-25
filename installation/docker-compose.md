@@ -21,6 +21,18 @@ docker compose up -d
 
 La base de données est initialisée au démarrage.
 
+### Comptes de la base de données
+
+Sur une nouvelle installation, l'application utilise le compte PostgreSQL `lmp`, sans droit d'administration. Pour administrer PostgreSQL :
+
+```
+docker compose exec base psql -U postgres
+```
+
+Le compte `postgres` n'a pas de mot de passe. Il ne sert que depuis le conteneur `base`.
+
+Une mise à jour ne demande rien et ne change pas les comptes d'une installation existante. Celle-ci n'obtient le compte sans droits d'administration que si vous [restaurez sa sauvegarde](sauvegardes.md#depuis-le-navigateur-sur-une-instance-neuve) sur une installation neuve.
+
 ## 3. Suivre l'assistant d'installation
 
 Ouvrez l'adresse indiquée dans `URL_PUBLIQUE`. Seul ce domaine est [accepté](configuration.md#domaine-accepté). Tant qu'aucun compte n'existe, toute page mène à l'assistant.

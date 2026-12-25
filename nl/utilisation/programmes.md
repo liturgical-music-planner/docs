@@ -58,9 +58,11 @@ Op de pagina van een viering of van haar programma toont de knop **Lezingen** de
 - De toepassing kiest de liturgische viering volgens het uur en de liturgische viering van de viering. Met de tabbladen kunt u een andere kiezen. Als meerdere dagen of meerdere missen mogelijk zijn, vraagt ze u te kiezen.
 - De teksten worden op het moment van de aanvraag op de website van AELF gelezen. Ze worden niet opgeslagen en niet in de PDF's overgenomen, en dragen de vermelding ‘Liturgische teksten © AELF, Parijs’. Ze zijn in het Frans.
 - U moet aangemeld zijn met een account. De privélinks van externen tonen ze niet.
-- De zone (standaard Frankrijk) stelt u in bij Instellingen › Algemeen.
+- De zone (standaard Frankrijk) stelt u in bij Instellingen › Taal en kalender.
 - AELF publiceert zijn teksten ongeveer tien maanden op voorhand.
 
 ## Externen
 
 Via zijn toegangslink ziet een externe het gepubliceerde programma van zijn vieringen (ingeklapt, ‘De liederen bekijken’ opent het), opent hij zijn partituren en ziet hij de namen en functies van de rest van het team, zonder contactgegevens. Een programma in voorbereiding toont ‘Niet gepubliceerd’. Als hij een taak heeft die samenstelt, kan hij het programma ook wijzigen tot het einde van de viering. Die mogelijkheid geldt voor iedereen die de link heeft; de link kan worden ingetrokken en verloopt.
+
+*Automatische vertaling, verbeteringen welkom.*

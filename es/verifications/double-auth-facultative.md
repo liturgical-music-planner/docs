@@ -8,4 +8,6 @@ La autenticación en dos pasos no se exige a ninguna cuenta.
 
 ## Cómo corregirlo
 
-En Ajustes › General, exíjala al menos a los administradores (solo un administrador puede cambiar este ajuste).
+En Ajustes › Seguridad, exíjala al menos a los administradores (solo un administrador puede cambiar este ajuste).
+
+*Traducción automática, correcciones bienvenidas.*

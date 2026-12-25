@@ -8,4 +8,6 @@ Eine Adresse erhält die Orgel-E-Mails als Blindkopie (nie die Konto-E-Mails: Co
 
 ## Wie man es behebt
 
-Sobald das Problem gelöst ist, leeren Sie das Feld „Debug-Kopie der Orgel-E-Mails“ im Kasten „Debug“ unter Einstellungen › Allgemein. Dafür braucht man das Recht „Debug-Kopie der E-Mails einstellen“.
+Sobald das Problem gelöst ist, leeren Sie das Feld „Debug-Kopie der Orgel-E-Mails“ im Kasten „Debug“ unter Einstellungen › Protokoll und Fehlersuche. Dafür braucht man das Recht „Debug-Kopie der E-Mails einstellen“.
+
+*Automatische Übersetzung, Korrekturen sind willkommen.*

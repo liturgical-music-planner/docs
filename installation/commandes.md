@@ -15,6 +15,8 @@ L'accès au serveur donne tous les droits sur l'application. Réservez-le à des
 | [`restore`](#restore) | lister les sauvegardes, en restaurer une |
 | [`erase_data`](#erase-data) | effacer les données personnelles arrivées à échéance |
 | [`duplicate_emails`](#duplicate-emails) | lister les e-mails en double |
+| [`import_calendar`](#import-calendar) | lire le calendrier d'AELF |
+| [`check_version`](#check-version) | chercher une nouvelle version |
 | [`demo`](#demo) | réinitialiser un site de démonstration |
 
 (create-admin)=
@@ -106,6 +108,28 @@ docker compose exec app python manage.py duplicate_emails
 ```
 
 Aucune option propre. La page « Extérieurs » affiche le même avertissement.
+
+(import-calendar)=
+## import_calendar
+
+Lit le calendrier d'AELF quand une période a été demandée ou qu'AELF a publié de nouveaux jours. Ne change pas le calendrier : les différences attendent votre accord dans l'application.
+
+```
+docker compose exec app python manage.py import_calendar
+```
+
+Aucune option propre. L'application la lance elle-même chaque heure. Vous n'avez normalement pas à la lancer.
+
+(check-version)=
+## check_version
+
+Cherche sur GitHub si une version plus récente est publiée, une fois par jour au plus. N'installe rien. Sans effet si la recherche est désactivée dans Réglages › Nouvelles versions.
+
+```
+docker compose exec app python manage.py check_version
+```
+
+Aucune option propre. L'application la lance elle-même chaque heure. Vous n'avez normalement pas à la lancer.
 
 (demo)=
 ## demo

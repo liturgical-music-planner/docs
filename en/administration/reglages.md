@@ -1,16 +1,20 @@
 # Instance settings
 
-The **Settings** page is divided into sections, each with its own permission: you can entrust "Identity" to someone without opening the rest to them. "General", "E-mails" and "Personal data" share the same permission. Administrators also have "Overview", "E-mail server" and "Backups".
+The **Settings** page is divided into sections, each with its own permission: you can entrust "Identity" to someone without opening the rest to them. "Language and calendar", "People and confirmations", "E-mails", "Personal data", "Security", "Log and debugging" and "New versions" share the same permission. Administrators also have "Overview", "E-mail server" and "Backups".
 
 | Section | Contents |
 |---|---|
 | Identity | Name, department name, logo, tab icon, top of the menu, top of the sign-in page (different if needed), colours. |
-| General | Time zone, order of people's names (last or first name), first day of the week for new accounts, language of the application, languages of services, AELF region and calendar comparison, check for new versions, "Write to", compulsory two-factor authentication, debugging copy, actions that ask for confirmation, log level and retention period for each level. |
+| Language and calendar | Language of the application, first day of the week for new accounts, time zone, languages of services, AELF region and calendar comparison. |
+| People and confirmations | Order of people's names (last or first name), "Write to", actions that ask for confirmation. |
 | Planning | Assignment mode, several roles per person, workload rules, urgency and reminder periods, lifetime of guests' links (90 days by default). |
 | Repertoire | Keeping the last score of a song already sung, maximum size of a PDF (500 MB by default, 1,000 at most), format of the song sheet (A4 landscape folded as a booklet by default, A4 or A5 portrait), import of reading references, warning to the team when a programme returns to draft, contents of the cover page. |
 | Organs | Direct booking or booking subject to approval (set separately for users and guests), overlaps, time taken before and after a service (20 and 0 minutes by default), notice period for maintenance reminders (30 days). |
 | E-mails | Layout, footer, texts and sending of e-mails. |
 | Personal data | Legal pages, consent, retention periods. |
+| Security | Compulsory two-factor authentication. |
+| Log and debugging | Log level, retention period for each level, debugging copy of e-mails. |
+| New versions | Check for new versions and versions announced. |
 
 ## Identity
 
@@ -20,19 +24,21 @@ The tab icon, shown by the browser next to the page title, can be replaced by a 
 
 The "Name / department" field is shown above the name of the organisation ("Department // Organisation") in the menu, the e-mails and the PDFs. It is empty by default.
 
-## General
-
-The time zone applies to the times displayed and sent by e-mail. After a change, services already entered are shown shifted.
-
-Each person can change the first day of their week (Monday or Sunday) in their profile.
+## People and confirmations
 
 Leaving a page with an unsaved change asks for confirmation, throughout the application. Closing the tab and going back show the browser's question. "Cancel" in a form discards without confirmation.
 
 An action whose confirmation box is unticked runs as soon as you click. Some deletions always ask for confirmation: clearing a team, deleting several dates of a series, the services of a type, a score, a songbook or a line of its contents.
 
+## Language and calendar
+
+The time zone applies to the times displayed and sent by e-mail. After a change, services already entered are shown shifted.
+
+Each person can change the first day of their week (Monday or Sunday) in their profile.
+
 ### Language of the application
 
-The application exists in French, Italian, Spanish, English, German and Dutch. The administrator chooses the "Language of the application" in the installation wizard, at the "Organisation" step, then in Settings › General. Each person can choose a different one in [My profile](../utilisation/menu.md).
+The application exists in French, Italian, Spanish, English, German and Dutch. The administrator chooses the "Language of the application" in the installation wizard, at the "Organisation" step, then in Settings › Language and calendar. Each person can choose a different one in [My profile](../utilisation/menu.md).
 
 Pages opened without signing in, including private links, follow the language of the browser. If the application does not have it, they use the language set by the administrator. Notifications and e-mails are sent in the recipient's language.
 
@@ -126,7 +132,7 @@ Reserved for administrators. Without a server, no e-mail is sent.
 
 ## Debugging copy
 
-This setting (Settings › General) requires the "Set the debugging copy of e-mails" permission, given to administrators only. The address given receives a blind copy of organ e-mails, never of account e-mails (codes, access links, forgotten password). It is empty by default. A banner in the settings indicates the copy; each change of address and each copy are recorded in the log.
+This setting (Settings › Log and debugging) requires the "Set the debugging copy of e-mails" permission, given to administrators only. The address given receives a blind copy of organ e-mails, never of account e-mails (codes, access links, forgotten password). It is empty by default. A banner in the settings indicates the copy; each change of address and each copy are recorded in the log.
 
 ## Overview
 
@@ -143,3 +149,5 @@ Reserved for administrators. Here you add one or more locations (server folder, 
 The passphrase is not kept. Without it, the backups cannot be read: write it down somewhere other than the server and keep `.env` as well. Each step asks for the account password again. Regenerating the passphrase erases all the old backups as soon as a new one has succeeded.
 
 For each location the page shows the last success, the last failure and the list of backups, as well as the "Back up now" button. The backup runs in the background: refresh the page. Administrators see a banner while nothing is configured, after a failure, or when the last success is older than the frequency plus one day. A failure also sends them a notification and, if the instance sends e-mails, an e-mail. [Restoring](../installation/sauvegardes.md) is done from the command line.
+
+*Automatic translation, corrections welcome.*

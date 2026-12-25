@@ -8,4 +8,6 @@ Una dirección recibe en copia oculta los correos de órgano (nunca los de cuent
 
 ## Cómo corregirlo
 
-Una vez resuelto el problema, vacíe el campo «copia de depuración de los correos de órgano» del recuadro «Depuración», en Ajustes › General. Se necesita el permiso «Configurar la copia de depuración de los correos».
+Una vez resuelto el problema, vacíe el campo «copia de depuración de los correos de órgano» del recuadro «Depuración», en Ajustes › Registro y depuración. Se necesita el permiso «Configurar la copia de depuración de los correos».
+
+*Traducción automática, correcciones bienvenidas.*

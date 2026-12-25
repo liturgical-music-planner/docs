@@ -21,7 +21,9 @@ Nothing changes without your agreement. Your additions, changes and deletions al
 
 The "Return to the calculated calendar" button removes everything taken from AELF. Your celebrations do not change. Without a reply from AELF, or beyond what it has published (about ten months ahead), the application calculates the calendar itself.
 
-After the base calendar has been imported, the application also compares each day the dates that AELF has just published. A difference is signalled by the banner and waits for your agreement. This comparison is on by default and is turned off in Settings › General. The region (France by default) is also set there.
+After the base calendar has been imported, the application also compares each day the dates that AELF has just published. A difference is signalled by the banner and waits for your agreement. This comparison is on by default and is turned off in Settings › Language and calendar. The region (France by default) is also set there.
+
+*Automatic translation, corrections welcome.*
 
 ## Adapting
 

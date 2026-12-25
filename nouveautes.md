@@ -20,6 +20,12 @@ Les changements de chaque version sont sur la
 - Effacement automatique étendu aux réservations saisies par la gestion, et bouton « Effacer ce demandeur ».
 - Application en français, italien, espagnol, anglais, allemand et néerlandais (traductions automatiques, corrections bienvenues).
 
+### 0.2.0-alpha.12
+
+- Écran d'[attribution des rôles](utilisation/affecter.md#attribution-des-roles), en grille ou par personne, avec alertes et envoi groupé des avis.
+- Page [« Préparer les programmes »](utilisation/programmes.md#preparer-les-programmes) : trois vues, messe entière, notes de réunion, publication groupée.
+- Nouvelles installations : l'application n'a plus de [droits d'administration sur la base](installation/docker-compose.md#comptes-de-la-base-de-donnees).
+
 ### 0.2.0-alpha.11
 
 - Champ [« Messe »](utilisation/repertoire.md#messe) sur les chants.

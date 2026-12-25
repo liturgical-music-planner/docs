@@ -15,6 +15,8 @@ Wie toegang tot de server heeft, heeft alle rechten op de toepassing. Geef die a
 | [`restore`](#restore) | de back-ups tonen, er een terugzetten |
 | [`erase_data`](#erase-data) | de persoonsgegevens wissen waarvan de termijn verstreken is |
 | [`duplicate_emails`](#duplicate-emails) | dubbele e-mailadressen tonen |
+| [`import_calendar`](#import-calendar) | de AELF-kalender lezen |
+| [`check_version`](#check-version) | naar een nieuwe versie zoeken |
 | [`demo`](#demo) | een demonstratiesite opnieuw instellen |
 
 (create-admin)=
@@ -107,6 +109,28 @@ docker compose exec app python manage.py duplicate_emails
 
 Geen eigen opties. De pagina ‘Externen’ toont dezelfde waarschuwing.
 
+(import-calendar)=
+## import_calendar
+
+Leest de AELF-kalender wanneer er een periode is aangevraagd of AELF nieuwe dagen heeft gepubliceerd. Wijzigt de kalender niet: de verschillen wachten in de toepassing op uw toestemming.
+
+```
+docker compose exec app python manage.py import_calendar
+```
+
+Geen eigen opties. De toepassing start ze zelf elk uur. Normaal hoeft u ze niet te starten.
+
+(check-version)=
+## check_version
+
+Zoekt op GitHub of er een nieuwere versie is gepubliceerd, hoogstens eenmaal per dag. Installeert niets. Doet niets als het zoeken is uitgeschakeld bij Instellingen › Nieuwe versies.
+
+```
+docker compose exec app python manage.py check_version
+```
+
+Geen eigen opties. De toepassing start ze zelf elk uur. Normaal hoeft u ze niet te starten.
+
 (demo)=
 ## demo
 
@@ -121,3 +145,5 @@ docker compose exec app python manage.py demo
 ```
 
 Geen eigen opties. Ze weigert te lopen als de instelling `DEMO` niet aan staat, of als de database een account bevat waarvan het adres niet op `@exemple.org` eindigt. Geen pagina van de toepassing vervangt ze.
+
+*Automatische vertaling, verbeteringen welkom.*
