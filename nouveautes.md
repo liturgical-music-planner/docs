@@ -25,6 +25,11 @@ Les changements de chaque version sont sur la
 - Écran d'[attribution des rôles](utilisation/affecter.md#attribution-des-rôles), en grille ou par personne, avec alertes et envoi groupé des avis.
 - Page [« Préparer les programmes »](utilisation/programmes.md#préparer-les-programmes) : trois vues, messe entière, notes de réunion, publication groupée.
 - Nouvelles installations : l'application n'a plus de [droits d'administration sur la base](installation/docker-compose.md#comptes-de-la-base-de-données).
+- Page [« Avant d'installer »](installation/avant-d-installer.md).
+- Seuils [« Chanté récemment » et « Bien connu »](utilisation/programmes.md#choisir-les-chants) réglables dans Réglages › Répertoire (8 semaines et 5 fois par défaut).
+- [Changement d'adresse e-mail](administration/double-authentification.md#changement-dadresse-e-mail) : un avis part à l'ancienne adresse, sauf quand un administrateur change celle d'une autre personne.
+- [Lectures](utilisation/programmes.md#lectures-daelf) : aux premières vêpres, l'en-tête indique « Premières vêpres : » suivi du nom du jour suivant.
+- Pages plus rapides.
 
 ### 0.2.0-alpha.11
 

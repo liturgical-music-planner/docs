@@ -32,6 +32,8 @@ Un administrateur soumis à l'obligation doit avoir l'application et ne peut pas
 
 Changer l'adresse d'un compte qui reçoit ses codes par e-mail demande aussi le droit « Attribuer des droits ». Pour changer la vôtre, retirez d'abord le moyen e-mail, après avoir ajouté l'application s'il n'y a que lui.
 
+Après un changement d'adresse, un avis part à l'ancienne adresse, si l'instance envoie des e-mails. Il n'y en a pas quand un administrateur change l'adresse d'une autre personne.
+
 ## Blocage et récupération
 
 - Après 10 codes faux, le compte est bloqué 5 minutes, quelle que soit la session. Le blocage est inscrit au journal.

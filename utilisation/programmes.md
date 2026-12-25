@@ -37,7 +37,7 @@ L'application retient la vue choisie.
 
 La recherche **Chercher un chant** reste ouverte à côté du programme. La ligne en cours est indiquée en haut. Un clic sur un chant le place sur cette ligne et passe à la suivante.
 
-Les chants prévus pour le jour viennent en tête, puis ceux du temps liturgique. Ensuite, un chant chanté dans les huit semaines avant l'office descend, et un chant chanté cinq fois ou plus remonte. Chaque chant indique son usage passé, avec les mentions « Prévu pour ce jour », « Chanté récemment » et « Bien connu ». « Tout afficher » ouvre tout le répertoire.
+Les chants prévus pour le jour viennent en tête, puis ceux du temps liturgique. Ensuite, un chant chanté dans les 8 semaines avant l'office descend, et un chant chanté 5 fois ou plus remonte. Ces deux seuils se règlent dans Réglages › Répertoire. Chaque chant indique son usage passé, avec les mentions « Prévu pour ce jour », « Chanté récemment » et « Bien connu ». « Tout afficher » ouvre tout le répertoire.
 
 La partition et la note sont repliées sous **Partition et note**.
 
@@ -147,6 +147,7 @@ Pour les types d'office dont le programme type le demande, les références des 
 Sur la page d'un office ou de son programme, le bouton **Lectures** affiche les textes de la messe ou de l'office du jour. Il apparaît quand le type d'office a un champ **Office AELF** rempli.
 
 - L'application choisit la célébration d'après l'heure et la célébration de l'office. Les onglets permettent d'en changer. Si plusieurs jours ou plusieurs messes sont possibles, elle vous demande de choisir.
+- Aux premières vêpres, l'en-tête indique « Premières vêpres : » suivi du nom du jour suivant.
 - Les textes sont lus sur le site d'AELF au moment de la demande. Ils ne sont ni enregistrés ni repris dans les PDF, et portent la mention « Textes liturgiques © AELF, Paris ».
 - Il faut être connecté avec un compte. Les liens privés des extérieurs ne les affichent pas.
 - La zone (France par défaut) se règle dans Réglages › Langue et calendrier.
