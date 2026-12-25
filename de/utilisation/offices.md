@@ -10,6 +10,14 @@ Um zwei verwendete Arten zu vereinen, verschiebt **Übertragen** nach einer Rüc
 
 Die **Gruppen** fassen mehrere Arten in einem Reiter der Planung zusammen. Fügen Sie einer Gruppe eine Art über die Schaltfläche „+“ der Gruppe hinzu, mit der Sie auch eine neue anlegen können, oder indem Sie sie mit der Maus hineinziehen.
 
+### Bedarf je nach Tag
+
+Auf dem Datenblatt einer Gottesdienstart beschränkt **Je nach Tag**, unter jeder Personenzahl, diese Zahl auf bestimmte Tage: „Sonntage“, „Sonntage und Hochfeste“, „Sonntage, Hochfeste und Feste“ oder „Werktags (außer Hochfesten und Festen)“. Sie können auch den Advent oder die Fastenzeit ausschließen und die **Anzahl an den anderen Tagen** angeben. Zum Beispiel: sonntags ein Organist, werktags keiner.
+
+„Außer im Advent“ und „außer in der Fastenzeit“ gelten weder für Hochfeste noch für Feste. Die Karwoche zählt zur Fastenzeit.
+
+Dieselben Auswahlmöglichkeiten gibt es für die [Teile des Standardprogramms](repertoire.md#teile-zeiten-und-standardprogramme).
+
 Die Seite **Dienste** führt die Fähigkeiten auf (Organist, Kantor …). Ihre Reihenfolge ist die der Anzeige und wird mit dem Griff oder den Pfeiltasten geändert. Auf kleinen Bildschirmen zeigen die Schaltflächen zum Bearbeiten, Übertragen und Löschen nur ihr Symbol. Die ersten beiden bleiben sichtbar, wenn in der Monatsplanung der Platz fehlt. Eine neue Instanz enthält nur die Art „Messe“ und die Dienste „Vorsänger“ und „Organist“.
 
 ## 2. Dienste zuweisen
@@ -30,11 +38,29 @@ Beim Ändern einer zugewiesenen Vorlage wird gefragt, ob sie „auf x Benutzer a
 
 **Neuer Gottesdienst** legt einen einzelnen oder wiederholten Gottesdienst an, höchstens für ein Jahr. Jedes Datum ist ein eigenständiger Gottesdienst.
 
-Die Wiederholung ist üblich (jede Woche, am letzten Sonntag …) oder **benutzerdefiniert**: alle x Tage, Wochen (angehakte Tage) oder Monate (gleicher Kalendertag, gleiche Stellung wie der 2. Sonntag oder der letzte), mit einem Ende an einem Datum oder nach n Gottesdiensten.
+Unter **Wiederholung** wählen Sie:
+
+- **Einmal**;
+- **Bestimmte Tage**: Haken Sie die Wochentage an oder verwenden Sie „Alle“ oder „Woche“ (Montag bis Samstag). „Alle“ legt den Abstand der Wochen fest;
+- **Jeden Monat**: am selben Kalendertag, am selben Wochentag (der 2. Sonntag) oder am letzten.
+
+Die Serie endet am Datum „Bis zum“ oder nach der angegebenen Zahl von Gottesdiensten. Die Anwendung zeigt, wie viele Gottesdienste angelegt werden und welche Teile des Programms nur an bestimmten Tagen vorgesehen sind.
+
+Für eine tägliche Messe genügt eine einzige Serie: Programm und Stellen jedes Datums folgen den Einstellungen der Art für diesen Tag.
+
+In einer Serie von Messen wird am Karfreitag und am Karsamstag kein Gottesdienst angelegt, außer wenn Sie den Tag anhaken.
+
+Die [Dauerzuteilungen](attribution.md#dauerzuteilungen) vergeben die freien Stellen der neuen Gottesdienste.
 
 Die Werte der gewählten Art (Dauer, Personenbedarf, Standardprogramm) werden als Hinweistext angezeigt. Ein eingegebener Wert gilt für die ganze Serie; beim Standardprogramm haken Sie mindestens einen Teil an. In der Planung öffnet ein Klick auf ein leeres Feld das Anlegen mit ausgefülltem Datum, Art und Uhrzeit.
 
 Ist die Option „Gottesdienste in mehreren Sprachen“ nicht angehakt, werden die Sprachen weder abgefragt noch angezeigt. Ist sie angehakt, werden die **Sprachen** in der Liste der Schaltfläche „+ Sprachen“ angehakt, die eine Suche erlaubt; ohne Auswahl gelten die der Art. Ihre Kürzel folgen auf den Namen des Gottesdienstes, zum Beispiel „Messe (FR, IT)“. Die Planung zeigt sie nur an, wenn sie von denen der Art abweichen.
+
+## Verbundene Orte
+
+Auf dem Datenblatt eines Ortes bezeichnet **ein Ereignis hier belegt auch** die Orte, die gleichzeitig belegt werden, zum Beispiel eine zum Kirchenschiff offene Kapelle. Die Verbindung wirkt nur in eine Richtung: Für die Gegenrichtung haken Sie sie auch beim anderen Ort an. Verbindungen verketten sich nicht: Belegt A den Ort B und B den Ort C, belegt A nicht C.
+
+Wird ein Gottesdienst angelegt, verschoben oder wiederhergestellt, während ein anderer zur selben Zeit denselben oder einen verbundenen Ort belegt, warnt die Anwendung, ohne zu blockieren. Die [Orgeln](orgues.md#belegung) berücksichtigen diese Verbindungen.
 
 ## 4. Veröffentlichen
 

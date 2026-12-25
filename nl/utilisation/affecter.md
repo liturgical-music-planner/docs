@@ -13,6 +13,14 @@ Deze regels gelden ook wanneer u een viering verplaatst of herstelt: verwijder d
 
 Een persoon die voor een taak is gekozen, verdwijnt uit de andere lijsten van dezelfde viering. Met een instelling kunt u iemand meerdere taken geven, maar nooit twee keer dezelfde.
 
+Gebruik de pagina [Taken toewijzen](attribution.md) om meerdere vieringen in te vullen, of een persoon aan een hele reeks toe te wijzen.
+
+## Selectie in de planning
+
+In de weergave **Maand** van de planning toont ‘Selecteren’ aankruisvakjes: per viering, per dag, per kolom of voor alle getoonde vieringen. ‘Met hun hele komende reeks’ voegt de komende vieringen van dezelfde reeksen toe. ‘Selectie verlaten’ keert terug naar de planning. Voor de knop hebt u het recht nodig om toe te wijzen, vieringen te verwijderen of programma's samen te stellen.
+
+De selectie dient om [een persoon toe te wijzen](attribution.md#per-persoon) (‘Toewijzen aan…’), om [de programma's voor te bereiden](preparer-programmes.md) en om vieringen te verwijderen.
+
 ## Belastingregels
 
 Ze gaan over de minimale rust tussen twee dagen met dienst, het maximale aantal diensten per dag en per week en het minimale aantal dagen zonder dienst per week. U stelt ze in bij Instellingen, ‘Planning’ (0: geen grens). Standaard is alleen de rust ingesteld, op 11 uur. Als de beheerder het toelaat (standaard uit), kan de fiche van een account of een externe eigen grenzen hebben (leeg: algemene instelling). Op de planning telt een knop de overschrijdingen en markeert ze.

@@ -1,6 +1,10 @@
 # Instance settings
 
-The **Settings** page is divided into sections, each with its own permission: you can entrust "Identity" to someone without opening the rest to them. "Language and calendar", "People and confirmations", "E-mails", "Personal data", "Security", "Log and debugging" and "New versions" share the same permission. Administrators also have "Overview", "E-mail server" and "Backups".
+The **Settings** page shows one card per section. "Overview" comes first. The other cards are grouped: Application, Modules, People and data, Sending, Maintenance. The link to the setup assistant is at the bottom of the page.
+
+Click a card to open its page. The settings search field finds a section or a setting by its name or related words and leads to its page.
+
+Each section has its own permission: you can entrust "Identity" to someone without opening the rest to them. "Language and calendar", "People and confirmations", "E-mails", "Personal data", "Security", "Log and debugging" and "New versions" share the same permission. Administrators also have "Overview", "E-mail server" and "Backups".
 
 | Section | Contents |
 |---|---|

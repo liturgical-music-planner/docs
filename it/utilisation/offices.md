@@ -10,6 +10,14 @@ Per riunire due tipi usati, **Trasferisci** fa passare tutte le celebrazioni dal
 
 I **gruppi** riuniscono più tipi in una scheda del calendario. Aggiungete un tipo a un gruppo con il pulsante «+» del gruppo, che permette anche di crearne uno, o trascinandovelo dentro con il mouse.
 
+### Posti secondo il giorno
+
+Nella scheda di un tipo di celebrazione, **Secondo il giorno**, sotto ogni numero di persone, riserva quel numero a certi giorni: «Domeniche», «Domeniche e solennità», «Domeniche, solennità e feste» o «Nei giorni feriali (escluse solennità e feste)». Potete anche escludere l'Avvento o la Quaresima, e indicare il **numero negli altri giorni**. Per esempio: un organista la domenica, nessuno nei giorni feriali.
+
+«Tranne in Avvento» e «tranne in Quaresima» non si applicano né alle solennità né alle feste. La Settimana Santa conta con la Quaresima.
+
+Le stesse scelte esistono per i [momenti del programma tipo](repertoire.md#momenti-tempi-e-programmi-tipo).
+
 La pagina **Ruoli** elenca le competenze (organista, cantore…). Il loro ordine è quello di visualizzazione e si modifica con la maniglia o con le frecce della tastiera. Su uno schermo piccolo, i pulsanti Modifica, Trasferisci ed Elimina mostrano solo l'icona. I primi due ruoli restano visibili quando manca spazio nel calendario del mese. Un'istanza nuova contiene solo il tipo «Messa» e i ruoli «Animatore» e «Organista».
 
 ## 2. Attribuire i ruoli
@@ -30,11 +38,29 @@ La modifica di un modello assegnato propone di applicarla agli utenti che lo han
 
 **Nuova celebrazione** crea una celebrazione singola o ripetuta, su un anno al massimo. Ogni data è una celebrazione indipendente.
 
-La ripetizione è di uso comune (ogni settimana, l'ultima domenica…) o **personalizzata**: ogni tanti giorni, settimane (giorni spuntati) o mesi (stesso giorno del mese, stessa posizione come la 2a domenica, o l'ultima), con fine a una data o dopo un numero di celebrazioni.
+Sotto **Ripetizione**, scegliete:
+
+- **Una volta**;
+- **Alcuni giorni**: spuntate i giorni della settimana, o usate «Tutti» o «Settimana» (dal lunedì al sabato). «Ogni» distanzia le settimane;
+- **Ogni mese**: lo stesso giorno del mese, lo stesso giorno della settimana (la 2a domenica) o l'ultimo.
+
+La serie si ferma alla data «Fino al» o dopo il numero di celebrazioni indicato. L'applicazione mostra il numero di celebrazioni che saranno create e i momenti del programma previsti solo in alcuni giorni.
+
+Basta una sola serie per una Messa quotidiana: il programma e i posti di ogni data seguono le impostazioni del tipo per quel giorno.
+
+In una serie di Messe non viene creata alcuna celebrazione il Venerdì santo né il Sabato santo, a meno che non spuntiate il giorno.
+
+Le [assegnazioni abituali](attribution.md#assegnazioni-abituali) riempiono i posti vuoti delle nuove celebrazioni.
 
 I valori del tipo scelto (durata, persone necessarie, programma tipo) compaiono come testo indicativo. Un valore inserito si applica a tutta la serie; per il programma tipo, spuntate almeno un momento. Nel calendario, un clic su una casella vuota apre la creazione con la data, il tipo e l'ora compilati.
 
 Quando l'opzione «celebrazioni in più lingue» è deselezionata, le lingue non sono né richieste né mostrate. Quando è selezionata, le **lingue** si spuntano nell'elenco del pulsante per aggiungere lingue, che permette la ricerca; senza scelta valgono quelle del tipo. Le loro sigle seguono il nome della celebrazione, per esempio «Messa (FR, IT)». Il calendario le mostra solo se differiscono da quelle del tipo.
+
+## Luoghi collegati
+
+Nella scheda di un luogo, **un evento qui occupa anche** indica i luoghi occupati nello stesso momento, per esempio una cappella aperta sulla navata. Il collegamento vale in un solo senso: per l'inverso, spuntatelo anche sull'altro luogo. I collegamenti non si concatenano: se A occupa B e B occupa C, A non occupa C.
+
+Quando una celebrazione è creata, spostata o ripristinata mentre un'altra occupa nello stesso momento lo stesso luogo o un luogo collegato, l'applicazione avverte senza bloccare. Gli [organi](orgues.md#occupazione) tengono conto di questi collegamenti.
 
 ## 4. Pubblicare
 

@@ -17,6 +17,10 @@ Las pestañas muestran un grupo o un tipo de celebración. Solo los tipos ya usa
 
 Con el permiso de asignar, pulsar en un nombre o en «Por cubrir» modifica la asignación en el sitio. Pulsar en el resto de la casilla abre la celebración; la flecha a la izquierda de su título vuelve a la página anterior.
 
+**Asignar funciones** abre la [pantalla de asignación](attribution.md) para el periodo mostrado.
+
+«Seleccionar» permite [asignar a una persona a varias celebraciones o suprimir varias](affecter.md).
+
 ## Visualización
 
 Para cada tipo, el ajuste «en la planificación del mes» elige la visualización en columnas, en una línea propia o en resumen (solo el estado).

@@ -22,3 +22,5 @@ Ausencias por validar
 
 Sus siguientes celebraciones
 : Solo se muestra a las personas que no tienen el permiso de ver la planificación.
+
+El botón **Mis programas (PDF)** reúne los [programas de las celebraciones en las que ocupa un puesto](programmes.md#programas-de-un-periodo).

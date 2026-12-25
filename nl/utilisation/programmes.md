@@ -11,6 +11,10 @@ Op de pagina van een viering opent **Samenstellen** het programma zonder de pagi
 - De greep of de pijlen wijzigen de volgorde, ‘+’ voegt een lied toe aan hetzelfde moment, het kruisje verwijdert de regel. Een regel kan ook alleen een tekst bevatten (‘Stilte’).
 - ‘Een ander programma kopiëren’ vervangt de getoonde regels. Niets wordt opgeslagen vóór u op de knop klikt.
 
+Het zoeken werkt ook op de liedteksten.
+
+Om meerdere vieringen na elkaar voor te bereiden, zie [Programma's voorbereiden](preparer-programmes.md).
+
 ## Eenzelfde partituur voor twee momenten
 
 Als eenzelfde pagina voor twee liederen dient, bijvoorbeeld de psalm en de acclamatie, kan het tweede de partituur van het eerste overnemen. Kies in de lijst **Partituur** van de regel ‘Zelfde partituur als …’.
@@ -31,6 +35,22 @@ Als het programma in een ander programma is gemaakt, kunnen wie de programma's s
 ## Publicatie
 
 Een concept is alleen zichtbaar voor wie samenstelt. Zodra het programma gepubliceerd is, verwittigt elke opslag die het wijzigt de toegewezen personen. ‘Terug naar concept’ verbergt het voor het team tot de volgende publicatie; het team wordt daarvan verwittigd, behalve als deze optie is uitgevinkt bij Instellingen, Repertoire. Als iemand anders het programma intussen heeft gewijzigd, meldt de toepassing dat voordat zijn werk wordt overschreven.
+
+## Programma's van een periode
+
+Op de pagina van de planning bundelt **Programma's (PDF)** de programma's van een periode in één bestand, zonder de partituren. De voorgestelde datums zijn die van de getoonde week of maand.
+
+Drie filters beperken het bestand:
+
+- **Vieringen**: een groep of een soort viering;
+- **Alleen zondagen en feesten**;
+- **Alleen die mij betreffen**: de vieringen waarin u een taak hebt.
+
+Op de startpagina opent **Mijn programma's (PDF)** dezelfde pagina met dit laatste filter aangevinkt.
+
+Het bestand bevat de vieringen die u een voor een kunt openen, zonder de geannuleerde. Als pdf verzonden programma's worden ongewijzigd overgenomen. Als vieringen van de periode niet kunnen worden opgenomen (niet gepubliceerd, of zonder gepubliceerd programma met liederen), somt de toepassing ze op vóór het downloaden; klik opnieuw op **Downloaden** om het bestand te krijgen.
+
+De periode is hoogstens 366 dagen. De verzonden pdf's erin mogen samen niet groter zijn dan 200 MB.
 
 ## Mijn partituren (PDF)
 

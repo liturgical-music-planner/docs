@@ -17,6 +17,10 @@ The tabs show a group or a service type. Only types already used have a tab, and
 
 With permission to assign, clicking a name or "To be filled" changes the assignment on the spot. Clicking elsewhere in the box opens the service; the arrow to the left of its title takes you back to the previous page.
 
+**Assign roles** opens the [role assignment screen](attribution.md) for the period displayed.
+
+"Select" lets you [assign a person to several services or delete several services](affecter.md).
+
 ## Display
 
 For each type, a setting for the month planning chooses whether it is shown in columns, on a line of its own, or as a summary (status only).
@@ -24,3 +28,5 @@ For each type, a setting for the month planning chooses whether it is shown in c
 Each person has a fixed colour, given when they are created and changeable in their record. A colour already in use is flagged but can still be selected. Guests' colour is much paler. Beyond 32 people the palette starts again; then choose a custom colour.
 
 The **Week** view shows one block per day, one line per service and the roles in columns, whose titles stay visible as you scroll.
+
+*Automatic translation, corrections welcome.*

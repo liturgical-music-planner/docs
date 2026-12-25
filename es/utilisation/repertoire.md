@@ -1,6 +1,18 @@
 # Repertorio
 
-La página **Repertorio** enumera los cantos. La búsqueda abarca el título, los autores, la signatura, las notas o la referencia de un cancionero («ABC 123»), sin tener en cuenta las tildes. Las sugerencias de cantos se muestran con la forma «Sigla número · título», lo que distingue los cantos del mismo título que tienen una referencia. Los filtros se refieren al momento y al tiempo litúrgico. «Sin cantar desde hace tiempo» pone primero los cantos olvidados; «Sin partitura» solo conserva los que no tienen ninguna partitura en el repertorio.
+La página **Repertorio** enumera los cantos. La búsqueda abarca el título, la letra, el nombre de la misa, los autores, la signatura, las notas o la referencia de un cancionero («ABC 123»), sin tener en cuenta las tildes ni las mayúsculas. Un canto encontrado por su letra se muestra con un extracto del pasaje. La misma búsqueda sirve en los programas, los índices, los cantorales personalizados, la fusión y la exportación. Las sugerencias de cantos se muestran con la forma «Sigla número · título», lo que distingue los cantos del mismo título que tienen una referencia. Los filtros se refieren al momento y al tiempo litúrgico. «Sin cantar desde hace tiempo» pone primero los cantos olvidados; «Sin partitura» solo conserva los que no tienen ninguna partitura en el repertorio.
+
+## Actuar sobre varios elementos
+
+Con el permiso «Gestionar el repertorio», marque líneas: una barra muestra el número de elementos marcados y las acciones posibles. «Vaciar la selección» desmarca todo.
+
+| Lista | Acciones |
+|---|---|
+| Cantos | Añadir o retirar un momento, un tiempo litúrgico o una misa; añadir a un cantoral personalizado; archivar o desarchivar; suprimir. |
+| Cancioneros | Clasificar en una categoría o retirarla; vincular como anexo; suprimir. |
+| Momentos | Añadir o retirar una etiqueta; suprimir. |
+| Tiempos litúrgicos | Suprimir. |
+| Tipos de celebración | Ordenar en un grupo; suprimir. |
 
 ## Permisos
 
@@ -23,7 +35,13 @@ Si las estrofas difieren del estribillo, marque en la parte superior de la ficha
 
 La nota de un canto la ven todas las personas que ven el canto. No escriba en ella nada confidencial.
 
-**Fusionar** reúne dos fichas duplicadas: la ficha conservada recoge las partituras, referencias y programas de la otra. Un canto usado en un programa, o para el que otras personas han depositado su partitura, no se puede suprimir. **Archivar** lo retira de las propuestas.
+**Fusionar** reúne dos fichas duplicadas. Busque el otro canto por su título, su letra o su referencia y confirme: la ficha conservada recoge las partituras, referencias y programas de la otra. Un canto usado en un programa, o para el que otras personas han depositado su partitura, no se puede suprimir. **Archivar** lo retira de las propuestas.
+
+### Misa
+
+El campo **Misa** es opcional. Para un canto del ordinario (Kyrie, Gloria…), escriba el nombre de su misa. El canto se muestra entonces como «Kyrie · Misa del Jubileo 2025». Los nombres ya escritos se proponen al teclear.
+
+Dos cantos con el mismo título que pertenecen a dos misas distintas no se señalan como duplicados.
 
 ### Letras
 
@@ -45,11 +63,37 @@ En la ficha de un canto, cada persona puede añadir su partitura anotada. Solo l
 
 ## Cancioneros
 
-Un cancionero tiene un nombre, una sigla y, si está escaneado, su PDF completo. En el índice, elija «Número» (una cifra), «Referencia» (texto libre, por ejemplo «10 bis») o «Celebración litúrgica», rellene el campo, busque el canto y pulse sobre él. Si no existe, «Crear» abre su ficha en el mismo sitio. No se guarda nada antes de «Añadir al índice» o «Crear el canto y añadirlo».
+Un cancionero tiene un nombre, una sigla y, si está escaneado, su PDF completo.
+
+La lista de cancioneros muestra las portadas; un botón con icono pasa a la vista de lista. La búsqueda abarca el nombre, la sigla o la categoría. También puede filtrar por categoría y mostrar solo los cancioneros «Escaneados».
+
+### Ficha de un cancionero
+
+Pulsar en un cancionero abre su ficha: portada, sigla, categoría, número de cantos, PDF, anexos e índice. «Modificar el índice» abre la página para añadir cantos.
+
+La portada es la imagen enviada en «Modificar» (JPEG, PNG o WebP, 15 MB como máximo). Sin imagen, es la primera página del PDF o, en su defecto, un dibujo con el título y la sigla.
+
+Para corregir el PDF, use el enlace «Sustituir el PDF» de la ficha. La aplicación pide confirmación: si las páginas se desplazan, los cantos del índice remiten a la página equivocada.
+
+### Anexos
+
+Un cancionero puede ser el anexo de otro, por ejemplo un cancionero de contracantos. Elija el cancionero principal en «Anexo de». El anexo sigue en la lista de cancioneros, marcado como anexo, y figura en la ficha del cancionero principal. Un anexo no puede tener anexos, y un cancionero que tiene anexos no puede convertirse en anexo.
+
+### Índice
+
+En el índice, elija «Número» (una cifra), «Referencia» (texto libre, por ejemplo «10 bis») o «Celebración litúrgica», rellene el campo, busque el canto y pulse sobre él. Si no existe, «Crear» abre su ficha en el mismo sitio. No se guarda nada antes de «Añadir al índice» o «Crear el canto y añadirlo».
 
 Si indica las páginas, el canto recibe además la partitura extraída del cancionero. Se trata de las páginas del PDF, no de los números impresos. El PDF se muestra junto al formulario y mantiene su posición mientras añade y quita; «Primera página» y «Última página» rellenan los campos con la página mostrada.
 
 Para un salterio, «Celebración litúrgica» propone los días del calendario litúrgico, con el nombre que tienen en el calendario. Añada «, année A» si hace falta. Un nombre reconocido adopta la escritura del calendario; otro se conserva tal cual. El índice se ordena según el año litúrgico y el canto se propone en primer lugar para esa celebración.
+
+## Exportar
+
+**Exportar todo** descarga todos los cantos no archivados, sin filtro. Si no, elija los cantos con los filtros, cuyas listas están plegadas, y pulse «Descargar la selección».
+
+La exportación produce un archivo zip de los cantos elegidos, con sus partituras publicadas. Las partituras personales no publicadas no se incluyen. El PDF de un cancionero se adjunta entero si sirve a un canto exportado.
+
+Los filtros se refieren al texto (título, letra, autor, signatura, cancionero), las personas (autor, compositor, arreglista, armonizador), los cancioneros, los momentos, los tiempos litúrgicos, los idiomas, la presencia de una partitura y los cantos archivados. Varias opciones de un mismo filtro se suman; los filtros distintos se acumulan. Sin filtro, se exportan todos los cantos no archivados. El número de cantos seleccionados se muestra antes del botón.
 
 ## Momentos, tiempos y programas tipo
 
@@ -60,3 +104,13 @@ Un momento lleva **etiquetas** (misa, procesión…): marque las existentes o es
 El ajuste **retoma la partitura de** sirve cuando [una misma página vale para dos momentos](programmes.md), por ejemplo el salmo y la aclamación. El momento elegido no debe retomar a su vez otro momento.
 
 El **programa tipo** de un tipo de celebración (botón «Programa tipo» en su línea, en Tipos de celebración) define los momentos que se muestran al empezar un programa. Ordénelos arrastrando y soltando, independientemente del orden de los momentos. Los momentos por añadir se agrupan por etiqueta (grupos plegables, filtro). «Copiar desde…» sustituye el programa tipo por el de otro tipo, tras confirmación.
+
+En una instalación nueva, los momentos de la misa llevan la etiqueta «Misa». Una actualización no cambia sus etiquetas.
+
+### Días de un momento
+
+Debajo de cada momento del programa tipo, elija los días en que está previsto: todos los días, «Domingos», «Domingos y solemnidades», «Domingos, solemnidades y fiestas» o «Entre semana (salvo solemnidades y fiestas)», y si hace falta «salvo durante el Adviento» o «salvo durante la Cuaresma». Estas exclusiones no se aplican a las solemnidades ni a las fiestas. La Semana Santa cuenta con la Cuaresma.
+
+Para una misa, «Aplicar las reglas habituales de la misa» ajusta el Gloria (domingos, solemnidades y fiestas, salvo Adviento y Cuaresma) y la Oración de los fieles (domingos y solemnidades). Una instalación nueva ya tiene estas reglas.
+
+Un cambio de regla no modifica los programas existentes. La aplicación propone adaptar los programas futuros que todavía no tienen ningún canto ni texto: desmarque los que quiera dejar y pulse «Adaptar estos programas».

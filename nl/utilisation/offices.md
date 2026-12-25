@@ -10,6 +10,14 @@ Wilt u twee gebruikte soorten samenvoegen, dan verplaatst **Overdragen** na beve
 
 **Groepen** brengen meerdere soorten samen in één tabblad van de planning. Voeg een soort aan een groep toe met de knop ‘+’ van de groep, waarmee u er ook een kunt aanmaken, of door ze er met de muis in te slepen.
 
+### Taken volgens de dag
+
+Op de fiche van een soort viering beperkt **Volgens de dag**, onder elk aantal personen, dat aantal tot bepaalde dagen: ‘Zondagen’, ‘Zondagen en hoogfeesten’, ‘Zondagen, hoogfeesten en feesten’ of ‘Weekdagen (behalve hoogfeesten en feesten)’. U kunt ook de Advent of de Veertigdagentijd uitsluiten en het **aantal op de andere dagen** opgeven. Bijvoorbeeld: een organist op zondag, geen in de week.
+
+‘Behalve tijdens de Advent’ en ‘behalve tijdens de Veertigdagentijd’ gelden niet voor hoogfeesten of feesten. De Goede Week telt bij de Veertigdagentijd.
+
+Dezelfde keuzes bestaan voor de [momenten van het standaardprogramma](repertoire.md#momenten-tijden-en-standaardprogrammas).
+
 De pagina **Functies** somt de vaardigheden op (organist, cantor…). Hun volgorde is die van de weergave en wijzigt u met de greep of de pijltoetsen. Op een klein scherm tonen de knoppen Wijzigen, Overdragen en Verwijderen alleen hun pictogram. De eerste twee functies blijven zichtbaar als er in de maandplanning te weinig plaats is. Een nieuwe installatie bevat alleen de soort ‘Mis’ en de functies ‘Voorzanger’ en ‘Organist’.
 
 ## 2. De functies toekennen
@@ -30,11 +38,29 @@ Bij het wijzigen van een toegekend profiel wordt gevraagd of u het op de betrokk
 
 **Nieuwe viering** maakt een enkele of herhaalde viering aan, voor hoogstens een jaar. Elke datum is een aparte viering.
 
-De herhaling is gebruikelijk (elke week, de laatste zondag…) of **aangepast**: om de zoveel dagen, weken (aangevinkte dagen) of maanden (zelfde datum, zelfde rang zoals de 2e zondag, of de laatste), met een einde op een datum of na een aantal vieringen.
+Kies onder **Herhaling**:
+
+- **Eén keer**;
+- **Bepaalde dagen**: vink de weekdagen aan, of gebruik ‘Alles’ of ‘Week’ (van maandag tot zaterdag). ‘Om de’ slaat weken over;
+- **Elke maand**: dezelfde dag van de maand, dezelfde weekdag (de 2e zondag) of de laatste.
+
+De reeks stopt op de datum ‘Tot en met’ of na het opgegeven aantal vieringen. De toepassing toont het aantal vieringen dat wordt aangemaakt en de momenten van het programma die alleen op bepaalde dagen voorzien zijn.
+
+Voor een dagelijkse mis volstaat één reeks: het programma en de taken van elke datum volgen de instellingen van de soort voor die dag.
+
+In een reeks missen wordt op Goede Vrijdag en Stille Zaterdag geen viering aangemaakt, behalve als u de dag aanvinkt.
+
+De [gewoonten](attribution.md#gewoonten) vullen de lege taken van de nieuwe vieringen in.
 
 De waarden van de gekozen soort (duur, benodigde personen, standaardprogramma) worden als richttekst getoond. Een ingevulde waarde geldt voor de hele reeks; vink voor het standaardprogramma minstens één moment aan. In de planning opent een klik op een leeg vak het aanmaken met de datum, de soort en het uur ingevuld.
 
 Als de optie voor vieringen in meerdere talen uit staat, worden de talen niet gevraagd en niet getoond. Staat ze aan, dan vinkt u de **talen** aan in de lijst van de knop ‘+ Talen’, waarin u kunt zoeken; zonder keuze gelden die van de soort. Hun initialen volgen op de naam van de viering, bijvoorbeeld ‘Mis (FR, IT)’. De planning toont ze alleen als ze afwijken van die van de soort.
+
+## Verbonden locaties
+
+Op de fiche van een locatie geeft **een evenement hier bezet ook** aan welke locaties tegelijk bezet zijn, bijvoorbeeld een kapel die open is op het schip. Het verband werkt in één richting: vink voor het omgekeerde ook de andere locatie aan. Verbanden worden niet doorgegeven: als A B bezet en B bezet C, dan bezet A C niet.
+
+Als een viering wordt aangemaakt, verplaatst of hersteld terwijl een andere op hetzelfde moment dezelfde of een verbonden locatie bezet, waarschuwt de toepassing zonder te blokkeren. De [orgels](orgues.md#bezetting) houden rekening met deze verbanden.
 
 ## 4. Publiceren
 

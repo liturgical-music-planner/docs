@@ -1,6 +1,18 @@
 # Repertoire
 
-De pagina **Repertoire** somt de liederen op. U zoekt op titel, auteurs, signatuur, notities of de referentie van een bundel (‘ABC 123’), zonder rekening te houden met accenten. De voorgestelde liederen verschijnen als ‘Afkorting nummer · titel’, wat liederen met dezelfde titel en een referentie onderscheidt. De filters gaan over het moment en de liturgische tijd. ‘Lang niet gezongen’ zet de vergeten liederen bovenaan, ‘Zonder partituur’ toont alleen de liederen zonder partituur in het repertoire.
+De pagina **Repertoire** somt de liederen op. U zoekt op titel, liedtekst, naam van de mis, auteurs, signatuur, notities of de referentie van een bundel (‘ABC 123’), zonder rekening te houden met accenten of hoofdletters. Een lied dat op zijn tekst is gevonden, wordt met een uittreksel van de passage getoond. Dezelfde zoekfunctie dient in de programma's, de inhoudstafels, de eigen bundels, het samenvoegen en de export. De voorgestelde liederen verschijnen als ‘Afkorting nummer · titel’, wat liederen met dezelfde titel en een referentie onderscheidt. De filters gaan over het moment en de liturgische tijd. ‘Lang niet gezongen’ zet de vergeten liederen bovenaan, ‘Zonder partituur’ toont alleen de liederen zonder partituur in het repertoire.
+
+## Actie op meerdere elementen
+
+Met het recht ‘Het repertoire beheren’ vinkt u regels aan: een balk toont het aantal aangevinkte elementen en de mogelijke acties. ‘De selectie wissen’ vinkt alles uit.
+
+| Lijst | Acties |
+|---|---|
+| Liederen | Een moment, een liturgische tijd of een mis toevoegen of verwijderen; aan een eigen bundel toevoegen; archiveren of uit het archief halen; verwijderen. |
+| Bundels | In een categorie indelen of eruit halen; als bijlage koppelen; verwijderen. |
+| Momenten | Een label toevoegen of verwijderen; verwijderen. |
+| Liturgische tijden | Verwijderen. |
+| Soorten vieringen | In een groep ordenen; verwijderen. |
 
 ## Rechten
 
@@ -23,7 +35,7 @@ Als de strofen anders zijn dan het refrein, vink dan bovenaan de fiche aan wat v
 
 De notitie van een lied is zichtbaar voor iedereen die het lied ziet. Schrijf er niets vertrouwelijks in.
 
-**Samenvoegen** brengt twee dubbele fiches samen: de bewaarde fiche neemt de partituren, referenties en programma's van de andere over. Een lied dat in een programma wordt gebruikt, of waarvoor anderen hun partituur hebben geüpload, kan niet worden verwijderd. **Archiveren** haalt het uit de voorstellen.
+**Samenvoegen** brengt twee dubbele fiches samen. Zoek het andere lied op titel, tekst of referentie en bevestig: de bewaarde fiche neemt de partituren, referenties en programma's van de andere over. Een lied dat in een programma wordt gebruikt, of waarvoor anderen hun partituur hebben geüpload, kan niet worden verwijderd. **Archiveren** haalt het uit de voorstellen.
 
 ### Liedteksten
 
@@ -45,11 +57,37 @@ Met **Partituren uploaden** kunt u tot 500 PDF's tegelijk toevoegen. De bestands
 
 ## Bundels
 
-Een bundel heeft een naam, een afkorting en, als hij gescand is, zijn volledige PDF. Kies in de inhoudstafel ‘Nummer’ (een getal), ‘Referentie’ (vrije tekst, bijvoorbeeld ‘10 bis’) of ‘Liturgische viering’, vul het veld in, zoek het lied en klik erop. Als het niet bestaat, opent ‘Aanmaken’ de fiche ter plaatse. Niets wordt opgeslagen vóór ‘Aan de inhoudstafel toevoegen’ of ‘Het lied aanmaken en toevoegen’.
+Een bundel heeft een naam, een afkorting en, als hij gescand is, zijn volledige PDF.
+
+De lijst van bundels toont de omslagen; een pictogramknop schakelt over naar de lijstweergave. U zoekt op naam, afkorting of categorie. U kunt ook op categorie filteren en alleen de bundels ‘Gescand’ tonen.
+
+### Fiche van een bundel
+
+Een klik op een bundel opent zijn fiche: omslag, afkorting, categorie, aantal liederen, PDF, bijlagen en inhoudstafel. ‘De inhoudstafel wijzigen’ opent de pagina om liederen toe te voegen.
+
+De omslag is de afbeelding die bij ‘Wijzigen’ is verstuurd (JPEG, PNG of WebP, hoogstens 15 MB). Zonder afbeelding is het de eerste pagina van de PDF, of anders een tekening met de titel en de afkorting.
+
+Gebruik om de PDF te verbeteren de link ‘De PDF vervangen’ op de fiche. De toepassing vraagt bevestiging: als de pagina's verschoven zijn, verwijzen de liederen van de inhoudstafel naar de verkeerde pagina.
+
+### Bijlagen
+
+Een bundel kan de bijlage van een andere zijn, bijvoorbeeld een bundel met tegenstemmen. Kies de hoofdbundel bij ‘Bijlage bij’. De bijlage blijft in de lijst van bundels, gemarkeerd als bijlage, en staat op de fiche van de hoofdbundel. Een bijlage kan geen bijlage hebben, en een bundel met bijlagen kan er zelf geen worden.
+
+### Inhoudstafel
+
+Kies in de inhoudstafel ‘Nummer’ (een getal), ‘Referentie’ (vrije tekst, bijvoorbeeld ‘10 bis’) of ‘Liturgische viering’, vul het veld in, zoek het lied en klik erop. Als het niet bestaat, opent ‘Aanmaken’ de fiche ter plaatse. Niets wordt opgeslagen vóór ‘Aan de inhoudstafel toevoegen’ of ‘Het lied aanmaken en toevoegen’.
 
 Als u de pagina's opgeeft, krijgt het lied ook de partituur die uit de bundel is gehaald. Het gaat om de pagina's van de PDF, niet om de gedrukte nummers. De PDF staat naast het formulier en behoudt zijn positie bij toevoegen en verwijderen; ‘Eerste pagina’ en ‘Laatste pagina’ vullen de velden met de getoonde pagina.
 
 Voor een psalterium stelt ‘Liturgische viering’ de dagen van de liturgische kalender voor. De namen van de dagen worden in de kalender gezocht. Voeg zo nodig het jaar toe (‘, année A’). Een herkende naam krijgt de schrijfwijze van de kalender, een andere blijft zoals ze is. De inhoudstafel is gerangschikt volgens het liturgische jaar en het lied wordt bovenaan voorgesteld voor die liturgische viering.
+
+## Exporteren
+
+**Alles exporteren** downloadt alle niet-gearchiveerde liederen, zonder filter. Anders kiest u de liederen met de filters, waarvan de lijsten ingeklapt zijn, en klikt u op ‘De selectie downloaden’.
+
+De export maakt een zipbestand van de gekozen liederen, met hun gepubliceerde partituren. Niet-gepubliceerde persoonlijke partituren zitten er niet in. De PDF van een bundel wordt volledig bijgevoegd als hij voor een geëxporteerd lied dient.
+
+De filters gaan over de tekst (titel, liedtekst, auteur, signatuur, bundel), de personen (auteur, componist, arrangeur, harmonisator), de bundels, de momenten, de liturgische tijden, de talen, de aanwezigheid van een partituur en de gearchiveerde liederen. Meerdere keuzes in eenzelfde filter worden opgeteld; verschillende filters worden gecombineerd. Zonder filter worden alle niet-gearchiveerde liederen geëxporteerd. Het aantal gekozen liederen staat vóór de knop.
 
 ## Momenten, tijden en standaardprogramma's
 
@@ -60,3 +98,13 @@ Een moment heeft **labels** (mis, processie…): vink bestaande aan of typ nieuw
 De instelling **neemt de partituur over van** dient als [eenzelfde pagina voor twee momenten geldt](programmes.md), bijvoorbeeld de psalm en de acclamatie. Het gekozen moment mag zelf geen ander moment overnemen.
 
 Het **standaardprogramma** van een soort viering (knop ‘Standaardprogramma’ op zijn regel, bij Soorten vieringen) bepaalt welke momenten aan het begin van een programma worden getoond. Rangschik ze door te slepen, los van de volgorde van de momenten. De momenten die u kunt toevoegen, zijn per label gegroepeerd (inklapbare groepen, filter). ‘Kopiëren van…’ vervangt het standaardprogramma door dat van een andere soort, na bevestiging.
+
+Op een nieuwe installatie dragen de momenten van de mis het label ‘Mis’. Een update verandert uw labels niet.
+
+### Dagen van een moment
+
+Kies onder elk moment van het standaardprogramma de dagen waarop het voorzien is: alle dagen, ‘Zondagen’, ‘Zondagen en hoogfeesten’, ‘Zondagen, hoogfeesten en feesten’ of ‘Weekdagen (behalve hoogfeesten en feesten)’, en zo nodig ‘behalve tijdens de Advent’ of ‘behalve tijdens de Veertigdagentijd’. Deze uitzonderingen gelden niet voor hoogfeesten of feesten. De Goede Week telt bij de Veertigdagentijd.
+
+Voor een mis stelt ‘De gebruikelijke regels van de mis toepassen’ het Gloria in (zondagen, hoogfeesten en feesten, behalve Advent en Veertigdagentijd) en de voorbede (zondagen en hoogfeesten). Een nieuwe installatie heeft deze regels al.
+
+Een gewijzigde regel verandert de bestaande programma's niet. De toepassing stelt voor de komende programma's aan te passen die nog geen lied of tekst hebben: vink de programma's uit die u wilt laten en klik op ‘Deze programma's aanpassen’.

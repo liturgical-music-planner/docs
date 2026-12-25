@@ -11,6 +11,15 @@ In Esterni, «Crea un link di accesso» produce un indirizzo da trasmettere, per
 - Chiunque sia in possesso del link vede queste celebrazioni.
 - Un esterno non riceve alcuna notifica. Avvisatelo dei cambiamenti.
 
+## Eliminare una scheda
+
+Il pulsante **Elimina** spiega che cosa sarà fatto prima di farlo.
+
+- Una scheda mai utilizzata viene cancellata, con i suoi link di accesso.
+- Una scheda già utilizzata (celebrazione o prenotazione di organo) viene resa anonima. Scompare dagli elenchi. Lo storico resta, con «Ex membro» al posto del nome. Questa azione richiede il permesso di cancellare i dati di una persona e una conferma.
+
+L'anonimizzazione cancella definitivamente nome, e-mail, telefono, ruoli, link di accesso, autorizzazione dei genitori e recapiti inseriti nelle richieste di organo. Le assegnazioni e le prenotazioni future non vengono rimosse: rimuovetele prima per liberarle.
+
 ## Pagina di una persona
 
-In Utenti, un clic sul nome o su «Vedi» apre la pagina che riunisce le azioni sull'account, secondo i vostri permessi. L'elenco propone solo «Vedi», «Modifica» e «Disattiva». «Disattiva» blocca l'accesso ed è reversibile. «Rendi anonimo (partenza definitiva)» cancella definitivamente i dati personali. Un account può essere segnato come minorenne, come un esterno (stessa impostazione, stessa autorizzazione richiesta).
+In Utenti, un clic sul nome o su «Vedi» apre la pagina che riunisce le azioni sull'account, secondo i vostri permessi. L'elenco propone solo «Vedi», «Modifica» e «Disattiva». «Disattiva» blocca l'accesso ed è reversibile. «Rendi anonimo» cancella definitivamente i dati personali. Un account può essere segnato come minorenne, come un esterno (stessa impostazione, stessa autorizzazione richiesta).

@@ -11,6 +11,10 @@ On a service page, **Put together** opens the programme without leaving the page
 - The handle or arrows change the order, "+" adds a song to the same part, the cross removes the line. A line may contain only a text ("Silence").
 - "Copy another programme…" replaces the lines shown. Nothing is saved until you press the button.
 
+The search also covers lyrics.
+
+To prepare several services one after another, see [Prepare programmes](preparer-programmes.md).
+
 ## One score for two parts of the service
 
 When the same page serves two songs, for example the psalm and the acclamation, the second can reuse the score of the first. In the line's **Score** list, choose "Same score as “…”".
@@ -60,6 +64,22 @@ On the page of a service or of its programme, the **Readings** button shows the 
 - You must be signed in with an account. Guests' private links do not show them.
 - The region (France by default) is set in Settings › Language and calendar.
 - AELF publishes its texts about ten months ahead.
+
+## Programmes for a period
+
+On the planning page, **Programmes (PDF)** brings together in one file the programmes of a period, without the scores. The dates offered are those of the week or month displayed.
+
+Three filters narrow the file:
+
+- **Services**: a group or a service type;
+- **Sundays and feasts only**;
+- **Only those that concern me**: the services where you hold a position.
+
+On the home page, **My programmes (PDF)** opens the same page with this last filter ticked.
+
+The file contains the services you can open one by one, without cancelled services. Programmes sent as PDF are included as they are. If some services of the period cannot be included (service not published, or no published programme with songs), the application lists them before the download; click **Download** again to get the file.
+
+The period is 366 days at most. The uploaded PDFs it contains must not exceed 200 MB in total.
 
 ## Guests
 

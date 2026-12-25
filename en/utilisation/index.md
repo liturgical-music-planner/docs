@@ -10,15 +10,19 @@ accueil
 offices
 planning-du-mois
 affecter
+attribution
 absences
 ce-qui-est-passe
 calendrier-liturgique
 exterieurs
 repertoire
 programmes
+preparer-programmes
 orgues
 annuaire
 ecrire
 agenda
 notifications
 ```
+
+*Automatic translation, corrections welcome.*

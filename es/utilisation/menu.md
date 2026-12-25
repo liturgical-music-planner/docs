@@ -1,6 +1,6 @@
 # Menú
 
-La parte superior del menú reúne las páginas de uso habitual. La sección **Organización** contiene los usuarios (con las personas externas en una pestaña), el directorio, la estructura de las celebraciones, las funciones, los lugares y el calendario litúrgico. La sección **Administración** contiene los modelos de permisos, los ajustes y el diario. Solo se muestran las páginas que permiten sus permisos.
+La parte superior del menú reúne las páginas de uso habitual, entre ellas [Asignación de funciones](attribution.md) y [Preparar los programas](preparer-programmes.md). La sección **Organización** contiene los usuarios (con las personas externas en una pestaña), las funciones, el directorio, la estructura de las celebraciones, los lugares y el calendario litúrgico. La sección **Administración** contiene los modelos de permisos, los ajustes y el diario. Solo se muestran las páginas que permiten sus permisos.
 
 **Mi perfil** permite modificar sus datos de contacto, el inicio de semana y las notificaciones que recibe. Sus funciones, sus modelos de permisos y la lista de sus permisos figuran en modo de solo lectura.
 

@@ -1,6 +1,10 @@
 # Instellingen van de installatie
 
-De pagina **Instellingen** is in rubrieken verdeeld, elk met een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Taal en kalender’, ‘Personen en bevestigingen’, ‘E-mails’, ‘Persoonsgegevens’, ‘Beveiliging’, ‘Logboek en foutopsporing’ en ‘Nieuwe versies’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘E-mailserver’ en ‘Back-ups’.
+De pagina **Instellingen** toont een kaart per rubriek. ‘Overzicht’ staat vooraan. De andere kaarten zijn gegroepeerd: Toepassing, Modules, Personen en gegevens, Verzendingen, Onderhoud. De link naar de configuratie-assistent staat onderaan de pagina.
+
+Klik op een kaart om haar pagina te openen. Het veld ‘Een instelling zoeken’ vindt een rubriek of een instelling op naam of op verwante woorden en leidt naar haar pagina.
+
+Elke rubriek heeft een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Taal en kalender’, ‘Personen en bevestigingen’, ‘E-mails’, ‘Persoonsgegevens’, ‘Beveiliging’, ‘Logboek en foutopsporing’ en ‘Nieuwe versies’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘E-mailserver’ en ‘Back-ups’.
 
 | Rubriek | Inhoud |
 |---|---|

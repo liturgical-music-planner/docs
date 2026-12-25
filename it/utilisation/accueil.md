@@ -22,3 +22,5 @@ Assenze da approvare
 
 Le vostre celebrazioni successive
 : Mostrata solo alle persone che non hanno il permesso di vedere il calendario.
+
+Il pulsante **I miei programmi (PDF)** riunisce i [programmi delle celebrazioni in cui occupate un posto](programmes.md#programmi-di-un-periodo).

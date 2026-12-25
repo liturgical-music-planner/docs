@@ -4,9 +4,13 @@
 
 **Occupancy** shows a week, for all organs, those of one place or a single one; choose in the menu, and pick a date to show its week. The other pages are filtered in the same way: requests and clashes by organ or place and by period, problem reports by organ or place, kind and status, records by place or by search.
 
-Every service that is not cancelled occupies all the organs of its place, even without an organist and even as a draft. People who cannot see the service read "Occupied". A service without a place occupies nothing. The time taken before and after the service can be set.
+Every service that is not cancelled occupies all the organs of its place, even without an organist and even as a draft. An event in a [linked place](offices.md#linked-places) that occupies the organ's place counts too. People who cannot see the service read "Occupied". A service without a place occupies nothing. The time taken before and after the service can be set.
 
 Beyond six time slots in a day, the first five are shown; the "see more" link unfolds the others and "Show less" folds them again. The boxes for services, internal bookings, public bookings and maintenance can be combined to filter by type; with none ticked, everything is shown.
+
+### Timeline by organ
+
+Two icon buttons change the view: "Week in columns" and "Timeline by organ". The timeline has one line per organ, grouped by place, and each place can be collapsed. The scale is **Day**, **Week** or **Month**. Services are shown as a solid line, bookings dotted, maintenance hatched. Clicking a free slot opens the booking of that organ on that date.
 
 ## Booking
 
@@ -96,3 +100,5 @@ The record presents it in columns, one per manual. Stop list, characteristics an
 On an organ's record, use "Add maintenance". The date determines whether it is past or planned ("Planned" is shown until it is reached), and "until" extends it over several days. Organ management thus records maintenance and its next due date, with a reminder as it approaches.
 
 The organ builder is chosen from records (name, contact details, editable with the "Organ builders" button) or created by name alone within the maintenance entry. The subject field offers values already entered. "Block a time slot" books the organ, for one or more slots, with the same checks as a booking. Without a time slot, the maintenance appears in the occupancy view as an "All day" event that blocks nothing.
+
+*Automatic translation, corrections welcome.*

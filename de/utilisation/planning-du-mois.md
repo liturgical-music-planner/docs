@@ -17,6 +17,8 @@ Die Reiter zeigen eine Gruppe oder eine Gottesdienstart. Nur bereits verwendete 
 
 Mit dem Recht einzuteilen ändert ein Klick auf einen Namen oder auf „Zu besetzen“ die Einteilung direkt an Ort und Stelle. Ein Klick auf den Rest des Feldes öffnet den Gottesdienst; der Pfeil links neben seinem Titel führt zur vorherigen Seite zurück.
 
+**Rollen vergeben** öffnet die [Rollenvergabe](attribution.md) für den angezeigten Zeitraum.
+
 ## Darstellung
 
 Für jede Art legt „In der Monatsplanung“ fest, ob sie in Spalten, in einer eigenen Zeile oder als Zusammenfassung (nur Stand) angezeigt wird.

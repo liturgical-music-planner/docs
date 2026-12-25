@@ -20,3 +20,13 @@ They cover the minimum rest between two days of service, the maximum number of s
 A breached rule warns without blocking: beside the name when assigning, by a "!" on the planning (detail on hovering, visible only to people who assign) and in the preview before a period is published. Drafts and attendance still to be confirmed are counted, cancelled services are not. For a guest, only the services recorded in the application are counted.
 
 If two managers change the same team at the same time, only the roles each of them changed are saved.
+
+To assign several services, or one person to a whole series, use the [Role assignment](attribution.md) page.
+
+## Several services at once
+
+In the **Month** view of the planning, "Select" shows tick boxes: per service, per day, per column or for all the services displayed. "With their whole upcoming series" adds the upcoming services of the same series. "Leave selection" returns to the planning. The button requires the permission to assign or delete services, or to put together programmes.
+
+The selection is used to [assign a person](attribution.md#by-person) ("Assign to…"), to [prepare programmes](preparer-programmes.md) and to delete services.
+
+*Automatic translation, corrections welcome.*

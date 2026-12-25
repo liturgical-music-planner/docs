@@ -4,9 +4,13 @@
 
 **Ocupación** muestra una semana, para todos los órganos, los de un lugar o uno solo; elija en el menú, y una fecha para mostrar su semana. Las demás páginas se filtran igual: solicitudes y conflictos por órgano o lugar y por periodo, avisos por órgano o lugar, tipo y estado, fichas por lugar o mediante búsqueda.
 
-Toda celebración no anulada ocupa todos los órganos de su lugar, incluso sin organista e incluso en borrador. Las personas que no pueden ver la celebración leen «Ocupado». Una celebración sin lugar no ocupa nada. El tiempo ocupado antes y después de la celebración es ajustable.
+Toda celebración no anulada ocupa todos los órganos de su lugar, incluso sin organista e incluso en borrador. También cuenta un evento en un [lugar vinculado](offices.md#lugares-vinculados) que ocupa el lugar del órgano. Las personas que no pueden ver la celebración leen «Ocupado». Una celebración sin lugar no ocupa nada. El tiempo ocupado antes y después de la celebración es ajustable.
 
 A partir de seis horarios en un día, se muestran los cinco primeros; «Ver … más» despliega los demás y «Reducir» los pliega. Las casillas «celebraciones», «reservas internas», «reservas públicas» y «mantenimientos» se acumulan para filtrar por tipo; si no hay ninguna marcada se muestra todo.
+
+### Cronograma por órgano
+
+Dos botones con icono cambian de vista: «Semana en columnas» y «Cronograma por órgano». El cronograma tiene una línea por órgano, agrupada por lugar, y cada lugar se pliega. La escala es **Día**, **Semana** o **Mes**. Las celebraciones van en línea continua, las reservas en línea de puntos y los mantenimientos rayados. Pulsar en un horario libre abre la reserva de ese órgano en esa fecha.
 
 ## Reservar
 

@@ -1,6 +1,10 @@
 # Einstellungen der Instanz
 
-Die Seite **Einstellungen** ist in Rubriken unterteilt, für die jeweils ein Recht gilt: Man kann jemandem „Identität“ anvertrauen, ohne ihm den Rest zu öffnen. „Sprache und Kalender“, „Personen und Bestätigungen“, „E-Mails“, „Personenbezogene Daten“, „Sicherheit“, „Protokoll und Fehlersuche“ und „Neue Versionen“ teilen dasselbe Recht. Die Administratoren haben zusätzlich „Übersicht“, „E-Mail-Server“ und „Sicherungen“.
+Die Seite **Einstellungen** zeigt eine Karte je Rubrik. „Übersicht“ steht oben. Die anderen Karten sind gruppiert: Anwendung, Module, Personen und Daten, Versand, Wartung. Der Link zum Konfigurationsassistenten steht unten auf der Seite.
+
+Klicken Sie auf eine Karte, um ihre Seite zu öffnen. Das Feld „Eine Einstellung suchen“ findet eine Rubrik oder eine Einstellung nach ihrem Namen oder verwandten Wörtern und führt zu ihrer Seite.
+
+Für jede Rubrik gilt ein Recht: Man kann jemandem „Identität“ anvertrauen, ohne ihm den Rest zu öffnen. „Sprache und Kalender“, „Personen und Bestätigungen“, „E-Mails“, „Personenbezogene Daten“, „Sicherheit“, „Protokoll und Fehlersuche“ und „Neue Versionen“ teilen dasselbe Recht. Die Administratoren haben zusätzlich „Übersicht“, „E-Mail-Server“ und „Sicherungen“.
 
 | Rubrik | Inhalt |
 |---|---|

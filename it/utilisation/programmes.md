@@ -11,6 +11,10 @@ Sulla pagina di una celebrazione, **Componi** apre il programma senza lasciare l
 - La maniglia o le frecce cambiano l'ordine, «+» aggiunge un canto allo stesso momento, la crocetta toglie la riga. Una riga può contenere solo un testo («Silenzio»).
 - «Copia un altro programma…» sostituisce le righe mostrate. Nulla è salvato prima del pulsante di salvataggio.
 
+La ricerca riguarda anche le parole.
+
+Per preparare più celebrazioni di seguito, vedete [Preparare i programmi](preparer-programmes.md).
+
 ## Uno stesso spartito per due momenti
 
 Quando una stessa pagina serve per due canti, per esempio il salmo e l'acclamazione, il secondo può riprendere lo spartito del primo. Nell'elenco **Spartito** della riga, scegliete «Stesso spartito di «…»».
@@ -46,6 +50,22 @@ Solo programma
 
 Foglio dei canti
 : Titoli, riferimenti e note del programma, senza i testi. Il formato si imposta in Impostazioni › Repertorio. A libretto, quattro pagine A5 sono disposte sulle due facciate di un foglio A4 orizzontale, da stampare fronte e retro e piegare.
+
+## Programmi di un periodo
+
+Nella pagina del calendario, **Programmi (PDF)** riunisce in un file i programmi di un periodo, senza gli spartiti. Le date proposte sono quelle della settimana o del mese mostrato.
+
+Tre filtri riducono il file:
+
+- **Celebrazioni**: un gruppo o un tipo di celebrazione;
+- **Solo domeniche e feste**;
+- **Solo quelli che mi riguardano**: le celebrazioni in cui occupate un posto.
+
+Nella pagina iniziale, **I miei programmi (PDF)** apre la stessa pagina con quest'ultimo filtro spuntato.
+
+Il file contiene le celebrazioni che potete aprire una per una, senza quelle annullate. I programmi inviati in PDF vi sono ripresi così come sono. Se alcune celebrazioni del periodo non possono essere riprese (non pubblicate, o senza un programma pubblicato con canti), l'applicazione le elenca prima dello scaricamento; cliccate di nuovo su **Scarica** per ottenere il file.
+
+Il periodo è di 366 giorni al massimo. I PDF inviati che contiene non devono superare 200 MB in totale.
 
 ## Letture
 

@@ -1,6 +1,10 @@
 # Impostazioni dell'istanza
 
-La pagina **Impostazioni** è divisa in sezioni, ognuna soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Lingua e calendario», «Persone e conferme», «E-mail», «Dati personali», «Sicurezza», «Registro e debug» e «Nuove versioni» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «Server di posta» e «Backup».
+La pagina **Impostazioni** presenta una scheda per sezione. «Panoramica» è in testa. Le altre schede sono raggruppate: Applicazione, Moduli, Persone e dati, Invii, Manutenzione. Il collegamento all'«Assistente di configurazione», riservato agli amministratori, è in fondo alla pagina.
+
+Cliccate su una scheda per aprirne la pagina. Il campo «Cerca un'impostazione» trova una sezione o un'impostazione dal nome o da parole vicine e porta alla sua pagina.
+
+Ogni sezione è soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Lingua e calendario», «Persone e conferme», «E-mail», «Dati personali», «Sicurezza», «Registro e debug» e «Nuove versioni» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «Server di posta» e «Backup».
 
 | Sezione | Contenuto |
 |---|---|

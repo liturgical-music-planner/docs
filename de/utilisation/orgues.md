@@ -4,9 +4,13 @@
 
 **Belegung** zeigt eine Woche, für alle Orgeln, die eines Ortes oder eine einzelne; wählen Sie im Menü, und ein Datum, um dessen Woche anzuzeigen. Die anderen Seiten lassen sich genauso filtern: Anfragen und Konflikte nach Orgel oder Ort und nach Zeitraum, Meldungen nach Orgel oder Ort, Art und Stand, Datenblätter nach Ort oder Suche.
 
-Jeder nicht abgesagte Gottesdienst belegt alle Orgeln seines Ortes, auch ohne Organisten und auch als Entwurf. Personen, die den Gottesdienst nicht sehen dürfen, lesen „Belegt“. Ein Gottesdienst ohne Ort belegt nichts. Die Zeit vor und nach dem Gottesdienst ist einstellbar.
+Jeder nicht abgesagte Gottesdienst belegt alle Orgeln seines Ortes, auch ohne Organisten und auch als Entwurf. Ein Ereignis an einem [verbundenen Ort](offices.md#verbundene-orte), der den Ort der Orgel belegt, zählt ebenfalls. Personen, die den Gottesdienst nicht sehen dürfen, lesen „Belegt“. Ein Gottesdienst ohne Ort belegt nichts. Die Zeit vor und nach dem Gottesdienst ist einstellbar.
 
 Ab mehr als sechs Zeitfenstern an einem Tag werden die ersten fünf angezeigt; „… weitere anzeigen“ klappt die übrigen auf, „Weniger anzeigen“ klappt sie wieder ein. Die Kästchen „Gottesdienste“, „interne Reservierungen“, „öffentliche Reservierungen“ und „Wartungen“ lassen sich zum Filtern nach Art kombinieren; ist keines angehakt, wird alles angezeigt.
+
+### Zeitleiste je Orgel
+
+Zwei Symbolschaltflächen wechseln die Ansicht: „Woche in Spalten“ und „Zeitleiste je Orgel“. Die Zeitleiste hat eine Zeile je Orgel, nach Orten gruppiert, und jeder Ort lässt sich einklappen. Der Maßstab ist **Tag**, **Woche** oder **Monat**. Gottesdienste sind als durchgezogene Linie, Reservierungen gepunktet, Wartungen schraffiert dargestellt. Ein Klick auf ein freies Zeitfenster öffnet die Reservierung dieser Orgel an diesem Datum.
 
 ## Reservieren
 

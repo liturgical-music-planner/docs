@@ -17,6 +17,10 @@ Le schede mostrano un gruppo o un tipo di celebrazione. Solo i tipi già usati h
 
 Con il permesso di assegnare, un clic su un nome o su «Da coprire» modifica l'assegnazione sul posto. Un clic nel resto della casella apre la celebrazione; la freccia a sinistra del suo titolo riporta alla pagina precedente.
 
+**Assegnare i ruoli** apre la [pagina di assegnazione](attribution.md) per il periodo mostrato.
+
+«Seleziona» permette di [assegnare una persona a più celebrazioni o di eliminarne diverse](affecter.md).
+
 ## Visualizzazione
 
 Per ogni tipo, «Nel calendario mensile» sceglie la visualizzazione in colonne, su una riga propria, o in sintesi (solo lo stato).

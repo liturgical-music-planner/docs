@@ -10,6 +10,14 @@ Para reunir dos tipos usados, **Transferir** pasa todas las celebraciones de uno
 
 Los **grupos** reúnen varios tipos en una pestaña de la planificación. Añada un tipo a un grupo con el botón «+» del grupo, que también permite crear uno, o arrastrándolo dentro con el ratón.
 
+### Puestos según el día
+
+En la ficha de un tipo de celebración, **Según el día**, debajo de cada número de personas, reserva ese número a ciertos días: «Domingos», «Domingos y solemnidades», «Domingos, solemnidades y fiestas» o «Entre semana (salvo solemnidades y fiestas)». También puede excluir el Adviento o la Cuaresma, e indicar el **número los demás días**. Por ejemplo: un organista el domingo, ninguno entre semana.
+
+«Salvo durante el Adviento» y «salvo durante la Cuaresma» no se aplican a las solemnidades ni a las fiestas. La Semana Santa cuenta con la Cuaresma.
+
+Las mismas opciones existen para los [momentos del programa tipo](repertoire.md#momentos-tiempos-y-programas-tipo).
+
 La página **Funciones** enumera las competencias (organista, cantor…). Su orden es el de la visualización y se modifica con el asidero o con las flechas del teclado. En una pantalla pequeña, los botones Modificar, Transferir y Suprimir solo muestran su icono. Las dos primeras siguen visibles cuando falta sitio en la planificación del mes. Una instancia nueva solo contiene el tipo «Misa» y las funciones «Animador» y «Organista».
 
 ## 2. Atribuir las funciones
@@ -30,11 +38,29 @@ La modificación de un modelo asignado propone aplicarlo a los x usuarios que lo
 
 **Nueva celebración** crea una celebración sola o repetida, durante un año como máximo. Cada fecha es una celebración independiente.
 
-La repetición es habitual (cada semana, el último domingo…) o **personalizada**: cada x días, semanas (días marcados) o meses (mismo día del mes, mismo orden como el 2.º domingo, o el último), con fin en una fecha o tras n celebraciones.
+En **Repetición**, elija:
+
+- **Una vez**;
+- **Ciertos días**: marque los días de la semana, o use «Todos» o «Semana» (de lunes a sábado). «Cada» espacia las semanas;
+- **Cada mes**: el mismo día del mes, el mismo día de la semana (el 2.º domingo) o el último.
+
+La serie termina en la fecha «Hasta el» o tras el número de celebraciones indicado. La aplicación muestra el número de celebraciones que se crearán y los momentos del programa previstos solo ciertos días.
+
+Una sola serie basta para una misa diaria: el programa y los puestos de cada fecha siguen los ajustes del tipo para ese día.
+
+En una serie de misas, no se crea ninguna celebración el Viernes Santo ni el Sábado Santo, salvo si marca el día.
+
+Las [asignaciones habituales](attribution.md#asignaciones-habituales) cubren los puestos vacíos de las nuevas celebraciones.
 
 Los valores del tipo elegido (duración, necesidades de personas, programa tipo) se muestran como texto indicativo. Un valor introducido se aplica a toda la serie; para el programa tipo, marque al menos un momento. En la planificación, pulsar en una casilla vacía abre la creación con la fecha, el tipo y la hora rellenados.
 
 Cuando la opción «celebraciones en varios idiomas» está desmarcada, los idiomas no se piden ni se muestran. Cuando está marcada, los **idiomas** se marcan en la lista del botón «+ Idiomas», que permite buscar; sin elección, se aplican los del tipo. Sus iniciales siguen al nombre de la celebración, por ejemplo «Misa (FR, IT)». La planificación solo los muestra si difieren de los del tipo.
+
+## Lugares vinculados
+
+En la ficha de un lugar, **un evento aquí ocupa también** designa los lugares ocupados al mismo tiempo, por ejemplo una capilla abierta a la nave. El vínculo funciona en un solo sentido: para lo inverso, márquelo también en el otro lugar. Los vínculos no se encadenan: si A ocupa B y B ocupa C, A no ocupa C.
+
+Cuando se crea, desplaza o restablece una celebración mientras otra ocupa al mismo tiempo el mismo lugar o un lugar vinculado, la aplicación avisa sin bloquear. Los [órganos](orgues.md#ocupación) tienen en cuenta estos vínculos.
 
 ## 4. Publicar
 

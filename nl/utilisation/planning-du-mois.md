@@ -23,4 +23,6 @@ Voor elke soort kiest ‘In de maandplanning’ de weergave in kolommen, op een 
 
 Elke persoon heeft een vaste kleur, toegekend bij het aanmaken en wijzigbaar in zijn fiche. Een kleur die al gebruikt is, wordt gemeld maar blijft kiesbaar. De kleur van externen is veel bleker. Boven 32 personen begint het palet opnieuw; kies dan een eigen kleur.
 
+**Taken toewijzen** opent de [pagina om toe te wijzen](attribution.md) voor de getoonde periode.
+
 De weergave **Week** toont een blok per dag, een regel per viering en de functies in kolommen, waarvan de titels zichtbaar blijven als u scrolt.

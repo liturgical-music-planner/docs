@@ -22,3 +22,7 @@ Absences to approve
 
 Your following services
 : Shown only to people who do not have permission to view the planning.
+
+The **My programmes (PDF)** button brings together the [programmes of the services where you hold a position](programmes.md#programmes-for-a-period).
+
+*Automatic translation, corrections welcome.*

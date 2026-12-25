@@ -1,6 +1,10 @@
 # Ajustes de la instancia
 
-La página **Ajustes** está dividida en secciones, cada una sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «Idioma y calendario», «Personas y confirmaciones», «Correos electrónicos», «Datos personales», «Seguridad», «Registro y depuración» y «Versiones nuevas» comparten el mismo permiso. Los administradores tienen además «Vista general», «Servidor de correo» y «Copias de seguridad».
+La página **Ajustes** presenta una tarjeta por sección. «Vista general» va en cabeza. Las demás tarjetas están agrupadas: Aplicación, Módulos, Personas y datos, Envíos, Mantenimiento. El enlace al asistente de configuración está al final de la página y está reservado a los administradores.
+
+Pulse en una tarjeta para abrir su página. El campo «Buscar un ajuste» encuentra una sección o un ajuste por su nombre o por palabras cercanas y lleva a su página.
+
+Cada sección está sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «Idioma y calendario», «Personas y confirmaciones», «Correos electrónicos», «Datos personales», «Seguridad», «Registro y depuración» y «Versiones nuevas» comparten el mismo permiso. Los administradores tienen además «Vista general», «Servidor de correo» y «Copias de seguridad».
 
 | Sección | Contenido |
 |---|---|

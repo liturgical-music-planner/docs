@@ -4,9 +4,13 @@
 
 **Bezetting** toont een week, voor alle orgels, die van een locatie of één orgel; kies in het menu, en een datum om de week ervan te tonen. De andere pagina's filtert u op dezelfde manier: aanvragen en conflicten per orgel of locatie en per periode, meldingen per orgel of locatie, soort en toestand, fiches per locatie of door te zoeken.
 
-Elke niet geannuleerde viering bezet alle orgels van haar locatie, ook zonder organist en ook als concept. Wie de viering niet mag zien, leest ‘Bezet’. Een viering zonder locatie bezet niets. De tijd vóór en na de viering is instelbaar.
+Elke niet geannuleerde viering bezet alle orgels van haar locatie, ook zonder organist en ook als concept. Een evenement op een [verbonden locatie](offices.md#verbonden-locaties) die de locatie van het orgel bezet, telt ook mee. Wie de viering niet mag zien, leest ‘Bezet’. Een viering zonder locatie bezet niets. De tijd vóór en na de viering is instelbaar.
 
 Bij meer dan zes tijdsloten op een dag worden de eerste vijf getoond; een link klapt de andere open en ‘Minder tonen’ klapt ze dicht. De vakjes ‘vieringen’, ‘interne reserveringen’, ‘openbare reserveringen’ en ‘onderhoud’ kunt u combineren om op soort te filteren; als er geen is aangevinkt, wordt alles getoond.
+
+### Tijdlijn per orgel
+
+Twee pictogramknoppen wisselen van weergave: ‘Week in kolommen’ en ‘Tijdlijn per orgel’. De tijdlijn heeft een regel per orgel, gegroepeerd per locatie, en elke locatie kan worden ingeklapt. De schaal is **Dag**, **Week** of **Maand**. Vieringen staan als volle lijn, reserveringen als stippellijn, onderhoud met arcering. Een klik op een vrij tijdslot opent de reservering van dat orgel op die datum.
 
 ## Reserveren
 

@@ -13,6 +13,14 @@ Queste regole valgono anche quando si sposta o si ripristina una celebrazione: r
 
 Una persona scelta per un posto sparisce dagli altri elenchi della stessa celebrazione. Un'impostazione permette di attribuirle più posti, ma mai due volte lo stesso.
 
+Per assegnare più celebrazioni, o una persona a tutta una serie, usate la pagina [Assegnazione dei ruoli](attribution.md).
+
+## Più celebrazioni insieme
+
+Nella vista **Mese** del calendario, «Seleziona» mostra delle caselle da spuntare: per celebrazione, per giorno, per colonna o per tutte le celebrazioni mostrate. «Con tutta la loro serie futura» aggiunge le celebrazioni future delle stesse serie. «Esci dalla selezione» torna al calendario. Il pulsante richiede il permesso di assegnare o eliminare celebrazioni, o di comporre programmi.
+
+La selezione serve ad [assegnare una persona](attribution.md#per-persona) («Assegna a…»), a [preparare i programmi](preparer-programmes.md) e a eliminare celebrazioni.
+
 ## Regole di carico
 
 Riguardano il riposo minimo tra due giorni di servizio, il numero massimo di servizi al giorno e alla settimana e il numero minimo di giorni senza servizio alla settimana. Si impostano in Impostazioni, «Calendario delle celebrazioni» (0: nessun limite). Per impostazione predefinita è definito solo il riposo, a 11 h. Se l'amministratore lo consente (disattivato per impostazione predefinita), la scheda di un account o di un esterno può avere limiti propri (vuoto: impostazione generale). Sul calendario, un pulsante conta i superamenti e li mette in evidenza.

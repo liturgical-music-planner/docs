@@ -1,6 +1,6 @@
 # Menu
 
-La parte alta del menu raccoglie le pagine di uso corrente. La sezione **Organizzazione** contiene gli utenti (con gli esterni in una scheda), la rubrica, la struttura delle celebrazioni, i ruoli, i luoghi e il calendario liturgico. La sezione **Amministrazione** contiene i modelli di permessi, le impostazioni e il diario. Sono mostrate solo le pagine consentite dai vostri permessi.
+La parte alta del menu raccoglie le pagine di uso corrente, tra cui [Assegnazione dei ruoli](attribution.md) e [Preparare i programmi](preparer-programmes.md). La sezione **Organizzazione** contiene gli utenti (con gli esterni in una scheda), i ruoli, la rubrica, la struttura delle celebrazioni, i luoghi e il calendario liturgico. La sezione **Amministrazione** contiene i modelli di permessi, le impostazioni e il diario. Sono mostrate solo le pagine consentite dai vostri permessi.
 
 **Il mio profilo** permette di modificare i vostri recapiti, l'inizio della settimana e le notifiche ricevute. I vostri ruoli, i vostri modelli di permessi e l'elenco dei vostri permessi vi figurano in sola lettura.
 

@@ -1,6 +1,18 @@
 # Repertorio
 
-La pagina **Repertorio** elenca i canti. La ricerca riguarda il titolo, gli autori, la segnatura, le note o il riferimento di una raccolta («ABC 123»), senza tener conto degli accenti. I suggerimenti di canti compaiono nella forma «Sigla numero · titolo», che distingue i canti con lo stesso titolo che hanno un riferimento. I filtri riguardano il momento e il tempo liturgico. «Non cantati da molto tempo» mette in testa i canti dimenticati, «Senza spartito» tiene solo quelli senza alcuno spartito nel repertorio.
+La pagina **Repertorio** elenca i canti. La ricerca riguarda il titolo, le parole, il nome della Messa, gli autori, la segnatura, le note o il riferimento di una raccolta («ABC 123»), senza tener conto degli accenti né delle maiuscole. Un canto trovato dalle parole è mostrato con un estratto del passaggio. La stessa ricerca serve nei programmi, negli indici, nelle raccolte personalizzate, nell'unione e nell'esportazione. I suggerimenti di canti compaiono nella forma «Sigla numero · titolo», che distingue i canti con lo stesso titolo che hanno un riferimento. I filtri riguardano il momento e il tempo liturgico. «Non cantati da molto tempo» mette in testa i canti dimenticati, «Senza spartito» tiene solo quelli senza alcuno spartito nel repertorio.
+
+## Agire su più elementi
+
+Con il permesso «Gestire il repertorio», spuntate delle righe: una barra mostra il numero di elementi selezionati e le azioni possibili. «Svuota la selezione» deseleziona tutto.
+
+| Elenco | Azioni |
+|---|---|
+| Canti | Aggiungere o rimuovere un momento, un tempo liturgico o una Messa; aggiungere a una raccolta personalizzata; archiviare o togliere dall'archivio; eliminare. |
+| Raccolte | Classificare in una categoria o rimuoverla; collegare come appendice; eliminare. |
+| Momenti | Aggiungere o rimuovere un'etichetta; eliminare. |
+| Tempi liturgici | Eliminare. |
+| Tipi di celebrazione | Mettere in un gruppo; eliminare. |
 
 ## Permessi
 
@@ -23,7 +35,7 @@ Se le strofe differiscono dal ritornello, spuntate in cima alla scheda che cosa 
 
 La nota di un canto è visibile a tutte le persone che vedono il canto. Non scrivetevi nulla di riservato.
 
-**Unisci** riunisce due schede doppie: la scheda conservata riprende gli spartiti, i riferimenti e i programmi dell'altra. Un canto usato in un programma, o per il quale altre persone hanno caricato il proprio spartito, non può essere eliminato. **Archivia** lo toglie dalle proposte.
+**Unisci** riunisce due schede doppie. Cercate l'altro canto dal titolo, dalle parole o dal riferimento, poi confermate: la scheda conservata riprende gli spartiti, i riferimenti e i programmi dell'altra. Un canto usato in un programma, o per il quale altre persone hanno caricato il proprio spartito, non può essere eliminato. **Archivia** lo toglie dalle proposte.
 
 ### Testi dei canti
 
@@ -45,11 +57,37 @@ Sulla scheda di un canto, ognuno può aggiungere il proprio spartito annotato. �
 
 ## Raccolte
 
-Una raccolta ha un nome, una sigla e, se è scansionata, il suo PDF intero. Nell'indice, scegliete il numero (un numero), il riferimento (testo libero, per esempio «10 bis») o la celebrazione liturgica, compilate il campo, cercate il canto e cliccateci sopra. Se non esiste, il collegamento per crearlo apre la sua scheda sul posto. Nulla è salvato prima di «Aggiungi all'indice» o «Crea il canto e aggiungilo».
+Una raccolta ha un nome, una sigla e, se è scansionata, il suo PDF intero.
+
+L'elenco delle raccolte mostra le copertine; un pulsante con icona passa alla vista a elenco. La ricerca riguarda il nome, la sigla o la categoria. Potete anche filtrare per categoria e mostrare solo le raccolte «Scansionate».
+
+### Scheda di una raccolta
+
+Un clic su una raccolta apre la sua scheda: copertina, sigla, categoria, numero di canti, PDF, appendici e indice. «Modifica l'indice» apre la pagina di aggiunta dei canti.
+
+La copertina è l'immagine caricata in «Modifica» (JPEG, PNG o WebP, massimo 15 MB). Senza immagine, è la prima pagina del PDF o, in mancanza, un disegno con il titolo e la sigla.
+
+Per correggere il PDF, usate il collegamento «Sostituisci il PDF» della scheda. L'applicazione chiede conferma: se le pagine sono spostate, i canti dell'indice rimandano alla pagina sbagliata.
+
+### Appendici
+
+Una raccolta può essere l'appendice di un'altra, per esempio una raccolta di controcanti. Scegliete la raccolta principale in «Appendice di». L'appendice resta nell'elenco delle raccolte, segnata come appendice, e figura nella scheda della raccolta principale. Un'appendice non può avere appendici, e una raccolta che ha appendici non può diventarlo.
+
+### Indice
+
+Nell'indice, scegliete il numero (un numero), il riferimento (testo libero, per esempio «10 bis») o la celebrazione liturgica, compilate il campo, cercate il canto e cliccateci sopra. Se non esiste, il collegamento per crearlo apre la sua scheda sul posto. Nulla è salvato prima di «Aggiungi all'indice» o «Crea il canto e aggiungilo».
 
 Se indicate le pagine, il canto riceve anche lo spartito estratto dalla raccolta. Si tratta delle pagine del PDF, non dei numeri stampati. Il PDF è mostrato accanto al modulo e mantiene la sua posizione durante le aggiunte e le rimozioni; «Prima pagina» e «Ultima pagina» compilano i campi con la pagina mostrata.
 
 Per un salterio, la scelta della celebrazione liturgica propone i giorni del calendario liturgico, riconoscendo anche forme abbreviate del giorno e del tempo. Aggiungete l'anno liturgico se necessario. Un nome riconosciuto prende la scrittura del calendario, un altro è conservato così com'è. L'indice è ordinato secondo l'anno liturgico e il canto è proposto in testa per quella celebrazione.
+
+## Esportare
+
+**Esporta tutto** scarica tutti i canti non archiviati, senza filtro. Altrimenti, scegliete i canti con i filtri, i cui elenchi sono richiusi, poi cliccate su «Scarica la selezione».
+
+L'esportazione produce un file zip dei canti scelti, con i loro spartiti pubblicati. Gli spartiti personali non pubblicati non vi sono. Il PDF di una raccolta è allegato per intero se serve a un canto esportato.
+
+I filtri riguardano il testo (titolo, parole, autore, segnatura, raccolta), le persone (autore, compositore, arrangiatore, armonizzatore), le raccolte, i momenti, i tempi liturgici, le lingue, la presenza di uno spartito e i canti archiviati. Più scelte nello stesso filtro si sommano; filtri diversi si combinano. Il numero di canti trovati compare prima del pulsante.
 
 ## Momenti, tempi e programmi tipo
 
@@ -60,3 +98,13 @@ Un momento ha delle **etichette** (messa, processione…): spuntate quelle esist
 L'impostazione **riprende lo spartito di** serve quando [una stessa pagina vale per due momenti](programmes.md), per esempio il salmo e l'acclamazione. Il momento scelto non deve riprendere a sua volta un altro momento.
 
 Il **programma tipo** di un tipo di celebrazione (pulsante sulla sua riga, in Tipi di celebrazione) definisce i momenti mostrati all'inizio di un programma. Ordinateli per trascinamento, indipendentemente dall'ordine dei momenti. I momenti da aggiungere sono raggruppati per etichetta (gruppi richiudibili, filtro). «Copia da…» sostituisce il programma tipo con quello di un altro tipo, dopo conferma.
+
+Su una nuova installazione, i momenti della Messa hanno l'etichetta «Messa». Un aggiornamento non cambia le vostre etichette.
+
+### Giorni di un momento
+
+Sotto ogni momento del programma tipo, scegliete i giorni in cui è previsto: tutti i giorni, «Domeniche», «Domeniche e solennità», «Domeniche, solennità e feste» o «Nei giorni feriali (escluse solennità e feste)», e se serve «tranne in Avvento» o «tranne in Quaresima». Queste esclusioni non si applicano né alle solennità né alle feste. La Settimana Santa conta con la Quaresima.
+
+Per una Messa, «Applica le regole consuete della Messa» imposta il Gloria (domeniche, solennità e feste, tranne Avvento e Quaresima) e la Preghiera dei fedeli (domeniche e solennità). Una nuova installazione ha già queste regole.
+
+Un cambio di regola non modifica i programmi esistenti. L'applicazione propone di adattare i programmi futuri che non hanno ancora alcun canto né testo: deselezionate quelli da lasciare, poi cliccate su «Adatta questi programmi».

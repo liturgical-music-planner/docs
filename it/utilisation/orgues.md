@@ -4,9 +4,13 @@
 
 **Occupazione** mostra una settimana, per tutti gli organi, quelli di un luogo o uno solo; scegliete nel menu, e una data per vederne la settimana. Le altre pagine si filtrano allo stesso modo: richieste e conflitti per organo o luogo e per periodo, segnalazioni per organo o luogo, genere e stato, schede per luogo o per ricerca.
 
-Ogni celebrazione non annullata occupa tutti gli organi del suo luogo, anche senza organista e anche se è una bozza. Le persone che non possono vedere la celebrazione leggono «Occupato». Una celebrazione senza luogo non occupa nulla. Il tempo occupato prima e dopo la celebrazione è impostabile.
+Ogni celebrazione non annullata occupa tutti gli organi del suo luogo, anche senza organista e anche se è una bozza. Conta anche un evento in un [luogo collegato](offices.md#luoghi-collegati) che occupa il luogo dell'organo. Le persone che non possono vedere la celebrazione leggono «Occupato». Una celebrazione senza luogo non occupa nulla. Il tempo occupato prima e dopo la celebrazione è impostabile.
 
 Oltre le sei fasce in un giorno, sono mostrate le prime cinque; il collegamento per vederne altre apre le restanti e «Riduci» le richiude. Le caselle «celebrazioni», «prenotazioni interne», «prenotazioni pubbliche» e «manutenzioni» si sommano per filtrare per tipo; se nessuna è spuntata, è mostrato tutto.
+
+### Cronologia per organo
+
+Due pulsanti con icona cambiano vista: «Settimana in colonne» e «Cronologia per organo». La cronologia ha una riga per organo, raggruppata per luogo, e ogni luogo si può richiudere. La scala è **Giorno**, **Settimana** o **Mese**. Le celebrazioni sono a linea continua, le prenotazioni tratteggiate, le manutenzioni a righe oblique. Un clic su una fascia libera apre la prenotazione di quell'organo in quella data.
 
 ## Prenotare
 

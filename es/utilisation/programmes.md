@@ -11,6 +11,10 @@ En la página de una celebración, **Componer** abre el programa sin salir de la
 - El asidero o las flechas cambian el orden, «+» añade un canto al mismo momento, la cruz quita la línea. Una línea puede contener solo un texto («Silencio»).
 - «Copiar otro programa» sustituye las líneas mostradas. No se guarda nada antes de pulsar el botón.
 
+La búsqueda abarca también la letra.
+
+Para preparar varias celebraciones seguidas, vea [Preparar los programas](preparer-programmes.md).
+
 ## Una misma partitura para dos momentos
 
 Cuando una misma página sirve para dos cantos, por ejemplo el salmo y la aclamación, el segundo puede retomar la partitura del primero. En la lista **Partitura** de la línea, elija «Misma partitura que «…»».
@@ -31,6 +35,22 @@ Si el programa se prepara en otro programa informático, las personas que compon
 ## Publicación
 
 Un borrador solo lo ven las personas que componen. Una vez publicado el programa, cada guardado que lo modifica avisa a las personas asignadas. «Volver a borrador» lo oculta al equipo hasta la próxima publicación; se le avisa de ello, salvo si esta opción está desmarcada en Ajustes, Repertorio. Si otra persona ha modificado el programa entretanto, la aplicación lo señala antes de sobrescribir su trabajo.
+
+## Programas de un periodo
+
+En la página de la planificación, **Programas (PDF)** reúne en un archivo los programas de un periodo, sin las partituras. Las fechas propuestas son las de la semana o el mes mostrado.
+
+Tres filtros reducen el archivo:
+
+- **Celebraciones**: un grupo o un tipo de celebración;
+- **Solo domingos y fiestas**;
+- **Solo las que me afectan**: las celebraciones en las que ocupa un puesto.
+
+En el inicio, **Mis programas (PDF)** abre la misma página con este último filtro marcado.
+
+El archivo contiene las celebraciones que puede abrir una a una, sin las anuladas. Los programas enviados en PDF se incluyen tal cual. Si algunas celebraciones del periodo no se pueden incluir (celebración no publicada, o sin programa publicado con cantos), la aplicación las enumera antes de la descarga; pulse de nuevo **Descargar** para obtener el archivo.
+
+El periodo es de 366 días como máximo. Los PDF enviados que contenga no deben superar 200 MB en total.
 
 ## Mis partituras (PDF)
 

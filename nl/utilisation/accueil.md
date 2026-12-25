@@ -22,3 +22,5 @@ Goed te keuren afwezigheden
 
 Uw volgende vieringen
 : Alleen zichtbaar voor personen die de planning niet mogen bekijken.
+
+De knop **Mijn programma's (PDF)** bundelt de [programma's van de vieringen waarin u een taak hebt](programmes.md#programmas-van-een-periode).

@@ -11,6 +11,10 @@ Auf der Seite eines Gottesdienstes öffnet **Zusammenstellen** das Programm, ohn
 - Der Griff oder die Pfeile ändern die Reihenfolge, „+“ fügt demselben Teil einen Gesang hinzu, das Kreuz entfernt die Zeile. Eine Zeile kann auch nur einen Text enthalten („Stille“).
 - „Anderes Programm kopieren …“ ersetzt die angezeigten Zeilen. Vor dem Betätigen der Schaltfläche wird nichts gespeichert.
 
+Die Suche erfasst auch die Liedtexte.
+
+Um mehrere Gottesdienste nacheinander vorzubereiten, siehe [Programme vorbereiten](preparer-programmes.md).
+
 ## Dieselben Noten für zwei Teile
 
 Dient eine Seite für zwei Gesänge, zum Beispiel Psalm und Ruf vor dem Evangelium, kann der zweite die Noten des ersten übernehmen. Wählen Sie in der Liste **Noten** der Zeile „Dieselben Noten wie „…““.
@@ -60,6 +64,22 @@ Auf der Seite eines Gottesdienstes oder seines Programms zeigt die Schaltfläche
 - Man muss mit einem Konto angemeldet sein. Die privaten Links der Externen zeigen sie nicht an.
 - Die Region (standardmäßig Frankreich) wird unter Einstellungen › Sprache und Kalender eingestellt.
 - AELF veröffentlicht seine Texte etwa zehn Monate im Voraus.
+
+## Programme eines Zeitraums
+
+Auf der Seite der Planung fasst **Programme (PDF)** die Programme eines Zeitraums ohne die Noten in einer Datei zusammen. Vorgeschlagen werden die Daten der angezeigten Woche oder des angezeigten Monats.
+
+Drei Filter verkleinern die Datei:
+
+- **Gottesdienste**: eine Gruppe oder eine Gottesdienstart;
+- **Nur Sonntage und Feste**;
+- **Nur die, die mich betreffen**: die Gottesdienste, bei denen Sie eine Stelle haben.
+
+Auf der Startseite öffnet **Meine Programme (PDF)** dieselbe Seite mit diesem letzten Filter angehakt.
+
+Die Datei enthält die Gottesdienste, die Sie einzeln öffnen können, ohne die abgesagten. Als PDF hochgeladene Programme werden unverändert übernommen. Können Gottesdienste des Zeitraums nicht übernommen werden (nicht veröffentlicht oder ohne veröffentlichtes Programm mit Gesängen), führt die Anwendung sie vor dem Herunterladen auf; klicken Sie erneut auf **Herunterladen**, um die Datei zu erhalten.
+
+Der Zeitraum umfasst höchstens 366 Tage. Die darin enthaltenen hochgeladenen PDF-Dateien dürfen zusammen nicht größer als 200 MB sein.
 
 ## Externe
 

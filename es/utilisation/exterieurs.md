@@ -11,6 +11,15 @@ En Personas externas, «Crear un enlace de acceso» produce una dirección que h
 - Cualquier persona que tenga el enlace ve estas celebraciones.
 - Una persona externa no recibe ninguna notificación. Avísele de los cambios.
 
+## Suprimir una ficha
+
+El botón **Suprimir** explica lo que se va a hacer antes de hacerlo.
+
+- Una ficha nunca utilizada se borra, con sus enlaces de acceso.
+- Una ficha que se ha utilizado (celebración o reserva de órgano) se anonimiza. Desaparece de las listas. El historial se conserva, con «Antiguo miembro» en lugar del nombre. Esta acción requiere el permiso de borrar los datos de una persona y una confirmación.
+
+La anonimización borra definitivamente el nombre, el correo electrónico, el teléfono, las funciones, los enlaces de acceso, la autorización parental y los datos de contacto introducidos en las solicitudes de órgano. Las asignaciones y las reservas futuras no se retiran: retírelas primero para liberarlas.
+
 ## Página de una persona
 
-En Usuarios, pulsar en el nombre o en «Ver» abre la página que reúne las acciones sobre la cuenta, según sus permisos. La lista solo propone «Ver», «Modificar» y «Desactivar». «Desactivar» bloquea la conexión y es reversible. «Anonimizar (baja definitiva)» borra definitivamente los datos personales. Una cuenta se puede marcar como de un menor, igual que una persona externa (mismo ajuste, misma autorización exigida).
+En Usuarios, pulsar en el nombre o en «Ver» abre la página que reúne las acciones sobre la cuenta, según sus permisos. La lista solo propone «Ver», «Modificar» y «Desactivar». «Desactivar» bloquea la conexión y es reversible. «Anonimizar» borra definitivamente los datos personales. Una cuenta se puede marcar como de un menor, igual que una persona externa (mismo ajuste, misma autorización exigida).

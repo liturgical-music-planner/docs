@@ -22,3 +22,5 @@ Abwesenheiten zu bestätigen
 
 Ihre nächsten Gottesdienste
 : Wird nur Personen angezeigt, die nicht das Recht haben, die Planung zu sehen.
+
+Die Schaltfläche **Meine Programme (PDF)** fasst die [Programme der Gottesdienste, bei denen Sie eine Stelle haben](programmes.md#programme-eines-zeitraums), zusammen.

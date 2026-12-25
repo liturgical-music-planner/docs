@@ -11,6 +11,15 @@ Unter Externe erzeugt „Zugangslink erstellen“ eine Adresse zum Weitergeben, 
 - Jede Person, die den Link besitzt, sieht diese Gottesdienste.
 - Eine externe Person erhält keine Benachrichtigungen. Teilen Sie ihr Änderungen selbst mit.
 
+## Einen Eintrag löschen
+
+Die Schaltfläche **Löschen** erklärt, was geschehen wird, bevor sie es tut.
+
+- Ein nie verwendeter Eintrag wird samt seinen Zugangslinks gelöscht.
+- Ein verwendeter Eintrag (Gottesdienst oder Orgelreservierung) wird anonymisiert. Er verschwindet aus den Listen. Der Verlauf bleibt, mit „Ehemaliges Mitglied“ statt des Namens. Dafür braucht man das Recht, die Daten einer Person zu löschen, und eine Bestätigung.
+
+Die Anonymisierung löscht endgültig Name, E-Mail, Telefon, Dienste, Zugangslinks, die Einverständniserklärung der Eltern und die in Orgelanfragen eingegebenen Kontaktdaten. Künftige Einteilungen und Reservierungen werden nicht entfernt: Entfernen Sie sie zuerst, um sie freizugeben.
+
 ## Seite einer Person
 
-Unter Benutzer öffnet ein Klick auf den Namen oder auf „Anzeigen“ die Seite, die je nach Ihren Rechten alle Aktionen zum Konto zusammenfasst. Die Liste bietet nur „Anzeigen“, „Bearbeiten“ und „Deaktivieren“. „Deaktivieren“ sperrt die Anmeldung und kann rückgängig gemacht werden. „Anonymisieren (endgültiger Austritt)“ löscht die personenbezogenen Daten endgültig. Ein Konto kann als minderjährig gekennzeichnet werden, wie eine externe Person (gleiche Einstellung, gleiche erforderliche Einwilligung).
+Unter Benutzer öffnet ein Klick auf den Namen oder auf „Anzeigen“ die Seite, die je nach Ihren Rechten alle Aktionen zum Konto zusammenfasst. Die Liste bietet nur „Anzeigen“, „Bearbeiten“ und „Deaktivieren“. „Deaktivieren“ sperrt die Anmeldung und kann rückgängig gemacht werden. „Anonymisieren“ löscht die personenbezogenen Daten endgültig. Ein Konto kann als minderjährig gekennzeichnet werden, wie eine externe Person (gleiche Einstellung, gleiche erforderliche Einwilligung).

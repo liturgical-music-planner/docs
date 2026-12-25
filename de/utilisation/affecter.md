@@ -20,3 +20,11 @@ Sie betreffen die Mindestruhezeit zwischen zwei Diensttagen, die Höchstzahl der
 Eine überschrittene Regel warnt, ohne zu blockieren: beim Einteilen neben dem Namen, in der Planung durch ein „!“ (Einzelheiten beim Darüberfahren, nur für Personen sichtbar, die einteilen) und in der Vorschau vor dem Veröffentlichen eines Zeitraums. Entwürfe und noch zu bestätigende Teilnahmen werden mitgezählt, abgesagte Gottesdienste nicht. Bei Externen werden nur die in der Anwendung erfassten Dienste gezählt.
 
 Ändern zwei Verantwortliche gleichzeitig dasselbe Team, werden nur die Stellen gespeichert, die jeweils geändert wurden.
+
+Um mehrere Gottesdienste oder eine Person für eine ganze Serie einzuteilen, verwenden Sie die Seite [Rollenvergabe](attribution.md).
+
+## Mehrere Gottesdienste auf einmal
+
+In der Ansicht **Monat** der Planung blendet „Auswählen“ Kontrollkästchen ein: je Gottesdienst, je Tag, je Spalte oder für alle angezeigten Gottesdienste. „Mit ihrer ganzen kommenden Serie“ nimmt die künftigen Gottesdienste derselben Serien hinzu. „Auswahl beenden“ führt zur Planung zurück. Für die Schaltfläche braucht man das Recht, Gottesdienste einzuteilen oder zu löschen oder Programme zusammenzustellen.
+
+Die Auswahl dient dazu, [eine Person einzuteilen](attribution.md#nach-person) („Zuteilen an…“), [Programme vorzubereiten](preparer-programmes.md) und Gottesdienste zu löschen.
