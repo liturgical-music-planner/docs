@@ -81,7 +81,7 @@ Un recueil personnalisé réunit des chants et des partitions déjà au réperto
 4. Pour chaque chant, cochez les partitions à inclure. Seules les partitions publiées sont proposées ; la principale est cochée d'office.
 5. Cliquez sur « Enregistrer ».
 
-Un recueil contient 300 chants au plus.
+Un recueil contient 300 chants au plus. Au-delà d'environ 200 Mo de partitions, il ne peut pas être produit en un seul PDF : un message remplace alors les boutons. Retirez des partitions, ou partagez-le en deux recueils.
 
 Sur la page du recueil, « Partitions (PDF) » produit la version simple : page de garde, sommaire, puis partitions. « Optimisé pour impression en livret » fait commencer une partition de deux pages ou plus à gauche d'une double page, au besoin après une page blanche.
 
