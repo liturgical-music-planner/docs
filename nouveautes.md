@@ -24,7 +24,7 @@ Les changements de chaque version sont sur la
 
 - [Recherche des chants par leurs paroles](utilisation/repertoire.md), et recherche à la saisie pour [fusionner](utilisation/repertoire.md#chants) deux fiches.
 - [Export du répertoire](utilisation/repertoire.md#exporter) : « Tout exporter » et filtres repliés.
-- [Attribution des rôles](utilisation/attribution.md) : filtres, choix direct dans la grille, charge en barres ou en tableau, vue « Par personne » en calendrier, qui remplace « Affecter à plusieurs offices ».
+- [Attribution des rôles](utilisation/attribution.md) : filtres, choix direct dans la grille, charge en barres, vue « Par personne » par créneaux, qui remplace « Affecter à plusieurs offices ».
 - [Habitudes](utilisation/attribution.md#habitudes) d'affectation.
 - [Préparer les programmes](utilisation/preparer-programmes.md) : vues Composer, Liste et Récapitulatif, choix sur un agenda.
 - Moments du programme type et [postes](utilisation/offices.md#postes-selon-le-jour) réglés selon le jour.
@@ -35,6 +35,17 @@ Les changements de chaque version sont sur la
 - [Annuaire](utilisation/annuaire.md) : chaque ligne ouvre une fiche.
 - [Extérieurs](utilisation/exterieurs.md#supprimer-une-fiche) : un seul bouton « Supprimer ».
 - [Réglages](administration/reglages.md) regroupés.
+- [Création d'un office](utilisation/offices.md#3-créer-les-offices) : heure vide, et série d'un an quand « Jusqu'au » est vide.
+- Programme type : [pas de Gloria le 2 novembre, et case pour l'octave de Pâques](utilisation/repertoire.md#jours-dun-moment).
+- [Attribution des rôles](utilisation/attribution.md) : vue « Par personne » par créneaux, charge en barres seules, page retirée du menu.
+- [Préparer les programmes](utilisation/preparer-programmes.md) : copie vers les offices similaires du jour, partition en fenêtre, récapitulatif d'une semaine avec regroupement, partition reprise comptée comme saisie.
+- [Publication du planning](utilisation/offices.md#4-publier) : case pour publier aussi les programmes terminés.
+- [Partition par défaut](utilisation/repertoire.md#partition-par-défaut), champ « Ordinaire de messe », annexes retirées de la liste, couvertures et chants archivés (en option) dans l'export.
+- [Orgues](utilisation/orgues.md#chevauchements) : avertissement quand un lieu occupé a déjà un orgue réservé.
+- [Extérieurs](utilisation/exterieurs.md#supprimer-une-fiche) : bouton « Libérer » avant la suppression.
+- [« Oublier mes appareils »](administration/double-authentification.md) retire aussi les assistants connectés.
+- Carte « Relancer l'assistant de configuration » dans les réglages.
+- [Assistants connectés (MCP)](administration/assistants.md) : disponibles aussi en version stable, éteints par défaut, réservés aux administrateurs.
 
 ### 0.2.0-alpha.12
 
@@ -49,7 +60,7 @@ Les changements de chaque version sont sur la
 
 ### 0.2.0-alpha.11
 
-- Champ [« Messe »](utilisation/repertoire.md#messe) sur les chants.
+- Champ [« Messe »](utilisation/repertoire.md#ordinaire-de-messe) sur les chants.
 - [Paroles](utilisation/repertoire.md#paroles) en gras et italique ; relevé dans les partitions amélioré.
 - [Feuille de chants](utilisation/programmes.md#feuille-de-chants) avec les paroles, réglage activé par défaut.
 - Liste des chants groupée ; catégorie, tri et groupement des recueils.
@@ -64,6 +75,6 @@ Les changements de chaque version sont sur la
 - [Export du répertoire](utilisation/repertoire.md) avec filtres ; import avec aperçu, historique et suppression d'un import.
 - Planning du mois : sélection de plusieurs offices pour [affecter ou supprimer](utilisation/affecter.md), et affectation sur toute une série.
 - Serveur d'e-mails : certificat d'une autorité interne, et « Tester la connexion ».
-- Expérimental, versions alpha et bêta seulement : [connecteur MCP pour assistants](administration/assistants.md), réservé aux administrateurs.
+- [Connecteur MCP pour assistants](administration/assistants.md), réservé aux administrateurs.
 
 Avant de mettre à jour, lisez [Passer de la 0.1 à la 0.2.0](installation/mise-a-jour.md).

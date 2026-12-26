@@ -14,7 +14,7 @@ Avec le droit « Gérer le répertoire », cochez des lignes : une barre affiche
 
 | Liste | Actions |
 |---|---|
-| Chants | Ajouter ou retirer un moment, un temps liturgique ou une messe ; ajouter à un recueil personnalisé ; archiver ou désarchiver ; supprimer. |
+| Chants | Ajouter ou retirer un moment, un temps liturgique ou un ordinaire de messe ; ajouter à un recueil personnalisé ; archiver ou désarchiver ; supprimer. |
 | Recueils | Classer dans une catégorie ou la retirer ; rattacher comme annexe ; supprimer. |
 | Moments | Ajouter ou retirer une étiquette ; supprimer. |
 | Temps liturgiques | Supprimer. |
@@ -43,9 +43,9 @@ La note d'un chant est visible par toutes les personnes qui voient le chant. N'y
 
 **Fusionner** réunit deux fiches en double. Cherchez l'autre chant par son titre, ses paroles ou sa référence, puis confirmez : la fiche conservée reprend les partitions, références et programmes de l'autre. Un chant utilisé dans un programme, ou pour lequel d'autres personnes ont déposé leur partition, ne peut pas être supprimé. **Archiver** le retire des propositions.
 
-### Messe
+### Ordinaire de messe
 
-Le champ **Messe** est facultatif. Pour un chant du commun (Kyrie, Gloria…), saisissez le nom de sa messe. Le chant s'affiche alors « Kyrie · Messe du Jubilé 2025 ». Les noms déjà saisis sont proposés à la frappe.
+Le champ **Ordinaire de messe** est facultatif. Pour un Kyrie, un Gloria, un Sanctus…, saisissez le nom de la messe dont il fait partie. Le chant s'affiche alors « Kyrie · Messe du Jubilé 2025 ». Les noms déjà saisis sont proposés à la frappe.
 
 Deux chants de même titre qui appartiennent à deux messes différentes ne sont pas signalés comme des doublons.
 
@@ -65,6 +65,10 @@ Les partitions sont des PDF sans mot de passe. Une partition peut être réserv�
 
 Une partition ou un recueil s'ouvre dans une fenêtre, avec défilement, numéro de page, zoom (à deux doigts sur téléphone) et téléchargement. Échap la ferme. Les pages sont chargées une à une à partir de celle affichée, l'attente ne dépend donc pas de la taille du recueil.
 
+### Partition par défaut
+
+Quand un chant a plusieurs partitions publiées, le bouton « Prendre par défaut » désigne celle qui est prise en premier, au lieu de la première de la liste. Elle porte la mention « Par défaut ». « Ne plus prendre par défaut » retire ce choix. Le droit « Gérer le répertoire » est nécessaire. Une partition réservée à des fonctions ne peut pas être la partition par défaut.
+
 ### Ma partition
 
 Sur la fiche d'un chant, chacun peut ajouter sa partition annotée. Elle n'est visible que de lui et passe en premier dans ses programmes. « Proposer à tous » demande sa publication. Une fois publiée, elle n'est plus modifiable que par les gestionnaires du répertoire.
@@ -81,7 +85,7 @@ La liste des recueils affiche les couvertures ; un bouton à icône passe à la 
 
 ### Fiche d'un recueil
 
-Un clic sur un recueil ouvre sa fiche : couverture, sigle, catégorie, nombre de chants, PDF, annexes et sommaire. « Modifier le sommaire » ouvre la page d'ajout des chants.
+Un clic sur un recueil ouvre sa fiche : couverture, sigle, catégorie, nombre de chants, PDF, annexes et sommaire. Quand le recueil a un PDF, un clic sur la couverture l'ouvre. « Modifier le sommaire » ouvre la page d'ajout des chants.
 
 La couverture est l'image envoyée dans « Modifier » (JPEG, PNG ou WebP, 15 Mo au plus). Sans image, c'est la première page du PDF, ou à défaut un dessin avec le titre et le sigle.
 
@@ -89,7 +93,7 @@ Pour corriger le PDF, utilisez le lien « Remplacer le PDF » de la fiche. L'app
 
 ### Annexes
 
-Un recueil peut être l'annexe d'un autre, par exemple un recueil de contrechants. Choisissez le recueil principal dans « Annexe de ». L'annexe reste dans la liste des recueils, marquée comme annexe, et figure sur la fiche du recueil principal. Une annexe ne peut pas avoir d'annexe, et un recueil qui a des annexes ne peut pas en devenir une.
+Un recueil peut être l'annexe d'un autre, par exemple un recueil de contrechants. Choisissez le recueil principal dans « Annexe de ». L'annexe n'apparaît pas dans la liste des recueils : ouvrez-la depuis la fiche du recueil principal. Une annexe ne peut pas avoir d'annexe, et un recueil qui a des annexes ne peut pas en devenir une.
 
 ### Sommaire
 
@@ -136,9 +140,9 @@ Ces deux boutons de la page **Répertoire** servent à copier des chants d'une i
 
 ### Exporter
 
-**Tout exporter** télécharge tous les chants non archivés, sans filtre. Sinon, choisissez les chants avec les filtres, dont les listes sont repliées, puis cliquez sur « Télécharger la sélection ».
+**Tout exporter** télécharge tous les chants non archivés, sans filtre. Cochez « Inclure les chants archivés » pour les ajouter ; la case est décochée. Sinon, choisissez les chants avec les filtres, dont les listes sont repliées, puis cliquez sur « Télécharger la sélection ».
 
-L'export produit un fichier zip des chants choisis, avec leurs partitions publiées. Les partitions personnelles non publiées n'y sont pas. Le PDF d'un recueil est joint en entier s'il sert à un chant exporté.
+L'export produit un fichier zip des chants choisis, avec leurs partitions publiées. Les partitions personnelles non publiées n'y sont pas. Le PDF d'un recueil est joint en entier s'il sert à un chant exporté. Les images de couverture envoyées sont jointes avec leur recueil.
 
 Les filtres portent sur le texte (titre, paroles, auteur, cote, recueil), les personnes (auteur, compositeur, arrangeur, harmonisateur), les recueils, les moments, les temps liturgiques, les langues, la présence d'une partition et les chants archivés. Plusieurs choix dans un même filtre s'ajoutent ; des filtres différents se cumulent. Sans filtre, tous les chants non archivés sont exportés. Le nombre de chants retenus s'affiche avant le bouton.
 
@@ -175,5 +179,7 @@ Sur une nouvelle installation, les moments de la messe portent l'étiquette « M
 Sous chaque moment du programme type, choisissez les jours où il est prévu : tous les jours, « Dimanches », « Dimanches et solennités », « Dimanches, solennités et fêtes » ou « En semaine (hors solennités et fêtes) », et si besoin « sauf pendant l'Avent » ou « sauf pendant le Carême ». Ces exclusions ne s'appliquent ni aux solennités ni aux fêtes. La Semaine sainte compte avec le Carême.
 
 Pour une messe, « Appliquer les règles habituelles de la messe » règle le Gloria (dimanches, solennités et fêtes, sauf Avent et Carême) et la Prière universelle (dimanches et solennités). Une nouvelle installation a déjà ces règles.
+
+Un moment exclu à la fois pendant l'Avent et le Carême, comme le Gloria, est aussi exclu le 2 novembre, même un dimanche. La case « sauf en semaine dans l'octave de Pâques » retire un moment les jours de semaine de cette octave.
 
 Un changement de règle ne modifie pas les programmes existants. L'application propose d'adapter les programmes à venir qui n'ont encore aucun chant ni texte : décochez ceux à laisser, puis cliquez sur « Adapter ces programmes ».

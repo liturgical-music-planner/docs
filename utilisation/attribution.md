@@ -1,6 +1,6 @@
 # Attribution des rôles
 
-Cette page sert à affecter les personnes à plusieurs offices, par exemple en réunion. Elle demande le droit d'affecter. Ouvrez-la par **Attribution des rôles** dans le menu, ou par **Attribuer les rôles** sur le planning, pour la période affichée.
+Cette page sert à affecter les personnes à plusieurs offices, par exemple en réunion. Elle demande le droit d'affecter. Ouvrez-la par **Attribuer les rôles** sur le planning, pour la période affichée. Elle n'est pas dans le menu.
 
 Chaque choix est enregistré aussitôt. Personne n'est prévenu avant le bouton **Prévenir**. Les règles d'[affectation](affecter.md) sont les mêmes que sur la page d'un office.
 
@@ -30,13 +30,16 @@ Le bouton « x postes à pourvoir » met ces postes en évidence. « ? » après
 
 ### Charge
 
-**Charge sur la période** montre le nombre d'offices de chaque personne pour un rôle, et les [règles de charge](affecter.md#règles-de-charge) dépassées. **Charge : rôle** choisit le rôle. **Charge : affichage** choisit « Barres » ou « Tableau par semaine ».
+Dans la vue Grille, **Charge sur la période** montre par des barres le nombre d'offices de chaque personne pour un rôle, et les [règles de charge](affecter.md#règles-de-charge) dépassées. **Charge : rôle** choisit le rôle.
 
 ## Par personne
 
 1. Choisissez le **Rôle**.
 2. Cliquez sur une personne dans la liste. Une barre indique son nombre d'offices sur la période.
-3. Dans le calendrier du mois, cliquez sur un office pour y mettre ou en retirer la personne.
+3. Les offices sont groupés par créneau, c'est-à-dire un jour de la semaine et une heure, par exemple « Tous les mardis à 10:00 ». « Mettre partout » affecte la personne aux dates du créneau où c'est possible. « Retirer partout » la retire de ses dates, après confirmation. Les deux portent sur la période affichée.
+4. Ouvrez un créneau pour traiter les exceptions : un clic sur une date met ou retire la personne.
+
+Les créneaux peu fréquents sur la période sont repliés sous « Autres créneaux ».
 
 | Signe | Sens |
 |---|---|
@@ -57,7 +60,7 @@ Un raccourci affecte la personne à plusieurs offices à venir : toute une séri
 
 Une habitude retient qu'une personne tient un rôle, par exemple à la messe du mardi à 10 h. Elle donne d'avance les postes vides des offices à venir, y compris ceux créés plus tard. Elle ne remplace personne. Chaque date se confirme comme une autre affectation.
 
-Créez-la dans la vue Par personne, sous **Habitudes**, avec « Nouvelle habitude » : personne, fonction, type d'office, jour, heure, date de début et, si vous le souhaitez, date de fin. Le bouton « Garder comme habitude » d'un raccourci « Tous les … à … » remplit ces champs.
+Créez-la dans la vue Par personne, sous **Habitudes**, avec « Nouvelle habitude » : personne, fonction, type d'office, jour, heure, date de début et, si vous le souhaitez, date de fin. Le lien « Garder comme habitude » d'un créneau remplit ces champs.
 
 - La liste indique les dates à venir restées sans la personne, avec la raison (une absence, par exemple).
 - « Modifier » change les dates visées. La personne et la fonction ne changent pas : créez une autre habitude.

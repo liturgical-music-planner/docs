@@ -1,20 +1,20 @@
-# Assistants (connecteur MCP), expérimental
+# Assistants connectés (MCP)
 
 Le connecteur permet à un assistant à intelligence artificielle, par exemple Claude ou ChatGPT, de consulter l'application et, si vous l'autorisez, de la modifier. Il utilise le protocole MCP (*Model Context Protocol*), qui sert à brancher un assistant sur une application.
 
 ```{warning}
-Fonctionnalité non stable et dangereuse. Elle peut changer, cesser de fonctionner, montrer des données à un service extérieur ou les abîmer. Ne l'activez pas sur une instance en service réel, et faites d'abord une [sauvegarde](../installation/sauvegardes.md).
+Le connecteur transmet des données à un service extérieur et peut permettre de les modifier. Faites une [sauvegarde](../installation/sauvegardes.md) avant d'autoriser l'écriture.
 
 - L'assistant lit tout ce que voit le compte qui l'autorise, noms compris. Ce qu'il lit part chez son éditeur, selon les conditions de celui-ci.
 - Il peut se tromper, ou suivre une consigne cachée dans un texte.
 - Avec l'écriture, il peut modifier ou supprimer beaucoup d'éléments en quelques secondes.
 ```
 
-Elle est réservée aux administrateurs. Elle n'existe que dans les versions alpha et bêta : dans une version stable, l'onglet et le connecteur sont absents.
+Le connecteur est disponible aussi dans les versions stables. Il est éteint par défaut et réservé aux administrateurs.
 
 ## Activer
 
-1. Ouvrez Réglages › **Fonctionnalités expérimentales**.
+1. Ouvrez Réglages › **Assistants connectés (MCP)**.
 2. Cochez « Activer le connecteur pour assistants (MCP) ».
 3. L'écriture se règle à part, avec « Autoriser l'écriture par les assistants ». Laissez-la décochée pour un assistant qui ne fait que lire.
 4. Enregistrez. La page affiche l'**Adresse à donner à l'assistant** : c'est l'adresse de votre instance suivie de `/mcp`.
@@ -33,7 +33,7 @@ Un assistant en ligne doit pouvoir joindre votre instance par Internet. L'accès
 
 ## Ce que l'assistant peut faire
 
-Il agit au nom du compte qui l'a autorisé, avec ses droits.
+Il agit au nom du compte qui l'a autorisé, avec ses droits. Pour créer une série d'offices, il doit donner une date de fin ou un nombre d'offices.
 
 | Domaine | Lecture | Avec l'écriture |
 |---|---|---|
@@ -61,7 +61,7 @@ Les personnes concernées sont prévenues comme lorsque vous agissez dans l'appl
 ## Retirer un accès
 
 - **Mon profil › Assistants autorisés** : « Retirer l'accès ». Chaque administrateur y voit les siens.
-- Changer de mot de passe retire tous les assistants du compte. Désactiver le compte ou lui retirer le statut d'administrateur aussi.
+- Changer de mot de passe ou cliquer sur « [Oublier mes appareils](double-authentification.md) » retire tous les assistants du compte. Désactiver le compte ou lui retirer le statut d'administrateur aussi.
 - Décocher « Activer le connecteur » retire les autorisations de tout le monde.
 - Après une [restauration](../installation/sauvegardes.md), les assistants sont à autoriser de nouveau.
 

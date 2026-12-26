@@ -13,13 +13,14 @@ Dans Extérieurs, « Créer un lien d'accès » produit une adresse à transmett
 
 ## Supprimer une fiche
 
-Le bouton **Supprimer** explique ce qui sera fait avant de le faire.
+Le bouton **Supprimer** explique ce qui sera fait avant de le faire. Il demande le droit d'effacer les données d'une personne.
+
+Tant que la personne a des affectations ou des réservations d'orgue à venir, la suppression est bloquée. Le bouton **Libérer** les retire, après confirmation : les postes redeviennent à pourvoir, les réservations et les demandes d'orgue sont supprimées. Il le fait même sans le droit d'affecter ni celui de gérer les orgues : tenez-en compte avant de donner le droit d'effacer les données. La personne n'est pas prévenue.
 
 - Une fiche jamais utilisée est effacée, avec ses liens d'accès.
-- Une fiche qui a servi (office ou réservation d'orgue) est anonymisée. Elle disparaît des listes. L'historique reste, avec « Ancien membre » à la place du nom. Cette action demande le droit d'effacer les données d'une personne et une confirmation.
+- Une fiche qui a servi (office ou réservation d'orgue) est anonymisée. Elle disparaît des listes. L'historique reste, avec « Ancien membre » à la place du nom. Cette action demande une confirmation.
 
-L'anonymisation efface définitivement le nom, l'e-mail, le téléphone, les fonctions, les liens d'accès, l'autorisation parentale et les coordonnées saisies dans les demandes d'orgue. Les affectations et les réservations à venir ne sont pas retirées : retirez-les d'abord pour les libérer.
-
+L'anonymisation efface définitivement le nom, l'e-mail, le téléphone, les fonctions, les liens d'accès, l'autorisation parentale et les coordonnées saisies dans les demandes d'orgue.
 ## Page d'une personne
 
 Dans Utilisateurs, un clic sur le nom ou sur « Voir » ouvre la page qui regroupe les actions sur le compte, selon vos droits. La liste ne propose que « Voir », « Modifier » et « Désactiver ». « Désactiver » bloque la connexion et est réversible. « Anonymiser » efface définitivement les données personnelles. Un compte peut être marqué mineur, comme un extérieur (même réglage, même autorisation exigée).

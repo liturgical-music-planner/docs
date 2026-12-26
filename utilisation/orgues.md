@@ -33,6 +33,8 @@ Toujours bloquer
 Seulement avertir
 : Tout est permis, avec un message.
 
+Quand le lieu de l'orgue en [occupe un autre](offices.md#lieux-liés) où un orgue est déjà réservé, la réservation est acceptée avec un avertissement. Les personnes non connectées ne le voient pas.
+
 ## Réservation par un extérieur
 
 Cochez « Peut réserver un orgue » sur sa fiche (case visible de la gestion des orgues). La page de son lien personnel permet alors de réserver et d'annuler, directement ou après validation selon le réglage des orgues. Il n'est pas prévenu de la réponse par e-mail mais la voit sur sa page. Une demande refusée y reste marquée « Refusée », avec le motif éventuel, jusqu'à la fin du créneau demandé. Pour un créneau déjà pris, il ne voit que les heures (« depuis 09:40, jusqu'à 12:15 »).

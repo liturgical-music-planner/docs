@@ -20,7 +20,7 @@ Chaque moyen affiche « activé depuis le [date] », sauf ceux activés avant l'
 
 - Le kit de sécurité comprend dix codes de secours à usage unique, affichés une seule fois à l'activation ou à la régénération. Imprimez-les. Le bouton « Copier » copie un code par ligne, sans rien d'autre ; les codes ne sont pas numérotés.
 - À la connexion, « Je n'ai pas accès à ce moyen » propose l'autre moyen actif, puis les codes de secours, qui ne sont mentionnés nulle part avant.
-- La case « Se souvenir de cet appareil » dispense de code pendant 30 jours. « Oublier mes appareils » annule cette dispense et ferme les autres sessions, de même que tout changement de mot de passe ou ajout de moyen.
+- La case « Se souvenir de cet appareil » dispense de code pendant 30 jours. « Oublier mes appareils » annule cette dispense et ferme les autres sessions, de même que tout changement de mot de passe ou ajout de moyen. Ce bouton retire aussi les [assistants connectés](assistants.md) au compte.
 
 ## Obligation
 

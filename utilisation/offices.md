@@ -44,7 +44,7 @@ Sous **Répétition**, choisissez :
 - **Certains jours** : cochez les jours de la semaine, ou utilisez « Tous » ou « Semaine » (du lundi au samedi). « Tous les » espace les semaines ;
 - **Chaque mois** : le même jour du mois, le même jour de la semaine (le 2e dimanche) ou le dernier.
 
-La série s'arrête à la date « Jusqu'au » ou après le nombre d'offices indiqué. L'application affiche le nombre d'offices qui seront créés et les moments du programme prévus seulement certains jours.
+La série s'arrête à la date « Jusqu'au » ou après le nombre d'offices indiqué. Si « Jusqu'au » est vide, la date retenue est un an après la première. L'application affiche le nombre d'offices qui seront créés et les moments du programme prévus seulement certains jours.
 
 Une seule série suffit pour une messe quotidienne : le programme et les postes de chaque date suivent les réglages du type pour ce jour.
 
@@ -52,7 +52,7 @@ Dans une série de messes, aucun office n'est créé le Vendredi saint ni le Sam
 
 Les [habitudes](attribution.md#habitudes) donnent les postes vides des nouveaux offices.
 
-Les valeurs du type choisi (durée, besoins en personnes, programme type) s'affichent en texte indicatif. Une valeur saisie s'applique à toute la série ; pour le programme type, cochez au moins un moment. Dans le planning, un clic sur une case vide ouvre la création avec la date, le type et l'heure remplis.
+Les valeurs du type choisi (durée, besoins en personnes, programme type) s'affichent en texte indicatif. Une valeur saisie s'applique à toute la série ; pour le programme type, cochez au moins un moment. L'heure n'est jamais proposée : saisissez-la. Dans le planning, le « + » d'une case ouvre la création avec la date et le type remplis.
 
 Quand l'option « offices en plusieurs langues » est décochée, les langues ne sont ni demandées ni affichées. Quand elle est cochée, les **langues** se cochent dans la liste du bouton « + Langues », qui permet la recherche ; sans choix, celles du type s'appliquent. Leurs initiales suivent le nom de l'office, par exemple « Messe (FR, IT) ». Le planning ne les affiche que si elles diffèrent de celles du type.
 
@@ -65,6 +65,8 @@ Quand un office est créé, déplacé ou rétabli alors qu'un autre occupe au m�
 ## 4. Publier
 
 **Publier** une période. L'aperçu liste les offices concernés, les postes à pourvoir et les personnes qui seront prévenues. Avant publication, les offices sont des brouillons, invisibles des chantres et organistes, et personne n'est prévenu.
+
+Quand des programmes de la période sont terminés (chaque moment rempli) mais encore en brouillon, la case « Publier aussi … programmes terminés » apparaît. Elle est décochée. Elle ne compte que les programmes que vous pouvez composer, y compris ceux d'offices déjà publiés. Elle vaut pour toute la période, même si vous décochez des offices dans la liste.
 
 ## Modifier et supprimer
 
