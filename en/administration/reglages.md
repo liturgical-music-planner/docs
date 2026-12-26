@@ -1,10 +1,10 @@
 # Instance settings
 
-The **Settings** page shows one card per section. "Overview" comes first. The other cards are grouped: Application, Modules, People and data, Sending, Maintenance. The link to the setup assistant is at the bottom of the page.
+The **Settings** page shows one card per section. "Overview" comes first. The other cards are grouped: Application, Modules, People and data, Sending, Maintenance. Administrators also have the "Run the setup assistant again" card, at the top.
 
 Click a card to open its page. The settings search field finds a section or a setting by its name or related words and leads to its page.
 
-Each section has its own permission: you can entrust "Identity" to someone without opening the rest to them. "Language and calendar", "People and confirmations", "E-mails", "Personal data", "Security", "Log and debugging" and "New versions" share the same permission. Administrators also have "Overview", "E-mail server" and "Backups".
+Each section has its own permission: you can entrust "Identity" to someone without opening the rest to them. "Language and calendar", "People and confirmations", "E-mails", "Personal data", "Security", "Log and debugging" and "New versions" share the same permission. Administrators also have "Overview", "[Setup assistant](#setup-assistant)", "E-mail server" and "Backups".
 
 | Section | Contents |
 |---|---|
@@ -12,13 +12,38 @@ Each section has its own permission: you can entrust "Identity" to someone witho
 | Language and calendar | Language of the application, first day of the week for new accounts, time zone, languages of services, AELF region and calendar comparison. |
 | People and confirmations | Order of people's names (last or first name), "Write to", actions that ask for confirmation. |
 | Planning | Assignment mode, several roles per person, workload rules, urgency and reminder periods, lifetime of guests' links (90 days by default). |
-| Repertoire | Keeping the last score of a song already sung, maximum size of a PDF (500 MB by default, 1,000 at most), format of the song sheet (A4 landscape folded as a booklet by default, A4 or A5 portrait), import of reading references, warning to the team when a programme returns to draft, contents of the cover page. |
+| Repertoire | Keeping the last score of a song already sung, maximum size of a PDF (500 MB by default, 1,000 at most), format of the song sheet (A4 landscape folded as a booklet by default, A4 or A5 portrait), lyrics printed on the song sheet (on by default), import of reading references, warning to the team when a programme returns to draft, contents of the cover page, [programme header](../utilisation/programmes.md#pdf-header), [cover page of custom songbooks](../utilisation/repertoire.md#cover-page). |
 | Organs | Direct booking or booking subject to approval (set separately for users and guests), overlaps, time taken before and after a service (20 and 0 minutes by default), notice period for maintenance reminders (30 days). |
 | E-mails | Layout, footer, texts and sending of e-mails. |
 | Personal data | Legal pages, consent, retention periods. |
 | Security | Compulsory two-factor authentication. |
 | Log and debugging | Log level, retention period for each level, debugging copy of e-mails. |
 | New versions | Check for new versions and versions announced. |
+
+Only an administrator can change the language of the application, the time zone, compulsory two-factor authentication and the new-version settings.
+
+## Setup assistant
+
+The setup assistant asks questions one by one, then prepares the settings and part of the content. It is reserved for administrators. Open it with the "Run the setup assistant again" card in the Settings, or at the end of [installation](../installation/docker-compose.md). You can run it again at any time.
+
+The questions cover:
+
+- the name, logo and colour;
+- places, roles, usual services and the number of people at each service;
+- assignments, workload limits, reminders, guests and minors;
+- preparation of songs, organs and the liturgical calendar;
+- the e-mail server and backups;
+- the contact for personal data, retention periods and legal notices.
+
+"Skip" leaves a question unanswered. "Previous" goes back to the question before. "Start" starts again without the previous answers.
+
+The last screen lists the changes. **Nothing is saved before "Apply"**, except the e-mail server and backups: these two screens lead to their settings page, where saving is immediate.
+
+The assistant deletes nothing. Places and roles can be renamed or added.
+
+The usual services create the service types that are missing. The planning is prepared only if you ask for it with "Also prepare the planning": 4, 13, 26 or 52 weeks, as drafts. Services already there are not duplicated.
+
+Retention periods erase nothing until erasure is confirmed in Settings › Personal data.
 
 ## Identity
 
@@ -54,11 +79,19 @@ The AELF texts remain in French. The translations are automatic; corrections are
 
 The box "services in several languages" lets you choose the languages of each service and each service type. When unticked (as on a new installation), languages are neither asked for nor shown, and each new service receives the "Language of services" chosen below. Languages already recorded are kept. When you tick the box, service types with no language receive that language. The repertoire is not concerned. After an update, the box is ticked.
 
-### AELF and new versions
+### AELF
 
 The **AELF calendar region** (France by default) is used for the [readings](../utilisation/programmes.md#aelf-readings) and the [liturgical calendar](../utilisation/calendrier-liturgique.md#compare-with-aelf). The daily comparison of the calendar with AELF is ticked by default.
 
+## Security
+
+Two-factor authentication can be optional or compulsory. See [Two-factor authentication](double-authentification.md).
+
+## New versions
+
 Once a day the application checks, in the public list of versions on GitHub, whether a new version has been released, without sending any data from the instance. Untick "check every day whether a new version has been released" to stop it.
+
+"Versions announced" (Stable, Beta or Alpha) only changes the versions announced and the commands to copy in the overview. Nothing installs itself. Beta and alpha are for testing.
 
 ## Planning
 
@@ -127,24 +160,35 @@ Reserved for administrators. Without a server, no e-mail is sent.
 | Field | Contents |
 |---|---|
 | Server | Name of the SMTP server. Empty: nothing is sent. |
-| Port | 587 by default. 465 uses SSL; on other ports, TLS is turned on when a user name is given. |
+| Port | 587 by default. 465 uses SSL; on other ports, TLS is turned on when a user name or a certificate authority is given. |
 | User name | Optional. |
 | Password | Encrypted in the database, never shown again. Empty: the saved password is kept. If the server or port changes, you must type it again or erase it. |
 | Sender | An address, or `Name <address>`. Empty: the user name, otherwise `webmaster@localhost`. |
+| Certificate authority | Optional, in PEM format. See below. |
 
-"Test the connection" checks the connection and authentication with what you have typed. "Send a test" sends an e-mail to the address of the signed-in account. These two buttons save nothing and share the test limit of "Test sending". All three actions ask for the account password.
+Fill in **Certificate authority** only if an internal authority issued the server's certificate. Paste that authority's certificate, from `-----BEGIN CERTIFICATE-----` to `-----END CERTIFICATE-----`, without a private key. It is added to the usual authorities, for e-mails only. The connection is then always encrypted, even without a user name.
 
-## Debugging copy
+"Test the connection" checks, with what you have typed, the connection, the authentication and whether the server accepts the sender and your address. No message is sent. "Send a test" sends an e-mail to the address of the signed-in account. These two buttons save nothing and share the test limit of "Test sending". All three actions ask for the account password.
+
+## Log and debugging
+
+See [Log](journal.md) for the levels and retention.
+
+### Debugging copy
 
 This setting (Settings › Log and debugging) requires the "Set the debugging copy of e-mails" permission, given to administrators only. The address given receives a blind copy of organ e-mails, never of account e-mails (codes, access links, forgotten password). It is empty by default. A banner in the settings indicates the copy; each change of address and each copy are recorded in the log.
 
 ## Overview
 
-Reserved for administrators, this is the first tab, opened by "Settings". It lists the security and configuration warnings, from the most to the least serious (error, warning, information): debugging, secret key and database password, HTTPS, public address and proxies, e-mails, two-factor authentication and number of administrators, backups and `pg_dump`, migrations, file folder and disk space, automatic data erasure. Only the problems detected are shown, and each has its own [explanation page](../verifications/index.md).
+Reserved for administrators, this is the first card of the Settings. It lists the security and configuration warnings, from the most to the least serious (error, warning, information): debugging, secret key and database password, HTTPS, public address and proxies, e-mails, two-factor authentication and number of administrators, backups and `pg_dump`, migrations, file folder and disk space, automatic data erasure. Only the problems detected are shown, and each has its own [explanation page](../verifications/index.md).
 
 The part about the application version shows the installed version. If a newer one exists, it shows what is new in it and the commands to copy in order to [update](../installation/mise-a-jour.md). The application never updates itself. Alpha and beta versions are offered only to an instance that already uses one.
 
 "Test sending" sends a test e-mail to the signed-in administrator and tests the backup locations (5 tests per 10 minutes). Simply displaying the page contacts no service.
+
+## Connected assistants (MCP)
+
+Page reserved for administrators, under Maintenance. It enables the [connector for assistants](assistants.md), off by default.
 
 ## Backups
 

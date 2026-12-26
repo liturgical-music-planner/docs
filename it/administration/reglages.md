@@ -1,10 +1,10 @@
 # Impostazioni dell'istanza
 
-La pagina **Impostazioni** presenta una scheda per sezione. «Panoramica» è in testa. Le altre schede sono raggruppate: Applicazione, Moduli, Persone e dati, Invii, Manutenzione. Il collegamento all'«Assistente di configurazione», riservato agli amministratori, è in fondo alla pagina.
+La pagina **Impostazioni** presenta una scheda per sezione. «Panoramica» è in testa. Le altre schede sono raggruppate: Applicazione, Moduli, Persone e dati, Invii, Manutenzione. Gli amministratori hanno anche la scheda «Riavvia l’assistente di configurazione», in testa.
 
 Cliccate su una scheda per aprirne la pagina. Il campo «Cerca un'impostazione» trova una sezione o un'impostazione dal nome o da parole vicine e porta alla sua pagina.
 
-Ogni sezione è soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Lingua e calendario», «Persone e conferme», «E-mail», «Dati personali», «Sicurezza», «Registro e debug» e «Nuove versioni» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «Server di posta» e «Backup».
+Ogni sezione è soggetta a un permesso: si può affidare «Identità» a qualcuno senza aprirgli il resto. «Lingua e calendario», «Persone e conferme», «E-mail», «Dati personali», «Sicurezza», «Registro e debug» e «Nuove versioni» condividono lo stesso permesso. Gli amministratori hanno in più «Panoramica», «[Assistente di configurazione](#assistente-di-configurazione)», «Server di posta» e «Backup».
 
 | Sezione | Contenuto |
 |---|---|
@@ -12,13 +12,38 @@ Ogni sezione è soggetta a un permesso: si può affidare «Identità» a qualcun
 | Lingua e calendario | Lingua dell'applicazione, inizio della settimana dei nuovi account, fuso orario, lingue delle celebrazioni, zona AELF e confronto del calendario. |
 | Persone e conferme | Ordine delle persone (cognome o nome), «Scrivi a», azioni che richiedono conferma. |
 | Calendario delle celebrazioni | Modalità di assegnazione, più posti per persona, regole di carico, scadenze di urgenza e promemoria, durata dei link degli esterni (90 giorni per impostazione predefinita). |
-| Repertorio | Conservazione dell'ultimo spartito di un canto già cantato, dimensione massima di un PDF (500 MB per impostazione predefinita, al massimo 1 000), formato del foglio dei canti (A4 orizzontale piegato a libretto per impostazione predefinita, A4 o A5 verticale), importazione dei riferimenti delle letture, avviso all'équipe quando un programma torna in bozza, contenuto della pagina di copertina. |
+| Repertorio | Conservazione dell'ultimo spartito di un canto già cantato, dimensione massima di un PDF (500 MB per impostazione predefinita, al massimo 1 000), formato del foglio dei canti (A4 orizzontale piegato a libretto per impostazione predefinita, A4 o A5 verticale), testi stampati sul foglio dei canti (attivo per impostazione predefinita), importazione dei riferimenti delle letture, avviso all'équipe quando un programma torna in bozza, contenuto della pagina di copertina, [intestazione dei programmi](../utilisation/programmes.md#intestazione-del-pdf), [copertina delle raccolte personalizzate](../utilisation/repertoire.md#copertina). |
 | Organi | Prenotazione diretta o da approvare (impostata separatamente per utenti ed esterni), sovrapposizioni, tempo occupato prima e dopo una celebrazione (20 e 0 minuti per impostazione predefinita), anticipo dei promemoria di manutenzione (30 giorni). |
 | E-mail | Impaginazione, piè di pagina, testi e invii delle e-mail. |
 | Dati personali | Pagine legali, consenso, durate di conservazione. |
 | Sicurezza | Autenticazione a due fattori obbligatoria. |
 | Registro e debug | Livello del diario, durata di conservazione di ogni livello, copia di debug delle e-mail. |
 | Nuove versioni | Ricerca di nuove versioni e versioni annunciate. |
+
+Solo un amministratore può cambiare la lingua dell'applicazione, il fuso orario, l'autenticazione a due fattori obbligatoria e le impostazioni delle nuove versioni.
+
+## Assistente di configurazione
+
+L'assistente di configurazione pone domande una alla volta, poi prepara le impostazioni e una parte dei contenuti. È riservato agli amministratori. Apritelo dalla scheda «Riavvia l’assistente di configurazione» delle Impostazioni, o alla fine dell'[installazione](../installation/docker-compose.md). Potete riavviarlo in qualsiasi momento.
+
+Le domande riguardano:
+
+- il nome, il logo e il colore;
+- i luoghi, i posti, le celebrazioni abituali e il numero di persone per ogni celebrazione;
+- le assegnazioni, i limiti di carico, i promemoria, gli esterni e i minorenni;
+- la preparazione dei canti, gli organi e il calendario liturgico;
+- il server di posta e i backup;
+- il contatto per i dati personali, le durate di conservazione e le note legali.
+
+«Salta» lascia una domanda senza risposta. «Precedente» torna alla domanda di prima. «Inizia» riparte senza le risposte precedenti.
+
+L'ultima schermata elenca le modifiche. **Nulla è salvato prima di «Applica»**, salvo il server di posta e i backup: queste due schermate portano alla loro pagina delle impostazioni, dove il salvataggio è immediato.
+
+L'assistente non elimina nulla. I luoghi e i posti possono essere rinominati o aggiunti.
+
+Le celebrazioni abituali creano i tipi di celebrazione mancanti. Il calendario è preparato solo se lo chiedete con «Preparare anche la pianificazione»: 4, 13, 26 o 52 settimane, in bozza. Le celebrazioni già presenti non sono duplicate.
+
+Le durate di conservazione non cancellano nulla finché la cancellazione non è convalidata in Impostazioni › Dati personali.
 
 ## Identità
 
@@ -42,7 +67,7 @@ Ognuno può cambiare il proprio inizio della settimana (lunedì o domenica) nel 
 
 ### Lingua dell'applicazione
 
-L'applicazione esiste in francese, italiano, spagnolo, inglese, tedesco e olandese. L'amministratore sceglie la «Lingua dell'applicazione» nella procedura guidata di installazione, al passaggio «Organizzazione», poi in Impostazioni › Lingua e calendario. Ognuno può sceglierne un'altra in [Il mio profilo](../utilisation/menu.md).
+L'applicazione esiste in francese, italiano, spagnolo, inglese, tedesco e olandese. L'amministratore sceglie la «Lingua dell'applicazione» nella procedura guidata di installazione, poi in Impostazioni › Lingua e calendario. Ognuno può sceglierne un'altra in [Il mio profilo](../utilisation/menu.md).
 
 Le pagine aperte senza accesso, compresi i link privati, seguono la lingua del browser. Se l'applicazione non la conosce, usano la lingua impostata dall'amministratore. Le notifiche e le e-mail partono nella lingua del destinatario.
 
@@ -54,11 +79,19 @@ I testi di AELF restano in francese. Le traduzioni sono automatiche, correzioni 
 
 La casella «celebrazioni in più lingue» permette di scegliere le lingue di ogni celebrazione e di ogni tipo di celebrazione. Se è deselezionata (caso di una nuova installazione), le lingue non sono né richieste né mostrate, e ogni nuova celebrazione riceve la «Lingua delle celebrazioni» scelta sotto. Le lingue già annotate sono conservate. Quando spuntate la casella, i tipi di celebrazione senza lingua ricevono questa lingua. Il repertorio non è interessato. Dopo un aggiornamento, la casella è selezionata.
 
-### AELF e nuove versioni
+### AELF
 
 La **zona del calendario AELF** (Francia per impostazione predefinita) serve per le [letture](../utilisation/programmes.md#letture-aelf) e per il [calendario liturgico](../utilisation/calendrier-liturgique.md#confrontare-con-aelf). Il confronto quotidiano del calendario con AELF è selezionato per impostazione predefinita.
 
+## Sicurezza
+
+L'autenticazione a due fattori può essere facoltativa o obbligatoria. Vedete [Autenticazione a due fattori](double-authentification.md).
+
+## Nuove versioni
+
 L'applicazione cerca una volta al giorno, nell'elenco pubblico delle versioni su GitHub, se è pubblicata una nuova versione, senza inviare dati dell'istanza. Deselezionate «controllare ogni giorno se è pubblicata una nuova versione» per fermare la ricerca.
+
+«Versioni annunciate» (Stabile, Beta o Alpha) cambia solo le versioni annunciate e i comandi da copiare nella panoramica. Nulla si installa da solo. Beta e alpha servono per le prove.
 
 ## Calendario delle celebrazioni
 
@@ -127,14 +160,21 @@ Riservata agli amministratori. Senza server non parte nessuna e-mail.
 | Campo | Contenuto |
 |---|---|
 | Server | Nome del server SMTP. Vuoto: nessun invio. |
-| Porta | 587 per impostazione predefinita. La 465 usa SSL; sulle altre porte, TLS è attivato quando è indicato un nome utente. |
+| Porta | 587 per impostazione predefinita. La 465 usa SSL; sulle altre porte, TLS è attivato quando è indicato un nome utente o un certificato dell'autorità. |
 | Nome utente | Facoltativo. |
 | Password | Cifrata nel database, mai mostrata di nuovo. Vuota: la password salvata è conservata. Se cambia il server o la porta, bisogna digitarla di nuovo o cancellarla. |
 | Mittente | Un indirizzo, o `Nome <indirizzo>`. Vuoto: il nome utente, altrimenti `webmaster@localhost`. |
+| Certificato dell'autorità | Facoltativo, in formato PEM. Vedi sotto. |
 
-«Verifica la connessione» controlla la connessione e l'autenticazione con quanto inserito. «Invia una prova» invia un'e-mail all'indirizzo dell'account collegato. Questi due pulsanti non salvano nulla e hanno in comune con «Verifica gli invii» il limite di tentativi. Le tre azioni richiedono la password dell'account.
+Compilate **Certificato dell'autorità** solo se il certificato del server è stato emesso da un'autorità interna. Incollate il certificato di questa autorità, da `-----BEGIN CERTIFICATE-----` a `-----END CERTIFICATE-----`, senza chiave privata. Si aggiunge alle autorità abituali, solo per le e-mail. La connessione è allora sempre cifrata, anche senza nome utente.
 
-## Copia di debug
+«Verifica la connessione» controlla, con quanto inserito, la connessione, l'autenticazione e che il server accetti il mittente e il vostro indirizzo. Non parte nessun messaggio. «Invia una prova» invia un'e-mail all'indirizzo dell'account collegato. Questi due pulsanti non salvano nulla e hanno in comune con «Verifica gli invii» il limite di tentativi. Le tre azioni richiedono la password dell'account.
+
+## Registro e debug
+
+Vedete [Diario](journal.md) per i livelli e la conservazione.
+
+### Copia di debug
 
 Questa impostazione (Impostazioni › Registro e debug) richiede il permesso «Impostare la copia di debug delle e-mail», dato solo agli amministratori. L'indirizzo indicato riceve in copia nascosta le e-mail degli organi, mai quelle dell'account (codici, link di accesso, password dimenticata). È vuoto per impostazione predefinita. Una fascia di avviso segnala la copia nelle impostazioni; ogni cambio di indirizzo e ogni copia sono registrati nel diario.
 
@@ -145,6 +185,10 @@ Riservata agli amministratori, è la prima scheda, aperta da «Impostazioni». E
 La parte «Versione dell'applicazione» mostra la versione installata. Se ne esiste una più recente, ne mostra le novità e i comandi da copiare per [aggiornare](../installation/mise-a-jour.md). L'applicazione non si aggiorna mai da sola. Le versioni alpha e beta sono proposte solo a un'istanza che ne usa già una.
 
 «Verifica gli invii» invia un'e-mail di prova all'amministratore collegato e prova le destinazioni di backup (5 prove ogni 10 minuti). La semplice apertura della pagina non contatta alcun servizio.
+
+## Assistenti connessi (MCP)
+
+Pagina riservata agli amministratori, sotto Manutenzione. Attiva il [connettore per assistenti](assistants.md), spento per impostazione predefinita.
 
 ## Backup
 

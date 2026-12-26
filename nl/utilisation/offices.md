@@ -44,7 +44,7 @@ Kies onder **Herhaling**:
 - **Bepaalde dagen**: vink de weekdagen aan, of gebruik ‘Alles’ of ‘Week’ (van maandag tot zaterdag). ‘Om de’ slaat weken over;
 - **Elke maand**: dezelfde dag van de maand, dezelfde weekdag (de 2e zondag) of de laatste.
 
-De reeks stopt op de datum ‘Tot en met’ of na het opgegeven aantal vieringen. De toepassing toont het aantal vieringen dat wordt aangemaakt en de momenten van het programma die alleen op bepaalde dagen voorzien zijn.
+De reeks stopt op de datum ‘Tot en met’ of na het opgegeven aantal vieringen. Is ‘Tot en met’ leeg, dan geldt de datum een jaar na de eerste. De toepassing toont het aantal vieringen dat wordt aangemaakt en de momenten van het programma die alleen op bepaalde dagen voorzien zijn.
 
 Voor een dagelijkse mis volstaat één reeks: het programma en de taken van elke datum volgen de instellingen van de soort voor die dag.
 
@@ -52,7 +52,7 @@ In een reeks missen wordt op Goede Vrijdag en Stille Zaterdag geen viering aange
 
 De [gewoonten](attribution.md#gewoonten) vullen de lege taken van de nieuwe vieringen in.
 
-De waarden van de gekozen soort (duur, benodigde personen, standaardprogramma) worden als richttekst getoond. Een ingevulde waarde geldt voor de hele reeks; vink voor het standaardprogramma minstens één moment aan. In de planning opent een klik op een leeg vak het aanmaken met de datum, de soort en het uur ingevuld.
+De waarden van de gekozen soort (duur, benodigde personen, standaardprogramma) worden als richttekst getoond. Een ingevulde waarde geldt voor de hele reeks; vink voor het standaardprogramma minstens één moment aan. Het uur wordt nooit voorgesteld: voer het in. In de planning opent de ‘+’ van een vak het aanmaken met de datum en de soort ingevuld.
 
 Als de optie voor vieringen in meerdere talen uit staat, worden de talen niet gevraagd en niet getoond. Staat ze aan, dan vinkt u de **talen** aan in de lijst van de knop ‘+ Talen’, waarin u kunt zoeken; zonder keuze gelden die van de soort. Hun initialen volgen op de naam van de viering, bijvoorbeeld ‘Mis (FR, IT)’. De planning toont ze alleen als ze afwijken van die van de soort.
 
@@ -65,6 +65,8 @@ Als een viering wordt aangemaakt, verplaatst of hersteld terwijl een andere op h
 ## 4. Publiceren
 
 **Publiceren** van een periode. Het voorbeeld somt de betrokken vieringen, de in te vullen taken en de personen die worden verwittigd op. Vóór de publicatie zijn de vieringen concepten, onzichtbaar voor cantors en organisten, en wordt niemand verwittigd.
+
+Als programma’s van de periode klaar zijn (elk moment ingevuld) maar nog in concept, verschijnt het vakje om ook de voltooide programma’s te publiceren, met hun aantal. Het is uitgevinkt. Het telt alleen de programma’s die u kunt samenstellen, ook die van al gepubliceerde vieringen. Het geldt voor de hele gekozen periode.
 
 ## Wijzigen en verwijderen
 

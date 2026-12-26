@@ -8,7 +8,7 @@ The **Liturgical calendar** page (permission given to the director of music) sho
 
 In the "Celebrations to settle" tab, click "Import or check the calendar". The page lists the celebrations of the base calendar (General Roman Calendar and the proper calendar of France) that are missing. Leave ticked those you want, then click "Import the ticked celebrations". Without an import, only Sundays, the seasons and Holy Week are shown.
 
-The installation wizard also offers this import, at the "Liturgical calendar" step. A banner reminds the people who manage the calendar, as long as it needs to be imported or checked.
+The [setup assistant](../administration/reglages.md#setup-assistant) also offers this import. A banner reminds the people who manage the calendar, as long as it needs to be imported or checked.
 
 ## Compare with AELF
 

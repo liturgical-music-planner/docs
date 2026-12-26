@@ -20,7 +20,7 @@ A ogni attivazione, aggiunta, rimozione, sostituzione, rigenerazione dei codici 
 
 - Il kit di sicurezza comprende dieci codici di emergenza monouso, mostrati una sola volta all'attivazione o alla rigenerazione. Stampateli. Il pulsante «Copia» copia un codice per riga, senza altro; i codici non sono numerati.
 - All'accesso, «Non ho accesso a questo mezzo» propone l'altro mezzo attivo, poi i codici di emergenza, che prima non sono menzionati da nessuna parte.
-- La casella «Ricorda questo dispositivo» esonera dal codice per 30 giorni. «Dimentica i miei dispositivi» annulla l'esonero e chiude le altre sessioni, come pure ogni cambio di password o aggiunta di un mezzo.
+- La casella «Ricorda questo dispositivo» esonera dal codice per 30 giorni. «Dimentica i miei dispositivi» annulla l'esonero e chiude le altre sessioni, come pure ogni cambio di password o aggiunta di un mezzo. Questo pulsante revoca anche gli [assistenti connessi](assistants.md) all'account.
 
 ## Obbligo
 
@@ -31,6 +31,8 @@ Un amministratore soggetto all'obbligo deve avere l'applicazione e non può rimu
 ## Cambio di indirizzo e-mail
 
 Per cambiare l'indirizzo di un account che riceve i codici per e-mail serve anche il permesso «Assegnare permessi». Per cambiare il vostro, rimuovete prima il mezzo e-mail, dopo aver aggiunto l'applicazione se c'è solo quello.
+
+Dopo un cambio di indirizzo, un avviso parte al vecchio indirizzo, se l'istanza invia e-mail. Non ce n'è quando un amministratore cambia l'indirizzo di un'altra persona.
 
 ## Blocco e recupero
 

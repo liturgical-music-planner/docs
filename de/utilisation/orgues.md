@@ -33,6 +33,8 @@ Immer blockieren
 Nur warnen
 : Alles ist erlaubt, mit einem Hinweis.
 
+Belegt der Ort der Orgel [einen anderen](offices.md#verbundene-orte), an dem bereits eine Orgel reserviert ist, wird die Reservierung mit einem Hinweis angenommen. Nicht angemeldete Personen sehen ihn nicht.
+
 ## Reservierung durch Externe
 
 Haken Sie in ihrem Datenblatt „Darf eine Orgel reservieren“ an (das Kästchen ist nur für die Orgelverwaltung sichtbar). Über die Seite ihres persönlichen Links kann die Person dann reservieren und stornieren, direkt oder nach Bestätigung, je nach Orgel-Einstellung. Sie wird nicht per E-Mail über die Antwort informiert, sieht sie aber auf ihrer Seite. Eine abgelehnte Anfrage bleibt dort mit „Abgelehnt“ und dem etwaigen Grund gekennzeichnet, bis das angefragte Zeitfenster vorbei ist. Bei einem schon belegten Zeitfenster sieht sie nur die Uhrzeiten („seit 09:40, bis 12:15“).

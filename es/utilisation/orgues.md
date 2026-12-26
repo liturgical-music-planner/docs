@@ -33,6 +33,8 @@ Bloquear siempre
 Solo avisar
 : Todo está permitido, con un mensaje.
 
+Cuando el lugar del órgano [ocupa otro](offices.md#lugares-vinculados) en el que ya hay un órgano reservado, la reserva se acepta con una advertencia. Las personas no conectadas no la ven.
+
 ## Reserva por una persona externa
 
 Marque «puede reservar un órgano» en su ficha (casilla visible para la gestión de los órganos). La página de su enlace personal permite entonces reservar y anular, directamente o tras validación según el ajuste de los órganos. No se le avisa de la respuesta por correo, pero la ve en su página. Una solicitud rechazada permanece allí marcada como «Rechazada», con el motivo si lo hay, hasta el final del horario pedido. Para un horario ya ocupado, solo ve las horas (desde las 09:40, hasta las 12:15).

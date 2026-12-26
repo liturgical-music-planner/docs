@@ -20,7 +20,7 @@ Bij elke activering, toevoeging, verwijdering, vervanging, nieuwe reeks codes of
 
 - De veiligheidsset bevat tien noodcodes voor eenmalig gebruik, die maar één keer worden getoond bij de activering of bij het maken van nieuwe codes. Druk ze af. De knop ‘Kopiëren’ kopieert een code per regel, niets anders; de codes zijn niet genummerd.
 - Bij het aanmelden stelt ‘Ik heb geen toegang tot dit middel’ het andere actieve middel voor, daarna de noodcodes, die nergens eerder worden vermeld.
-- Het vakje ‘Dit toestel 30 dagen onthouden’ maakt dat u 30 dagen geen code moet invoeren. ‘Mijn toestellen vergeten’ heft dat op en sluit de andere sessies, net als elke wijziging van het wachtwoord of toevoeging van een middel.
+- Het vakje ‘Dit toestel 30 dagen onthouden’ maakt dat u 30 dagen geen code moet invoeren. ‘Mijn toestellen vergeten’ heft dat op en sluit de andere sessies, net als elke wijziging van het wachtwoord of toevoeging van een middel. Deze knop trekt ook de [verbonden assistenten](assistants.md) van het account in.
 
 ## Verplichting
 

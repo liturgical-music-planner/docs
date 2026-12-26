@@ -183,6 +183,16 @@ Dopo un ripristino, anche interrotto, gli invii sono sospesi: nessun backup vien
 
 Le destinazioni e la passphrase tornano quelle della data del backup. Sull'istanza vera, controllate le destinazioni in Impostazioni › Backup, poi cliccate su «Riprendi gli invii» e digitate la vostra password di accesso. Su una copia di prova, [rimuovetele](#su-una-copia-di-prova).
 
+## Dal browser, su un'istanza nuova
+
+Finché non esiste alcun account, la [procedura guidata di installazione](docker-compose.md) propone «Ripristina un backup». Chiede il codice di installazione, il file `lmp-….sauvegarde` e la passphrase.
+
+- Ricopiate prima la `CLE_SECRETE` del vecchio `.env`. Senza di essa, le password dei servizi e l'autenticazione a due fattori con l'applicazione sono perse.
+- Il file è limitato a 2 GB. Il server deve avere libero almeno quattro volte la sua dimensione. Oltre, usate il [comando](#su-un-server-nuovo).
+- La cartella dei file caricati deve essere vuota.
+
+Accedete poi con un account del backup, quindi [riprendete gli invii](#riprendere-gli-invii).
+
 ## Su un server nuovo
 
 1. Installate Docker e recuperate `compose.yaml`.
@@ -213,4 +223,4 @@ Date alla copia anche una propria cartella dei backup (`DOSSIER_HOTE_SAUVEGARDES
 
 ## Dopo un ripristino
 
-La cancellazione automatica dei dati viene rieseguita. Rifate le anonimizzazioni e le cancellazioni manuali successive alla data del backup. Tutti gli utenti devono accedere di nuovo.
+La cancellazione automatica dei dati viene rieseguita. Rifate le anonimizzazioni e le cancellazioni manuali successive alla data del backup. Tutti gli utenti devono accedere di nuovo. Gli [assistenti](../administration/assistants.md) perdono l'accesso: ogni amministratore deve autorizzare di nuovo i propri.

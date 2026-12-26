@@ -1,6 +1,6 @@
 # Menu
 
-The top of the menu groups the everyday pages, including [Role assignment](attribution.md) and [Prepare programmes](preparer-programmes.md). The **Organisation** section contains users (with guests in a tab), roles, the directory, the service structure, places and the liturgical calendar. The **Administration** section contains the permission templates, settings and log. Only the pages your permissions allow are shown.
+The top of the menu groups the everyday pages, including [Prepare programmes](preparer-programmes.md). [Role assignment](attribution.md) is opened from the planning. The **Organisation** section contains users (with guests in a tab), roles, the directory, the service structure, places and the liturgical calendar. The **Administration** section contains the permission templates, settings and log. Only the pages your permissions allow are shown.
 
 **My profile** lets you change your contact details, the first day of your week and the notifications you receive. Your roles, permission templates and list of permissions are shown there read-only.
 

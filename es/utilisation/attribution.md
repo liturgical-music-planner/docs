@@ -1,6 +1,6 @@
 # Asignación de funciones
 
-Esta página sirve para asignar personas a varias celebraciones, por ejemplo en una reunión. Requiere el permiso de asignar. Ábrala con **Asignación de funciones** en el menú, o con **Asignar funciones** en la planificación, para el periodo mostrado.
+Esta página sirve para asignar personas a varias celebraciones, por ejemplo en una reunión. Requiere el permiso de asignar. Ábrala con **Asignar funciones** en la planificación, para el periodo mostrado. No está en el menú.
 
 Cada elección se guarda al instante. No se avisa a nadie antes del botón **Avisar**. Las reglas de [asignación](affecter.md) son las mismas que en la página de una celebración.
 
@@ -30,13 +30,16 @@ El botón «x puestos por cubrir» resalta esos puestos. «?» después de un no
 
 ### Carga
 
-**Carga en el periodo** muestra el número de celebraciones de cada persona para una función, y las [reglas de carga](affecter.md#reglas-de-carga) superadas. **Carga: función** elige la función. **Carga: presentación** elige «Barras» o «Tabla por semana».
+En la vista Cuadrícula, **Carga en el periodo** muestra con barras el número de celebraciones de cada persona para una función, y las [reglas de carga](affecter.md#reglas-de-carga) superadas. **Carga: función** elige la función.
 
 ## Por persona
 
 1. Elija la **Función**.
 2. Pulse en una persona de la lista. Una barra indica su número de celebraciones en el periodo.
-3. En el calendario del mes, pulse en una celebración para poner o quitar a la persona.
+3. Las celebraciones se agrupan por franja, es decir, un día de la semana y una hora, por ejemplo «Todos los martes a las 10:00». «Poner en todas» asigna a la persona a las fechas de la franja en las que es posible. «Quitar de todas» la retira de sus fechas, tras confirmación. Ambos se refieren al periodo mostrado.
+4. Abra una franja para tratar las excepciones: al pulsar una fecha se pone o se quita a la persona.
+
+Las franjas poco frecuentes en el periodo quedan plegadas bajo «Otras franjas».
 
 | Signo | Significado |
 |---|---|
@@ -57,7 +60,7 @@ Un atajo asigna a la persona a varias celebraciones futuras: toda una serie, tod
 
 Una asignación habitual recuerda que una persona desempeña una función, por ejemplo en la misa del martes a las 10 h. Cubre de antemano los puestos vacíos de las celebraciones futuras, incluidas las creadas más tarde. No sustituye a nadie. Cada fecha se confirma como cualquier otra asignación.
 
-Créela en la vista Por persona, en **Asignaciones habituales**, con «Nueva asignación habitual»: persona, función, tipo de celebración, día, hora, fecha de inicio y, si lo desea, fecha de fin. El botón «Guardar como asignación habitual» de un atajo «Todos los … a las …» rellena estos campos.
+Créela en la vista Por persona, en **Asignaciones habituales**, con «Nueva asignación habitual»: persona, función, tipo de celebración, día, hora, fecha de inicio y, si lo desea, fecha de fin. El enlace «Guardar como asignación habitual» de una franja rellena estos campos.
 
 - La lista indica las fechas futuras que se han quedado sin la persona, con el motivo (una ausencia, por ejemplo).
 - «Modificar» cambia las fechas afectadas. La persona y la función no cambian: cree otra asignación habitual.

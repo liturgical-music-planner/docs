@@ -44,7 +44,7 @@ En **Repetición**, elija:
 - **Ciertos días**: marque los días de la semana, o use «Todos» o «Semana» (de lunes a sábado). «Cada» espacia las semanas;
 - **Cada mes**: el mismo día del mes, el mismo día de la semana (el 2.º domingo) o el último.
 
-La serie termina en la fecha «Hasta el» o tras el número de celebraciones indicado. La aplicación muestra el número de celebraciones que se crearán y los momentos del programa previstos solo ciertos días.
+La serie termina en la fecha «Hasta el» o tras el número de celebraciones indicado. Si «Hasta el» está vacío, se toma la fecha de un año después de la primera. La aplicación muestra el número de celebraciones que se crearán y los momentos del programa previstos solo ciertos días.
 
 Una sola serie basta para una misa diaria: el programa y los puestos de cada fecha siguen los ajustes del tipo para ese día.
 
@@ -52,7 +52,7 @@ En una serie de misas, no se crea ninguna celebración el Viernes Santo ni el S�
 
 Las [asignaciones habituales](attribution.md#asignaciones-habituales) cubren los puestos vacíos de las nuevas celebraciones.
 
-Los valores del tipo elegido (duración, necesidades de personas, programa tipo) se muestran como texto indicativo. Un valor introducido se aplica a toda la serie; para el programa tipo, marque al menos un momento. En la planificación, pulsar en una casilla vacía abre la creación con la fecha, el tipo y la hora rellenados.
+Los valores del tipo elegido (duración, necesidades de personas, programa tipo) se muestran como texto indicativo. Un valor introducido se aplica a toda la serie; para el programa tipo, marque al menos un momento. La hora nunca se propone: escríbala. En la planificación, el «+» de una casilla abre la creación con la fecha y el tipo rellenados.
 
 Cuando la opción «celebraciones en varios idiomas» está desmarcada, los idiomas no se piden ni se muestran. Cuando está marcada, los **idiomas** se marcan en la lista del botón «+ Idiomas», que permite buscar; sin elección, se aplican los del tipo. Sus iniciales siguen al nombre de la celebración, por ejemplo «Misa (FR, IT)». La planificación solo los muestra si difieren de los del tipo.
 
@@ -65,6 +65,8 @@ Cuando se crea, desplaza o restablece una celebración mientras otra ocupa al mi
 ## 4. Publicar
 
 **Publicar** un periodo. La vista previa enumera las celebraciones afectadas, los puestos por cubrir y las personas a las que se avisará. Antes de publicarse, las celebraciones son borradores, invisibles para los cantores y organistas, y no se avisa a nadie.
+
+Cuando hay programas del periodo terminados (todos los momentos rellenados) pero aún en borrador, aparece la casilla «Publicar también … programas terminados». Está desmarcada. Solo cuenta los programas que usted puede componer, incluidos los de celebraciones ya publicadas. Vale para todo el periodo elegido.
 
 ## Modificar y suprimir
 

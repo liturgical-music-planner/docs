@@ -22,6 +22,18 @@ docker compose up -d
 
 The database is initialised at start-up.
 
+### Database accounts
+
+On a new installation, the application uses the PostgreSQL account `lmp`, without administration rights. To administer PostgreSQL:
+
+```
+docker compose exec base psql -U postgres
+```
+
+The `postgres` account has no password. It can be used only from the `base` container.
+
+An update asks for nothing and does not change the accounts of an existing installation. Such an installation gets the account without administration rights only if you [restore its backup](sauvegardes.md#from-the-browser-on-a-new-instance) on a new installation.
+
 ## 3. Follow the installation wizard
 
 Open the address given in `URL_PUBLIQUE`. Only this domain is [accepted](configuration.md#accepted-domain). While no account exists, every page leads to the wizard.
@@ -32,15 +44,24 @@ It first asks for the installation token: the value of `JETON_INSTALLATION` in `
 docker compose logs app
 ```
 
-Steps:
+```{warning}
+The installation token is worth access to the server. Never share it.
+```
 
-1. administrator account, which has all permissions;
-2. name of the organisation and time zone;
-3. e-mail server, optional. "Test the connection" and "Send a test" check what you have typed, as in Settings › E-mail server;
-4. liturgical calendar, optional: import the base calendar and [compare it with AELF every day](../utilisation/calendrier-liturgique.md#compare-with-aelf);
-5. finish.
+The wizard asks one question per screen. It first offers "New installation" or "[Restore a backup](sauvegardes.md#from-the-browser-on-a-new-instance)", then asks for the token.
 
-Once the account is created, the wizard returns a 404 error to anyone else. If you interrupt it, finish the settings in the Settings menu.
+For a new installation, it then asks for:
+
+1. your first and last name;
+2. your e-mail address;
+3. your password. The administrator account, which has all permissions, is created at this step;
+4. the name of the organisation;
+5. the language;
+6. the time zone.
+
+On the last screen, "Configure the instance" opens the [setup assistant](../administration/reglages.md#setup-assistant). "Later" leads to the home page. The e-mail server and the liturgical calendar are set in the setup assistant or in the settings.
+
+Once the account is created, the installation wizard returns a 404 error to anyone else. If you interrupt it, finish the settings in the Settings menu.
 
 ## 4. Check
 

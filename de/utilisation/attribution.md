@@ -2,7 +2,7 @@
 
 *Automatische Übersetzung, Korrekturen willkommen.*
 
-Auf dieser Seite teilen Sie Personen für mehrere Gottesdienste ein, zum Beispiel in einer Besprechung. Dafür braucht man das Recht einzuteilen. Öffnen Sie sie über **Rollenvergabe** im Menü oder über **Rollen vergeben** in der Planung, für den angezeigten Zeitraum.
+Auf dieser Seite teilen Sie Personen für mehrere Gottesdienste ein, zum Beispiel in einer Besprechung. Dafür braucht man das Recht einzuteilen. Öffnen Sie sie über **Rollen vergeben** in der Planung, für den angezeigten Zeitraum. Sie steht nicht im Menü.
 
 Jede Wahl wird sofort gespeichert. Vor der Schaltfläche **Benachrichtigen** wird niemand informiert. Die Regeln zum [Einteilen](affecter.md) sind dieselben wie auf der Seite eines Gottesdienstes.
 
@@ -32,13 +32,16 @@ Die Schaltfläche „x Stellen zu besetzen“ hebt diese Stellen hervor. „?“
 
 ### Belastung
 
-**Einsätze im Zeitraum** zeigt für eine Rolle die Zahl der Gottesdienste jeder Person und die überschrittenen [Belastungsregeln](affecter.md#belastungsregeln). **Belastung: Funktion** wählt die Rolle. Unter **Belastung: Anzeige** wählen Sie „Balken“ oder „Tabelle je Woche“.
+In der Ansicht Raster zeigt **Einsätze im Zeitraum** für eine Rolle mit Balken die Zahl der Gottesdienste jeder Person und die überschrittenen [Belastungsregeln](affecter.md#belastungsregeln). **Belastung: Funktion** wählt die Rolle.
 
 ## Nach Person
 
 1. Wählen Sie die **Rolle**.
 2. Klicken Sie in der Liste auf eine Person. Ein Balken zeigt die Zahl ihrer Gottesdienste im Zeitraum.
-3. Klicken Sie im Monatskalender auf einen Gottesdienst, um die Person einzusetzen oder zu entfernen.
+3. Die Gottesdienste sind nach Zeitfenster gruppiert, also nach Wochentag und Uhrzeit, zum Beispiel „Jeden Dienstag um 10:00“. „Überall eintragen“ teilt die Person an den Terminen des Zeitfensters ein, an denen das möglich ist. „Überall entfernen“ nimmt sie nach Bestätigung von ihren Terminen. Beides gilt für den angezeigten Zeitraum.
+4. Öffnen Sie ein Zeitfenster, um Ausnahmen zu behandeln: Ein Klick auf einen Termin setzt die Person ein oder entfernt sie.
+
+Im Zeitraum seltene Zeitfenster sind unter „Andere Zeitfenster“ eingeklappt.
 
 | Zeichen | Bedeutung |
 |---|---|
@@ -59,7 +62,7 @@ Ein Kurzbefehl teilt die Person für mehrere künftige Gottesdienste ein: eine g
 
 Eine Dauerzuteilung hält fest, dass eine Person eine Rolle übernimmt, zum Beispiel bei der Messe am Dienstag um 10 Uhr. Sie vergibt die freien Stellen der künftigen Gottesdienste im Voraus, auch der später angelegten. Sie ersetzt niemanden. Jeder Termin wird wie jede andere Einteilung bestätigt.
 
-Legen Sie sie in der Ansicht Nach Person unter **Dauerzuteilungen** mit „Neue Dauerzuteilung“ an: Person, Dienst, Gottesdienstart, Tag, Uhrzeit, Beginn und auf Wunsch Ende. Die Schaltfläche „Als Dauerzuteilung behalten“ eines Kurzbefehls „Jeden … um …“ füllt diese Felder aus.
+Legen Sie sie in der Ansicht Nach Person unter **Dauerzuteilungen** mit „Neue Dauerzuteilung“ an: Person, Dienst, Gottesdienstart, Tag, Uhrzeit, Beginn und auf Wunsch Ende. Der Link „Als Dauerzuteilung behalten“ eines Zeitfensters füllt diese Felder aus.
 
 - Die Liste nennt die künftigen Termine, die ohne die Person geblieben sind, mit dem Grund (zum Beispiel eine Abwesenheit).
 - „Bearbeiten“ ändert die betroffenen Termine. Person und Dienst ändern sich nicht: Legen Sie dafür eine neue Dauerzuteilung an.

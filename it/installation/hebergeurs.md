@@ -1,6 +1,6 @@
 # Installare presso un fornitore di hosting
 
-Procedure per alcuni fornitori francesi ed europei, ordinate dalla più semplice alla più tecnica.
+Procedure per alcuni fornitori francesi ed europei, per un NAS Synology e per il servizio Elestio.
 
 ```{warning}
 Queste procedure non sono state provate con LMP; sono tratte dalla documentazione dei fornitori, le cui interfacce possono essere cambiate.
@@ -8,9 +8,9 @@ Queste procedure non sono state provate con LMP; sono tratte dalla documentazion
 
 ## Cosa serve in ogni caso
 
-- Un VPS con Docker Compose e volumi persistenti.
-- Un nome di dominio con un record DNS A verso il server, e le porte 80 e 443 aperte.
-- Un file `.env` con `BASE_MDP`, `CLE_SECRETE`, `COMPOSE_PROFILES=https`, `DOMAINE` e `URL_PUBLIQUE`. Il [generatore](docker-compose.md) lo produce e ogni variabile è descritta in [Configurazione](configuration.md).
+- Una macchina o un servizio che esegua Docker Compose con volumi persistenti: VPS, NAS o servizio gestito.
+- Un nome di dominio che punti a questa macchina, e le porte 80 e 443 aperte.
+- Un file `.env` con `BASE_MDP`, `CLE_SECRETE` e `URL_PUBLIQUE`, più `COMPOSE_PROFILES=https` e `DOMAINE` per l'HTTPS integrato. Il [generatore](docker-compose.md) lo produce e ogni variabile è descritta in [Configurazione](configuration.md).
 - Per le e-mail, un servizio SMTP esterno sulla porta 587, impostato nell'applicazione.
 
 ## Scegliere
@@ -22,6 +22,8 @@ Queste procedure non sono state provate con LMP; sono tratte dalla documentazion
 | [Scaleway](#scaleway) | Francia | SSH |
 | [Infomaniak](#infomaniak) | Svizzera | SSH, Docker da installare |
 | [Hetzner](#hetzner) | Germania | SSH |
+| [NAS Synology](#nas-synology) | a casa vostra | senza riga di comando, con impostazioni di rete da fare |
+| [Elestio](#elestio) | server gestito | senza riga di comando |
 
 ## Hostinger
 
@@ -69,7 +71,35 @@ Fonte (in inglese): [aprire porte nel firewall](https://www.infomaniak.com/en/su
 
 Fonti (in inglese): [applicazione Docker CE](https://docs.hetzner.com/cloud/apps/list/docker-ce), [domande frequenti](https://docs.hetzner.com/cloud/servers/faq/).
 
+## NAS Synology
+
+Da DSM 7.2, Container Manager crea un progetto a partire da un file `compose.yaml`.
+
+Il nostro file richiede Docker Compose 2.23.1 o più recente. Se Container Manager include una versione più vecchia, lo rifiuterà.
+
+DSM occupa già le porte 80 e 443. Non attivate l'HTTPS integrato: lasciate `COMPOSE_PROFILES` vuoto. L'HTTPS passa dal proxy inverso di DSM. Questa impostazione è da verificare.
+
+1. Installate Container Manager.
+2. Mettete `compose.yaml` e il file `.env` in una stessa cartella del NAS. In `.env`, `URL_PUBLIQUE` è l'indirizzo in `https://` del vostro dominio.
+3. In **Container Manager > Project**, create un progetto da questa cartella. Controllate che le variabili di `.env` siano prese in considerazione.
+4. Nel proxy inverso di DSM, indirizzate il vostro dominio in HTTPS verso `http://localhost:8000`. Il proxy deve soddisfare le condizioni descritte in [HSTS con il vostro proxy](proxy-https.md#hsts-con-il-vostro-proxy), in particolare le intestazioni e la dimensione degli invii.
+5. Sul vostro router, inoltrate le porte 80 e 443 al NAS.
+
+Per le e-mail, usate un servizio SMTP esterno sulla porta 587.
+
+Fonti: [note di versione di Container Manager](https://www.synology.com/fr-fr/releaseNote/ContainerManager) (in francese), [pacchetto Container Manager](https://www.synology.com/fr-fr/dsm/packages/ContainerManager) (in francese), [certificato Let's Encrypt impossibile da ottenere o rinnovare](https://kb.synology.com/en-us/DSM/tutorial/What_should_I_do_if_cannot_add_renew_lets_encrypt) (in inglese).
+
+## Elestio
+
+Elestio distribuisce un file `compose.yaml` così com'è su un server che gestisce, senza riga di comando. LMP non vi è stato provato; l'impostazione dell'HTTPS e delle variabili di `.env` è da verificare.
+
+Il servizio di invio e-mail integrato è limitato. Prevedete un servizio SMTP esterno.
+
+Fonti (in inglese): [distribuzione di un compose](https://elest.io/cicd), [e-mail](https://docs.elest.io/platform/security/smtp/), [prezzi](https://elest.io/pricing).
+
 ## Hosting non adatti
 
 - Scalingo: i file sono [cancellati al riavvio](https://doc.scalingo.com/platform/app/filesystem).
 - Clever Cloud in modalità Docker: [né Compose né archiviazione di file](https://www.clever.cloud/developers/doc/deploy/applications/docker/).
+- o2switch, offerta condivisa: [niente Docker](https://faq.o2switch.fr/guides/webmastering/connexion-ssh/).
+- alwaysdata, offerta condivisa: [Docker è riservato al Cloud privato](https://help.alwaysdata.com/fr/docs/developpement/docker/).

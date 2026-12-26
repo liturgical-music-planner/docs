@@ -21,6 +21,14 @@ Nella vista **Mese** del calendario, «Seleziona» mostra delle caselle da spunt
 
 La selezione serve ad [assegnare una persona](attribution.md#per-persona) («Assegna a…»), a [preparare i programmi](preparer-programmes.md) e a eliminare celebrazioni.
 
+### Eliminare
+
+1. Spuntate le celebrazioni, poi cliccate su «Elimina».
+2. Controllate l'elenco e spuntate la casella di conferma.
+3. Cliccate su «Elimina le celebrazioni selezionate».
+
+Le celebrazioni e le loro équipe sono eliminate definitivamente. Una celebrazione passata non può essere eliminata.
+
 ## Regole di carico
 
 Riguardano il riposo minimo tra due giorni di servizio, il numero massimo di servizi al giorno e alla settimana e il numero minimo di giorni senza servizio alla settimana. Si impostano in Impostazioni, «Calendario delle celebrazioni» (0: nessun limite). Per impostazione predefinita è definito solo il riposo, a 11 h. Se l'amministratore lo consente (disattivato per impostazione predefinita), la scheda di un account o di un esterno può avere limiti propri (vuoto: impostazione generale). Sul calendario, un pulsante conta i superamenti e li mette in evidenza.

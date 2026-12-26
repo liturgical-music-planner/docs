@@ -1,6 +1,6 @@
 # Installing with a hosting provider
 
-Procedures for a few French and European hosting providers, ordered from the simplest to the most technical.
+Procedures for a few French and European hosting providers, for a Synology NAS and for the Elestio service.
 
 ```{warning}
 These procedures have not been tested with LMP; they are taken from the providers' documentation, and their interfaces may have changed.
@@ -8,9 +8,9 @@ These procedures have not been tested with LMP; they are taken from the provider
 
 ## What you need in every case
 
-- A VPS with Docker Compose and persistent volumes.
-- A domain name with a DNS A record pointing to the server, and ports 80 and 443 open.
-- A `.env` file with `BASE_MDP`, `CLE_SECRETE`, `COMPOSE_PROFILES=https`, `DOMAINE` and `URL_PUBLIQUE`. The [generator](docker-compose.md) produces it and each variable is described in [Configuration](configuration.md).
+- A machine or service that runs Docker Compose with persistent volumes: VPS, NAS or managed service.
+- A domain name pointing to that machine, and ports 80 and 443 open.
+- A `.env` file with `BASE_MDP`, `CLE_SECRETE` and `URL_PUBLIQUE`, plus `COMPOSE_PROFILES=https` and `DOMAINE` for the built-in HTTPS. The [generator](docker-compose.md) produces it and each variable is described in [Configuration](configuration.md).
 - For e-mails, an external SMTP service on port 587, set in the application.
 
 ## Choosing
@@ -22,6 +22,8 @@ These procedures have not been tested with LMP; they are taken from the provider
 | [Scaleway](#scaleway) | France | SSH |
 | [Infomaniak](#infomaniak) | Switzerland | SSH, Docker to be installed |
 | [Hetzner](#hetzner) | Germany | SSH |
+| [Synology NAS](#synology-nas) | your premises | no command line, network settings to make |
+| [Elestio](#elestio) | managed server | no command line |
 
 ## Hostinger
 
@@ -69,7 +71,35 @@ Source: [opening ports in the firewall](https://www.infomaniak.com/en/support/fa
 
 Sources: [Docker CE application](https://docs.hetzner.com/cloud/apps/list/docker-ce), [frequently asked questions](https://docs.hetzner.com/cloud/servers/faq/).
 
+## Synology NAS
+
+From DSM 7.2, Container Manager creates a project from a `compose.yaml` file.
+
+Our file requires Docker Compose 2.23.1 or later. If Container Manager ships an older version, it will refuse it.
+
+DSM already occupies ports 80 and 443. Do not turn on the built-in HTTPS: leave `COMPOSE_PROFILES` empty. HTTPS goes through DSM's reverse proxy. This setting is to be checked.
+
+1. Install Container Manager.
+2. Put `compose.yaml` and the `.env` file in the same folder on the NAS. In `.env`, `URL_PUBLIQUE` is the `https://` address of your domain.
+3. In **Container Manager > Project**, create a project from that folder. Check that the variables in `.env` are taken into account.
+4. In DSM's reverse proxy, direct your domain over HTTPS to `http://localhost:8000`. The proxy must meet the conditions described in [Your own proxy](proxy-https.md#your-own-proxy), in particular the headers and upload size.
+5. On your router, forward ports 80 and 443 to the NAS.
+
+For e-mails, use an external SMTP service on port 587.
+
+Sources: [Container Manager release notes](https://www.synology.com/fr-fr/releaseNote/ContainerManager), [Container Manager package](https://www.synology.com/fr-fr/dsm/packages/ContainerManager), [Let's Encrypt certificate cannot be obtained or renewed](https://kb.synology.com/en-us/DSM/tutorial/What_should_I_do_if_cannot_add_renew_lets_encrypt).
+
+## Elestio
+
+Elestio deploys a `compose.yaml` file as it is on a server it manages, without a command line. LMP has not been tried there; the HTTPS setting and the `.env` variables are to be checked.
+
+The built-in e-mail sending service is limited. Plan on an external SMTP service.
+
+Sources: [deploying a compose file](https://elest.io/cicd), [e-mails](https://docs.elest.io/platform/security/smtp/), [prices](https://elest.io/pricing).
+
 ## Hosting that is not suitable
 
 - Scalingo: files are [erased at restart](https://doc.scalingo.com/platform/app/filesystem).
 - Clever Cloud in Docker mode: [neither Compose nor file storage](https://www.clever.cloud/developers/doc/deploy/applications/docker/).
+- o2switch, shared hosting: [no Docker](https://faq.o2switch.fr/guides/webmastering/connexion-ssh/).
+- alwaysdata, shared hosting: [Docker is reserved for the private Cloud](https://help.alwaysdata.com/fr/docs/developpement/docker/).

@@ -183,6 +183,16 @@ Nach einer Wiederherstellung, auch einer unterbrochenen, ist das Senden ausgeset
 
 Speicherorte und Geheimsatz haben wieder den Stand des Datums der Sicherung. Prüfen Sie auf der echten Instanz die Speicherorte unter Einstellungen › Sicherungen, klicken Sie dann auf „Senden wieder aufnehmen“ und geben Sie Ihr Anmeldepasswort ein. Bei einer Testkopie [entfernen Sie sie](#auf-einer-testkopie).
 
+## Vom Browser aus, auf einer neuen Instanz
+
+Solange kein Konto existiert, bietet der [Installationsassistent](docker-compose.md) „Eine Sicherung wiederherstellen“ an. Er verlangt den Installationscode, die Datei `lmp-….sauvegarde` und den Geheimsatz.
+
+- Übernehmen Sie zuerst den `CLE_SECRETE` aus der alten `.env`. Ohne ihn gehen die Passwörter der Dienste und die Zwei-Faktor-Authentifizierung per App verloren.
+- Die Datei ist auf 2 GB begrenzt. Der Server muss mindestens das Vierfache ihrer Größe frei haben. Darüber hinaus verwenden Sie den [Befehl](#auf-einem-neuen-server).
+- Der Ordner der hochgeladenen Dateien muss leer sein.
+
+Melden Sie sich danach mit einem Konto aus der Sicherung an und [nehmen Sie das Senden wieder auf](#senden-wieder-aufnehmen).
+
 ## Auf einem neuen Server
 
 1. Installieren Sie Docker und holen Sie `compose.yaml`.

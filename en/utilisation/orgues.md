@@ -33,6 +33,8 @@ Always block
 Warn only
 : Everything is allowed, with a message.
 
+When the place of the organ [occupies another](offices.md#linked-places) where an organ is already booked, the booking is accepted with a warning. People who are not signed in do not see it.
+
 ## Booking by a guest
 
 Tick "Can book an organ" on their record (box visible to organ management). Their personal link page then lets them book and cancel, directly or after approval depending on the organ settings. They are not told of the reply by e-mail but see it on their page. A refused request remains marked "Refused" there, with any reason, until the end of the time slot requested. For a slot already taken, they see only the times ("from 09:40, until 12:15").

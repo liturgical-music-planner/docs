@@ -12,7 +12,7 @@ Open **Programma’s voorbereiden** in het menu: de eerste voor te bereiden vier
 - **Kiezen in een agenda**: vink vieringen of dagen aan in een maandkalender, daarna ‘De aangevinkte vieringen voorbereiden’ of ‘Hun overzicht bekijken’;
 - in de weergave **Maand** van de planning: ‘Selecteren’, vink de vieringen aan en kies ‘Programma’s voorbereiden’.
 
-Een programma is volledig als elk moment een lied of een tekst heeft, of als een verzonden pdf het vervangt.
+Een programma is volledig als elk moment een lied of een tekst heeft, of als een verzonden pdf het vervangt. Een moment dat de partituur van een ander overneemt, telt als ingevuld wanneer dat andere moment een lied heeft.
 
 ## De weergaven
 
@@ -37,16 +37,17 @@ Bovenaan: de liturgische dag, de tijd, het jaar en de kleur, daarna de **Lezinge
 2. Zoek een lied op titel of tekst.
 3. Klik op een lied. Het wordt op het moment geplaatst en de volgende regel wordt gekozen.
 
-De liederen die voor de dag zijn voorzien, staan bovenaan, daarna die van de liturgische tijd. Vervolgens zakt een lied dat in de 8 weken vóór de viering is gezongen, en stijgt een lied dat 5 keer of vaker is gezongen. Beide drempels stelt u in bij Instellingen › Repertoire. Elk lied toont zijn vroeger gebruik, met de vermeldingen ‘Voorzien voor deze dag’, ‘Onlangs gezongen’ en ‘Goed gekend’. ‘Alles tonen’ opent het hele repertoire.
+De liederen die voor de dag zijn voorzien, staan bovenaan, daarna die van de liturgische tijd. Vervolgens zakt een lied dat in de 8 weken vóór de viering is gezongen, en stijgt een lied dat 5 keer of vaker is gezongen. Beide drempels stelt u in bij Instellingen › Repertoire. Elk lied toont zijn vroeger gebruik, met de vermeldingen ‘Voorzien voor deze dag’, ‘Onlangs gezongen’ en ‘Goed gekend’. ‘Alles tonen’ opent het hele repertoire. ‘Bekijken’ opent de partituur in een venster, met de link ‘Naar de fiche van het lied’.
 
-Boven de zoekfunctie en onder elk moment staan de liederen van hetzelfde moment bij de vorige en de volgende viering. De toepassing neemt het dichtstbijzijnde programma van dezelfde soort viering en hetzelfde soort dag: een zondag wordt met een zondag vergeleken.
+Boven de zoekfunctie en onder elk moment staan de liederen van hetzelfde moment ‘Ervoor’ en ‘Erna’. De toepassing neemt het dichtstbijzijnde programma van dezelfde soort viering en hetzelfde soort dag: zondagen en feesten worden met elkaar vergeleken, weekdagen met elkaar. Een vooravondmis telt voor de gevierde dag: zaterdagavond geldt als zondag.
 
 **Partituur, notitie en volgorde** geeft toegang tot het moment, de partituur, de notitie en de volgorde van de regel. ‘Het lied verwijderen’ maakt de regel leeg. ‘Een regel toevoegen’ voegt er een toe.
 
-Twee hulpmiddelen vullen de pagina aan:
+Drie hulpmiddelen vullen de pagina aan:
 
+- **Vergelijkbare vieringen van die dag**: kopieert het opgeslagen programma naar de andere vieringen van dezelfde dag, dezelfde soort en dezelfde liturgische viering. Vooravondmissen en vieringen met een PDF als programma worden niet voorgesteld. Lege programma’s zijn vooraf aangevinkt. Een al ingevuld programma dat u aanvinkt, wordt na bevestiging vervangen; was het gepubliceerd, dan wordt het team verwittigd.
 - **Vergadernotities**: een tekst bij de viering, automatisch opgeslagen, alleen zichtbaar voor de accounts die dit programma samenstellen.
-- **Volledige mis**: kies een mis en daarna ‘In deze viering plaatsen’. Haar liederen worden op de overeenkomstige momenten geplaatst. Al ingevulde regels blijven behouden, behalve als u ‘Ook al ingevulde regels vervangen’ aanvinkt. Dit hulpmiddel verschijnt als liederen een mis en een moment hebben.
+- **Volledige mis**: kies een mis en daarna ‘In deze viering plaatsen’. Haar liederen worden op de overeenkomstige momenten geplaatst. Al ingevulde regels blijven behouden, behalve als u ‘Ook al ingevulde regels vervangen’ aanvinkt. Dit hulpmiddel verschijnt als liederen een [ordinarium](repertoire.md#misordinarium) en een moment hebben.
 
 ## Opslaan
 
@@ -55,6 +56,8 @@ Bij een concept wordt elke keuze meteen opgeslagen en wordt niemand verwittigd. 
 ## Overzicht
 
 Klik op de datum van een viering of op een vakje om ze in Samenstellen te openen. In de tabel zelf wordt niets gewijzigd.
+
+Zonder gekozen periode beslaat het overzicht een week. Vieringen van dezelfde dag, dezelfde soort en dezelfde liturgische viering delen een kolom en een vakje als hun programma en de toestand ervan gelijk zijn.
 
 Om meerdere concepten te publiceren, vinkt u de vieringen bovenaan de kolommen aan en klikt u op ‘Aangevinkte programma’s publiceren’. Elke toegewezen persoon krijgt één bericht voor al deze vieringen. Voor een viering in concept of die voorbij is, vertrekt geen bericht. Een programma zonder lied kan niet worden aangevinkt. Een programma dat intussen is gewijzigd, wordt niet gepubliceerd: kijk het na en begin opnieuw.
 

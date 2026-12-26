@@ -13,12 +13,14 @@ En Personas externas, «Crear un enlace de acceso» produce una dirección que h
 
 ## Suprimir una ficha
 
-El botón **Suprimir** explica lo que se va a hacer antes de hacerlo.
+El botón **Suprimir** explica lo que se va a hacer antes de hacerlo. Requiere el permiso de borrar los datos de una persona.
+
+Mientras la persona tenga asignaciones o reservas de órgano futuras, la supresión está bloqueada. El botón **Liberar** las retira, tras confirmación: los puestos vuelven a estar por cubrir y las reservas y solicitudes de órgano se suprimen. Lo hace incluso sin el permiso de asignar ni el de gestionar los órganos: téngalo en cuenta antes de conceder el permiso de borrar los datos. No se avisa a la persona.
 
 - Una ficha nunca utilizada se borra, con sus enlaces de acceso.
-- Una ficha que se ha utilizado (celebración o reserva de órgano) se anonimiza. Desaparece de las listas. El historial se conserva, con «Antiguo miembro» en lugar del nombre. Esta acción requiere el permiso de borrar los datos de una persona y una confirmación.
+- Una ficha que se ha utilizado (celebración o reserva de órgano) se anonimiza. Desaparece de las listas. El historial se conserva, con «Antiguo miembro» en lugar del nombre. Esta acción pide una confirmación.
 
-La anonimización borra definitivamente el nombre, el correo electrónico, el teléfono, las funciones, los enlaces de acceso, la autorización parental y los datos de contacto introducidos en las solicitudes de órgano. Las asignaciones y las reservas futuras no se retiran: retírelas primero para liberarlas.
+La anonimización borra definitivamente el nombre, el correo electrónico, el teléfono, las funciones, los enlaces de acceso, la autorización parental y los datos de contacto introducidos en las solicitudes de órgano.
 
 ## Página de una persona
 

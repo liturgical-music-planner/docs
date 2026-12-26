@@ -1,6 +1,6 @@
 # Menü
 
-Oben im Menü stehen die häufig genutzten Seiten, darunter [Rollenvergabe](attribution.md) und [Programme vorbereiten](preparer-programmes.md). Der Abschnitt **Organisation** enthält die Benutzer (mit den Externen als Reiter), die Dienste, das Verzeichnis, den Aufbau der Gottesdienste, die Orte und den liturgischen Kalender. Der Abschnitt **Verwaltung** enthält die Rechtevorlagen, die Einstellungen und das Protokoll. Angezeigt werden nur die Seiten, für die Sie Rechte haben.
+Oben im Menü stehen die häufig genutzten Seiten, darunter [Programme vorbereiten](preparer-programmes.md). Die [Rollenvergabe](attribution.md) wird aus der Planung geöffnet. Der Abschnitt **Organisation** enthält die Benutzer (mit den Externen als Reiter), die Dienste, das Verzeichnis, den Aufbau der Gottesdienste, die Orte und den liturgischen Kalender. Der Abschnitt **Verwaltung** enthält die Rechtevorlagen, die Einstellungen und das Protokoll. Angezeigt werden nur die Seiten, für die Sie Rechte haben.
 
 Unter **Mein Profil** ändern Sie Ihre Kontaktdaten, den Wochenbeginn und die Benachrichtigungen, die Sie erhalten. Ihre Dienste, Ihre Rechtevorlagen und die Liste Ihrer Rechte werden dort nur angezeigt und können nicht geändert werden.
 

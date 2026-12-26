@@ -36,6 +36,31 @@ Si el programa se prepara en otro programa informático, las personas que compon
 
 Un borrador solo lo ven las personas que componen. Una vez publicado el programa, cada guardado que lo modifica avisa a las personas asignadas. «Volver a borrador» lo oculta al equipo hasta la próxima publicación; se le avisa de ello, salvo si esta opción está desmarcada en Ajustes, Repertorio. Si otra persona ha modificado el programa entretanto, la aplicación lo señala antes de sobrescribir su trabajo.
 
+## Encabezado del PDF
+
+El encabezado de la portada y de la hoja de cantos se modifica en Ajustes › Repertorio, campo del encabezado de los programas. Una línea del campo da una línea del PDF. Campo vacío: el encabezado original.
+
+| Variable | Sustituida por |
+|---|---|
+| `{logo}` | el logotipo |
+| `{equipe}` | el nombre del servicio y de la organización |
+| `{titre}` | la celebración |
+| `{celebration}` | la celebración litúrgica del día |
+| `{date}` | la fecha y la hora |
+| `{lieu}` | el lugar |
+| `{langues}` | los idiomas de la celebración |
+| `{livret}` | los nombres de los cancioneros de donde vienen los cantos |
+
+Una línea con una variable vacía desaparece. Los elementos desmarcados en la portada de los programas se quitan del encabezado.
+
+El encabezado original es compacto: el logotipo, el nombre del servicio y de la organización, y después la fecha, el lugar y los idiomas en una línea.
+
+## Exportar un programa
+
+Un programa solo se exporta (PDF, hoja de cantos, periodo) si la celebración está publicada y el programa está publicado con al menos un canto, o sustituido por un PDF enviado. Un borrador o un programa vacío no se exporta, sea cual sea la cuenta.
+
+Cuando solo falta publicar la celebración, su página se lo recuerda a las personas que componen los programas o publican la planificación.
+
 ## Programas de un periodo
 
 En la página de la planificación, **Programas (PDF)** reúne en un archivo los programas de un periodo, sin las partituras. Las fechas propuestas son las de la semana o el mes mostrado.
@@ -65,7 +90,22 @@ Solo el programa
 : La portada sin partituras, visible para quien ve el programa.
 
 Hoja de cantos
-: Títulos, referencias y notas del programa, sin las letras. El formato se configura en Ajustes › Repertorio. En librito, cuatro páginas A5 se disponen en las dos caras de una hoja A4 apaisada, para imprimir por las dos caras y doblar.
+: El programa en la portada, con los títulos, referencias y notas, y después las letras de los cantos. Vea [Hoja de cantos](#hoja-de-cantos).
+
+## Hoja de cantos
+
+La primera página recoge el programa. Las siguientes dan las letras, en el orden del programa. Un canto colocado dos veces se imprime una sola vez. Un canto sin letra figura solo en el programa.
+
+Las letras se reservan a las personas que pueden descargar las partituras de la celebración. Las demás obtienen la hoja solo con el programa.
+
+Las letras se imprimen tal como están en la ficha del canto, incluidas las letras [extraídas de un PDF](repertoire.md#letras) y aún sin revisar. Reléalas antes de imprimir.
+
+Hay dos ajustes en Ajustes › Repertorio:
+
+- «Imprimir la letra en la hoja de cantos», marcado de forma predeterminada. Desmarcado, la hoja solo contiene el programa.
+- El formato de la hoja de cantos: A4 apaisado plegado en librito (predeterminado), A4 vertical o A5 vertical.
+
+En librito, se colocan dos páginas A5 en cada cara de una hoja A4 apaisada. Imprima por las dos caras. Si hay varias hojas, manténgalas en orden y dóblelas juntas.
 
 ## Lecturas
 

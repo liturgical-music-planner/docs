@@ -1,6 +1,6 @@
 # Assegnazione dei ruoli
 
-Questa pagina serve ad assegnare le persone a più celebrazioni, per esempio durante una riunione. Richiede il permesso di assegnare. Apritela con **Assegnazione dei ruoli** nel menu, o con **Assegnare i ruoli** nel calendario, per il periodo mostrato.
+Questa pagina serve ad assegnare le persone a più celebrazioni, per esempio durante una riunione. Richiede il permesso di assegnare. Apritela con **Assegnare i ruoli** nel calendario, per il periodo mostrato. Non è nel menu.
 
 Ogni scelta è salvata subito. Nessuno è avvisato prima del pulsante **Avvisa**. Le regole di [assegnazione](affecter.md) sono le stesse della pagina di una celebrazione.
 
@@ -30,13 +30,16 @@ Il pulsante dei posti da coprire li mette in evidenza. «?» dopo un nome signif
 
 ### Carico
 
-**Carico nel periodo** mostra il numero di celebrazioni di ogni persona per un ruolo, e le [regole di carico](affecter.md#regole-di-carico) superate. **Carico: ruolo** sceglie il ruolo. **Carico: visualizzazione** sceglie «Barre» o «Tabella per settimana».
+Nella vista Griglia, **Carico nel periodo** mostra con delle barre il numero di celebrazioni di ogni persona per un ruolo, e le [regole di carico](affecter.md#regole-di-carico) superate. **Carico: ruolo** sceglie il ruolo.
 
 ## Per persona
 
 1. Scegliete il **Ruolo**.
 2. Cliccate su una persona nell'elenco. Una barra indica il suo numero di celebrazioni nel periodo.
-3. Nel calendario del mese, cliccate su una celebrazione per inserirvi o toglierne la persona.
+3. Le celebrazioni sono raggruppate per fascia oraria, cioè un giorno della settimana e un'ora, per esempio «Ogni martedì alle 10:00». «Metti ovunque» assegna la persona alle date della fascia in cui è possibile. «Rimuovi ovunque» la toglie dalle sue date, dopo conferma. Entrambi riguardano il periodo mostrato.
+4. Aprite una fascia per trattare le eccezioni: un clic su una data inserisce o toglie la persona.
+
+Le fasce poco frequenti nel periodo sono richiuse sotto «Altre fasce orarie».
 
 | Segno | Significato |
 |---|---|
@@ -57,7 +60,7 @@ Una scorciatoia assegna la persona a più celebrazioni future: tutta una serie, 
 
 Un'assegnazione abituale ricorda che una persona ha un ruolo, per esempio alla Messa del martedì alle 10. Riempie in anticipo i posti vuoti delle celebrazioni future, comprese quelle create in seguito. Non sostituisce nessuno. Ogni data si conferma come un'altra assegnazione.
 
-Createla nella vista Per persona, sotto **Assegnazioni abituali**, con «Nuova assegnazione abituale»: persona, ruolo, tipo di celebrazione, giorno, ora, data di inizio e, se volete, data di fine. Il pulsante «Conservare come assegnazione abituale» di una scorciatoia «Ogni … alle …» compila questi campi.
+Createla nella vista Per persona, sotto **Assegnazioni abituali**, con «Nuova assegnazione abituale»: persona, ruolo, tipo di celebrazione, giorno, ora, data di inizio e, se volete, data di fine. Il collegamento «Conservare come assegnazione abituale» di una fascia compila questi campi.
 
 - L'elenco indica le date future rimaste senza la persona, con il motivo (un'assenza, per esempio).
 - «Modifica» cambia le date interessate. La persona e il ruolo non cambiano: create un'altra assegnazione abituale.

@@ -14,7 +14,7 @@ Für das Programm eines einzelnen Gottesdienstes siehe [Gesangsprogramm eines Go
 - **Im Kalender auswählen**: Haken Sie in einem Monatskalender Gottesdienste oder Tage an, dann „Angehakte Gottesdienste vorbereiten“ oder „Ihre Übersicht anzeigen“;
 - in der Ansicht **Monat** der Planung: „Auswählen“, Gottesdienste anhaken, dann „Programme vorbereiten“.
 
-Ein Programm ist vollständig, wenn jeder Teil einen Gesang oder einen Text hat oder wenn ein hochgeladenes PDF es ersetzt.
+Ein Programm ist vollständig, wenn jeder Teil einen Gesang oder einen Text hat oder wenn ein hochgeladenes PDF es ersetzt. Ein Teil, der die Noten eines anderen übernimmt, gilt als ausgefüllt, wenn dieser andere Teil einen Gesang hat.
 
 ## Die Ansichten
 
@@ -39,16 +39,17 @@ Oben stehen der liturgische Tag, die Zeit, das Lesejahr und die Farbe, dann die 
 2. Suchen Sie einen Gesang nach Titel oder Text.
 3. Klicken Sie auf einen Gesang. Er wird beim Teil eingesetzt, und die nächste Zeile wird angesteuert.
 
-Zuerst kommen die für den Tag vorgesehenen Gesänge, dann die der liturgischen Zeit. Danach rutscht ein Gesang, der in den 8 Wochen vor dem Gottesdienst gesungen wurde, nach unten, und ein Gesang, der 5-mal oder öfter gesungen wurde, nach oben. Diese beiden Schwellen werden unter Einstellungen › Repertoire festgelegt. Jeder Gesang zeigt seine bisherige Verwendung, mit den Vermerken „Für diesen Tag vorgesehen“, „Kürzlich gesungen“ und „Gut bekannt“. „Alles anzeigen“ öffnet das ganze Repertoire.
+Zuerst kommen die für den Tag vorgesehenen Gesänge, dann die der liturgischen Zeit. Danach rutscht ein Gesang, der in den 8 Wochen vor dem Gottesdienst gesungen wurde, nach unten, und ein Gesang, der 5-mal oder öfter gesungen wurde, nach oben. Diese beiden Schwellen werden unter Einstellungen › Repertoire festgelegt. Jeder Gesang zeigt seine bisherige Verwendung, mit den Vermerken „Für diesen Tag vorgesehen“, „Kürzlich gesungen“ und „Gut bekannt“. „Alles anzeigen“ öffnet das ganze Repertoire. „Anzeigen“ öffnet die Noten in einem Fenster, mit einem Link „Zur Seite des Gesangs“.
 
-Über der Suche und unter jedem Teil werden die Gesänge desselben Teils beim vorherigen und beim nächsten Gottesdienst genannt. Die Anwendung nimmt das nächstgelegene Programm derselben Gottesdienstart und derselben Art von Tag: Ein Sonntag wird mit einem Sonntag verglichen.
+Über der Suche und unter jedem Teil werden die Gesänge desselben Teils „Davor“ und „Danach“ genannt. Die Anwendung nimmt das nächstgelegene Programm derselben Gottesdienstart und derselben Art von Tag: Sonntage und Feste werden miteinander verglichen, Wochentage miteinander. Eine Vorabendmesse zählt für den gefeierten Tag: Der Samstagabend gilt als Sonntag.
 
 **Noten, Anmerkung und Reihenfolge** gibt Zugriff auf Teil, Noten, Anmerkung und Reihenfolge der Zeile. „Gesang entfernen“ leert die Zeile. „Zeile hinzufügen“ fügt eine hinzu.
 
-Zwei Hilfen ergänzen die Seite:
+Drei Hilfen ergänzen die Seite:
 
+- **Ähnliche Gottesdienste des Tages**: kopiert das gespeicherte Programm auf die anderen Gottesdienste desselben Tages, derselben Art und derselben Feier. Vorabendmessen und Gottesdienste, deren Programm ein PDF ist, werden nicht angeboten. Leere Programme sind vorab angehakt. Ein bereits ausgefülltes Programm, das Sie anhaken, wird nach Bestätigung ersetzt; war es veröffentlicht, wird das Team benachrichtigt.
 - **Notizen der Besprechung**: ein eigener Text zum Gottesdienst, automatisch gespeichert, nur für die Konten sichtbar, die dieses Programm zusammenstellen.
-- **Vollständige Messe**: Wählen Sie eine Messe, dann „In diesen Gottesdienst einfügen“. Ihre Gesänge werden bei den passenden Teilen eingesetzt. Bereits ausgefüllte Zeilen bleiben erhalten, außer wenn Sie „Auch bereits ausgefüllte Zeilen ersetzen“ anhaken. Diese Hilfe erscheint, wenn Gesänge eine [Messe](repertoire.md) und einen Teil haben.
+- **Vollständige Messe**: Wählen Sie eine Messe, dann „In diesen Gottesdienst einfügen“. Ihre Gesänge werden bei den passenden Teilen eingesetzt. Bereits ausgefüllte Zeilen bleiben erhalten, außer wenn Sie „Auch bereits ausgefüllte Zeilen ersetzen“ anhaken. Diese Hilfe erscheint, wenn Gesänge ein [Messordinarium](repertoire.md#messordinarium) und einen Teil haben.
 
 ## Speichern
 
@@ -57,5 +58,7 @@ Bei einem Entwurf wird jede Wahl sofort gespeichert, und niemand wird informiert
 ## Übersicht
 
 Klicken Sie auf das Datum eines Gottesdienstes oder auf ein Feld, um ihn unter Zusammenstellen zu öffnen. In der Tabelle selbst lässt sich nichts ändern.
+
+Ohne gewählten Zeitraum umfasst die Übersicht eine Woche. Gottesdienste desselben Tages, derselben Art und derselben Feier teilen sich eine Spalte und ein Feld, wenn Programm und Stand identisch sind.
 
 Um mehrere Entwürfe zu veröffentlichen, haken Sie die Gottesdienste im Spaltenkopf an und klicken Sie auf „Angekreuzte Programme veröffentlichen“. Jede eingeteilte Person erhält eine einzige Mitteilung für alle diese Gottesdienste. Für einen Gottesdienst, der im Entwurf oder beendet ist, geht keine Mitteilung hinaus. Ein Programm ohne Gesang lässt sich nicht anhaken. Ein inzwischen geändertes Programm wird nicht veröffentlicht: Lesen Sie es erneut und beginnen Sie von vorn.

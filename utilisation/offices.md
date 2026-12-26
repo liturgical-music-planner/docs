@@ -66,7 +66,7 @@ Quand un office est créé, déplacé ou rétabli alors qu'un autre occupe au m�
 
 **Publier** une période. L'aperçu liste les offices concernés, les postes à pourvoir et les personnes qui seront prévenues. Avant publication, les offices sont des brouillons, invisibles des chantres et organistes, et personne n'est prévenu.
 
-Quand des programmes de la période sont terminés (chaque moment rempli) mais encore en brouillon, la case « Publier aussi … programmes terminés » apparaît. Elle est décochée. Elle ne compte que les programmes que vous pouvez composer, y compris ceux d'offices déjà publiés. Elle vaut pour toute la période, même si vous décochez des offices dans la liste.
+Quand des programmes de la période sont terminés (chaque moment rempli) mais encore en brouillon, la case « Publier aussi … programmes terminés » apparaît. Elle est décochée. Elle ne compte que les programmes que vous pouvez composer, y compris ceux d'offices déjà publiés. Elle vaut pour toute la période choisie.
 
 ## Modifier et supprimer
 

@@ -10,4 +10,5 @@ reglages
 information-et-accord
 double-authentification
 journal
+assistants
 ```

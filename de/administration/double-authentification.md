@@ -20,7 +20,7 @@ Bei jeder Aktivierung, jedem Hinzufügen, Entfernen, Ersetzen, Neuerzeugen der C
 
 - Das Sicherheitspaket umfasst zehn Notfallcodes zur einmaligen Verwendung, die nur einmal bei der Aktivierung oder beim Neuerzeugen angezeigt werden. Drucken Sie sie aus. Die Schaltfläche „Kopieren“ kopiert einen Code je Zeile, sonst nichts; die Codes sind nicht nummeriert.
 - Bei der Anmeldung bietet „Ich habe keinen Zugang zu diesem Verfahren“ das andere aktive Verfahren an, dann die Notfallcodes, die vorher nirgends erwähnt werden.
-- Das Kästchen „Dieses Gerät 30 Tage merken“ erspart 30 Tage lang den Code. „Meine Geräte vergessen“ hebt das auf und beendet die anderen Sitzungen, ebenso jede Passwortänderung oder das Hinzufügen eines Verfahrens.
+- Das Kästchen „Dieses Gerät 30 Tage merken“ erspart 30 Tage lang den Code. „Meine Geräte vergessen“ hebt das auf und beendet die anderen Sitzungen, ebenso jede Passwortänderung oder das Hinzufügen eines Verfahrens. Diese Schaltfläche entzieht dem Konto auch die [verbundenen Assistenten](assistants.md).
 
 ## Pflicht
 

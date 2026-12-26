@@ -1,10 +1,10 @@
 # Ajustes de la instancia
 
-La página **Ajustes** presenta una tarjeta por sección. «Vista general» va en cabeza. Las demás tarjetas están agrupadas: Aplicación, Módulos, Personas y datos, Envíos, Mantenimiento. El enlace al asistente de configuración está al final de la página y está reservado a los administradores.
+La página **Ajustes** presenta una tarjeta por sección. «Vista general» va en cabeza. Las demás tarjetas están agrupadas: Aplicación, Módulos, Personas y datos, Envíos, Mantenimiento. Los administradores tienen además la tarjeta «Volver a ejecutar el asistente de configuración», en cabeza.
 
 Pulse en una tarjeta para abrir su página. El campo «Buscar un ajuste» encuentra una sección o un ajuste por su nombre o por palabras cercanas y lleva a su página.
 
-Cada sección está sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «Idioma y calendario», «Personas y confirmaciones», «Correos electrónicos», «Datos personales», «Seguridad», «Registro y depuración» y «Versiones nuevas» comparten el mismo permiso. Los administradores tienen además «Vista general», «Servidor de correo» y «Copias de seguridad».
+Cada sección está sujeta a un permiso: se puede confiar «Identidad» a alguien sin abrirle el resto. «Idioma y calendario», «Personas y confirmaciones», «Correos electrónicos», «Datos personales», «Seguridad», «Registro y depuración» y «Versiones nuevas» comparten el mismo permiso. Los administradores tienen además «Vista general», «[Asistente de configuración](#asistente-de-configuración)», «Servidor de correo» y «Copias de seguridad».
 
 | Sección | Contenido |
 |---|---|
@@ -12,13 +12,38 @@ Cada sección está sujeta a un permiso: se puede confiar «Identidad» a alguie
 | Idioma y calendario | Idioma de la aplicación, inicio de semana de las cuentas nuevas, zona horaria, idiomas de las celebraciones, zona AELF y comparación del calendario. |
 | Personas y confirmaciones | Orden de las personas (apellido o nombre), «Escribir a», acciones que piden confirmación. |
 | Planificación | Modo de asignación, varios puestos por persona, reglas de carga, plazos de urgencia y recordatorios, duración de los enlaces de los externos (90 días de forma predeterminada). |
-| Repertorio | Conservación de la última partitura de un canto ya cantado, tamaño máximo de un PDF (500 MB de forma predeterminada, 1 000 como máximo), formato de la hoja de cantos (A4 apaisado plegado en librito de forma predeterminada, A4 o A5 vertical), importación de las referencias de las lecturas, aviso al equipo cuando un programa vuelve a borrador, contenido de la portada. |
+| Repertorio | Conservación de la última partitura de un canto ya cantado, tamaño máximo de un PDF (500 MB de forma predeterminada, 1 000 como máximo), formato de la hoja de cantos (A4 apaisado plegado en librito de forma predeterminada, A4 o A5 vertical), importación de las referencias de las lecturas, letra impresa en la hoja de cantos (activado de forma predeterminada), aviso al equipo cuando un programa vuelve a borrador, contenido de la portada, [encabezado de los programas](../utilisation/programmes.md#encabezado-del-pdf), [portada de los cantorales personalizados](../utilisation/repertoire.md#portada). |
 | Órganos | Reserva directa o sujeta a validación (configurada por separado para usuarios y externos), solapamientos, tiempo ocupado antes y después de una celebración (20 y 0 minutos de forma predeterminada), plazo de los recordatorios de mantenimiento (30 días). |
 | Correos electrónicos | Diseño, pie de página, textos y envíos de los correos. |
 | Datos personales | Páginas legales, consentimiento, duraciones de conservación. |
 | Seguridad | Autenticación en dos pasos obligatoria. |
 | Registro y depuración | Nivel del diario, duración de conservación de cada nivel, copia de depuración de los correos. |
 | Versiones nuevas | Búsqueda de versiones nuevas y versiones anunciadas. |
+
+Solo un administrador puede cambiar el idioma de la aplicación, la zona horaria, la autenticación en dos pasos obligatoria y los ajustes de las versiones nuevas.
+
+## Asistente de configuración
+
+El asistente de configuración hace preguntas una a una y después prepara los ajustes y una parte del contenido. Está reservado a los administradores. Ábralo con la tarjeta «Volver a ejecutar el asistente de configuración» de los Ajustes, o al final de la [instalación](../installation/docker-compose.md). Puede volver a ejecutarlo en cualquier momento.
+
+Las preguntas tratan sobre:
+
+- el nombre, el logotipo y el color;
+- los lugares, los puestos, las celebraciones habituales y el número de personas en cada celebración;
+- las asignaciones, los límites de carga, los recordatorios, las personas externas y los menores;
+- la preparación de los cantos, los órganos y el calendario litúrgico;
+- el servidor de correo y las copias de seguridad;
+- el contacto para los datos personales, las duraciones de conservación y las menciones legales.
+
+«Omitir» deja una pregunta sin respuesta. «Anterior» vuelve a la pregunta de antes. «Empezar» vuelve a partir sin las respuestas anteriores.
+
+La última pantalla enumera los cambios. **No se guarda nada antes de «Aplicar»**, salvo el servidor de correo y las copias de seguridad: esas dos pantallas llevan a su página de los ajustes, donde el guardado es inmediato.
+
+El asistente no suprime nada. Los lugares y los puestos se pueden renombrar o añadir.
+
+Las celebraciones habituales crean los tipos de celebración que faltan. La planificación solo se prepara si lo pide con «Preparar también la planificación»: 4, 13, 26 o 52 semanas, en borrador. Las celebraciones ya presentes no se duplican.
+
+Las duraciones de conservación no borran nada mientras el borrado no se valide en Ajustes › Datos personales.
 
 ## Identidad
 
@@ -42,7 +67,7 @@ Cada persona puede cambiar su inicio de semana (lunes o domingo) en su perfil.
 
 ### Idioma de la aplicación
 
-La aplicación existe en francés, italiano, español, inglés, alemán y neerlandés. El administrador elige el «Idioma de la aplicación» en el asistente de instalación, en el paso «Organización», y después en Ajustes › Idioma y calendario. Cada persona puede elegir otro en [Mi perfil](../utilisation/menu.md).
+La aplicación existe en francés, italiano, español, inglés, alemán y neerlandés. El administrador elige el «Idioma de la aplicación» en el asistente de instalación, y después en Ajustes › Idioma y calendario. Cada persona puede elegir otro en [Mi perfil](../utilisation/menu.md).
 
 Las páginas que se abren sin conexión, incluidos los enlaces privados, siguen el idioma del navegador. Si la aplicación no lo conoce, usan el idioma configurado por el administrador. Las notificaciones y los correos se envían en el idioma del destinatario.
 
@@ -54,11 +79,19 @@ Los textos de AELF siguen en francés. Las traducciones son automáticas, correc
 
 La casilla «celebraciones en varios idiomas» permite elegir los idiomas de cada celebración y de cada tipo de celebración. Si está desmarcada (caso de una instalación nueva), los idiomas no se piden ni se muestran, y cada celebración nueva recibe el «Idioma de las celebraciones» elegido debajo. Los idiomas ya anotados se conservan. Cuando marca la casilla, los tipos de celebración sin idioma reciben ese idioma. El repertorio no se ve afectado. Después de una actualización, la casilla está marcada.
 
-### AELF y versiones nuevas
+### AELF
 
 La **zona del calendario AELF** (Francia de forma predeterminada) sirve para las [lecturas](../utilisation/programmes.md#lecturas-de-aelf) y el [calendario litúrgico](../utilisation/calendrier-liturgique.md#comparar-con-aelf). La comparación diaria del calendario con AELF está marcada de forma predeterminada.
 
+## Seguridad
+
+La autenticación en dos pasos puede ser opcional o exigida. Véase [Autenticación en dos pasos](double-authentification.md).
+
+## Versiones nuevas
+
 La aplicación busca una vez al día, en la lista pública de versiones de GitHub, si se ha publicado una versión nueva, sin enviar datos de la instancia. Desmarque «comprobar cada día si se ha publicado una versión nueva» para detenerlo.
+
+«Versiones anunciadas» (Estable, Beta o Alfa) solo cambia las versiones anunciadas y los comandos que hay que copiar en la vista general. Nada se instala solo. Beta y alfa sirven para las pruebas.
 
 ## Planificación
 
@@ -127,24 +160,35 @@ Reservada a los administradores. Sin servidor, no se envía ningún correo.
 | Campo | Contenido |
 |---|---|
 | Servidor | Nombre del servidor SMTP. Vacío: ningún envío. |
-| Puerto | 587 de forma predeterminada. 465 usa SSL; en los demás puertos, TLS se activa cuando se indica un identificador. |
+| Puerto | 587 de forma predeterminada. 465 usa SSL; en los demás puertos, TLS se activa cuando se indica un identificador o un certificado de autoridad. |
 | Identificador | Opcional. |
 | Contraseña | Cifrada en la base de datos, nunca se vuelve a mostrar. Vacío: se conserva la contraseña guardada. Si cambia el servidor o el puerto, hay que volver a escribirla o borrarla. |
 | Remitente | Una dirección, o `Nombre <direccion>`. Vacío: el identificador; si no, `webmaster@localhost`. |
+| Certificado de autoridad | Opcional, en formato PEM. Véase más abajo. |
 
-«Probar la conexión» comprueba la conexión y la autenticación con lo escrito. «Enviar una prueba» envía un correo a la dirección de la cuenta conectada. Estos dos botones no guardan nada y comparten el límite de pruebas de «Probar los envíos». Las tres acciones piden la contraseña de la cuenta.
+Rellene **Certificado de autoridad** solo si una autoridad interna ha emitido el certificado del servidor. Pegue el certificado de esa autoridad, de `-----BEGIN CERTIFICATE-----` a `-----END CERTIFICATE-----`, sin clave privada. Se añade a las autoridades habituales, solo para los correos. La conexión va entonces siempre cifrada, incluso sin identificador.
 
-## Copia de depuración
+«Probar la conexión» comprueba, con lo escrito, la conexión, la autenticación y que el servidor acepta el remitente y su dirección. No se envía ningún mensaje. «Enviar una prueba» envía un correo a la dirección de la cuenta conectada. Estos dos botones no guardan nada y comparten el límite de pruebas de «Probar los envíos». Las tres acciones piden la contraseña de la cuenta.
+
+## Registro y depuración
+
+Véase [Diario](journal.md) para los niveles y la conservación.
+
+### Copia de depuración
 
 Este ajuste (Ajustes › Registro y depuración) requiere el permiso «Configurar la copia de depuración de los correos», concedido solo a los administradores. La dirección indicada recibe en copia oculta los correos de órgano, nunca los de cuenta (códigos, enlaces de acceso, contraseña olvidada). Está vacía de forma predeterminada. Una banda avisa de la copia en los ajustes; cada cambio de dirección y cada copia se anotan en el diario.
 
 ## Vista general
 
-Reservada a los administradores, es la primera pestaña, que se abre con «Ajustes». Enumera las advertencias de seguridad y configuración, de la más grave a la menos grave (error, advertencia, información): depuración, clave secreta y contraseña de la base de datos, HTTPS, dirección pública y proxys, correos, autenticación en dos pasos y número de administradores, copias de seguridad y `pg_dump`, migraciones, carpeta y espacio de los archivos, borrado automático de los datos. Solo se muestran los problemas detectados, y cada uno tiene su [página de explicación](../verifications/index.md).
+Reservada a los administradores, es la primera tarjeta de los Ajustes. Enumera las advertencias de seguridad y configuración, de la más grave a la menos grave (error, advertencia, información): depuración, clave secreta y contraseña de la base de datos, HTTPS, dirección pública y proxys, correos, autenticación en dos pasos y número de administradores, copias de seguridad y `pg_dump`, migraciones, carpeta y espacio de los archivos, borrado automático de los datos. Solo se muestran los problemas detectados, y cada uno tiene su [página de explicación](../verifications/index.md).
 
 La parte «Versión de la aplicación» muestra la versión instalada. Si existe una más reciente, muestra sus novedades y los comandos que hay que copiar para [actualizar](../installation/mise-a-jour.md). La aplicación nunca se actualiza sola. Las versiones alfa y beta solo se proponen a una instancia que ya usa una.
 
 «Probar los envíos» envía un correo de prueba al administrador conectado y prueba las ubicaciones de las copias de seguridad (5 pruebas cada 10 minutos). El simple hecho de mostrar la página no contacta con ningún servicio.
+
+## Asistentes conectados (MCP)
+
+Página reservada a los administradores, en Mantenimiento. Activa el [conector para asistentes](assistants.md), desactivado de forma predeterminada.
 
 ## Copias de seguridad
 

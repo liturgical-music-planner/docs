@@ -44,7 +44,7 @@ Unter **Wiederholung** wählen Sie:
 - **Bestimmte Tage**: Haken Sie die Wochentage an oder verwenden Sie „Alle“ oder „Woche“ (Montag bis Samstag). „Alle“ legt den Abstand der Wochen fest;
 - **Jeden Monat**: am selben Kalendertag, am selben Wochentag (der 2. Sonntag) oder am letzten.
 
-Die Serie endet am Datum „Bis zum“ oder nach der angegebenen Zahl von Gottesdiensten. Die Anwendung zeigt, wie viele Gottesdienste angelegt werden und welche Teile des Programms nur an bestimmten Tagen vorgesehen sind.
+Die Serie endet am Datum „Bis zum“ oder nach der angegebenen Zahl von Gottesdiensten. Bleibt „Bis zum“ leer, gilt das Datum ein Jahr nach dem ersten. Die Anwendung zeigt, wie viele Gottesdienste angelegt werden und welche Teile des Programms nur an bestimmten Tagen vorgesehen sind.
 
 Für eine tägliche Messe genügt eine einzige Serie: Programm und Stellen jedes Datums folgen den Einstellungen der Art für diesen Tag.
 
@@ -52,7 +52,7 @@ In einer Serie von Messen wird am Karfreitag und am Karsamstag kein Gottesdienst
 
 Die [Dauerzuteilungen](attribution.md#dauerzuteilungen) vergeben die freien Stellen der neuen Gottesdienste.
 
-Die Werte der gewählten Art (Dauer, Personenbedarf, Standardprogramm) werden als Hinweistext angezeigt. Ein eingegebener Wert gilt für die ganze Serie; beim Standardprogramm haken Sie mindestens einen Teil an. In der Planung öffnet ein Klick auf ein leeres Feld das Anlegen mit ausgefülltem Datum, Art und Uhrzeit.
+Die Werte der gewählten Art (Dauer, Personenbedarf, Standardprogramm) werden als Hinweistext angezeigt. Ein eingegebener Wert gilt für die ganze Serie; beim Standardprogramm haken Sie mindestens einen Teil an. Die Uhrzeit wird nie vorgeschlagen: Geben Sie sie ein. In der Planung öffnet das „+“ eines Feldes das Anlegen mit ausgefülltem Datum und Art.
 
 Ist die Option „Gottesdienste in mehreren Sprachen“ nicht angehakt, werden die Sprachen weder abgefragt noch angezeigt. Ist sie angehakt, werden die **Sprachen** in der Liste der Schaltfläche „+ Sprachen“ angehakt, die eine Suche erlaubt; ohne Auswahl gelten die der Art. Ihre Kürzel folgen auf den Namen des Gottesdienstes, zum Beispiel „Messe (FR, IT)“. Die Planung zeigt sie nur an, wenn sie von denen der Art abweichen.
 
@@ -65,6 +65,8 @@ Wird ein Gottesdienst angelegt, verschoben oder wiederhergestellt, während ein 
 ## 4. Veröffentlichen
 
 **Veröffentlichen** Sie einen Zeitraum. Die Vorschau führt die betroffenen Gottesdienste, die zu besetzenden Stellen und die Personen auf, die informiert werden. Vor der Veröffentlichung sind die Gottesdienste Entwürfe, für Kantoren und Organisten unsichtbar, und niemand wird informiert.
+
+Sind Programme des Zeitraums fertig (jeder Teil ausgefüllt), aber noch im Entwurf, erscheint das Kästchen „Auch … fertige Programme veröffentlichen“. Es ist nicht angehakt. Es zählt nur die Programme, die Sie zusammenstellen dürfen, auch die bereits veröffentlichter Gottesdienste. Es gilt für den gesamten gewählten Zeitraum.
 
 ## Ändern und löschen
 

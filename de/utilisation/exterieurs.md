@@ -13,12 +13,14 @@ Unter Externe erzeugt „Zugangslink erstellen“ eine Adresse zum Weitergeben, 
 
 ## Einen Eintrag löschen
 
-Die Schaltfläche **Löschen** erklärt, was geschehen wird, bevor sie es tut.
+Die Schaltfläche **Löschen** erklärt, was geschehen wird, bevor sie es tut. Dafür braucht man das Recht, die Daten einer Person zu löschen.
+
+Solange die Person künftige Einteilungen oder Orgelreservierungen hat, ist das Löschen gesperrt. Die Schaltfläche **Freigeben** entfernt sie nach Bestätigung: Die Stellen sind wieder zu besetzen, die Orgelreservierungen und -anfragen werden gelöscht. Sie tut das auch ohne das Recht einzuteilen und ohne das Recht, die Orgeln zu verwalten: Bedenken Sie das, bevor Sie das Recht zum Löschen von Daten vergeben. Die Person wird nicht benachrichtigt.
 
 - Ein nie verwendeter Eintrag wird samt seinen Zugangslinks gelöscht.
-- Ein verwendeter Eintrag (Gottesdienst oder Orgelreservierung) wird anonymisiert. Er verschwindet aus den Listen. Der Verlauf bleibt, mit „Ehemaliges Mitglied“ statt des Namens. Dafür braucht man das Recht, die Daten einer Person zu löschen, und eine Bestätigung.
+- Ein verwendeter Eintrag (Gottesdienst oder Orgelreservierung) wird anonymisiert. Er verschwindet aus den Listen. Der Verlauf bleibt, mit „Ehemaliges Mitglied“ statt des Namens. Dafür ist eine Bestätigung nötig.
 
-Die Anonymisierung löscht endgültig Name, E-Mail, Telefon, Dienste, Zugangslinks, die Einverständniserklärung der Eltern und die in Orgelanfragen eingegebenen Kontaktdaten. Künftige Einteilungen und Reservierungen werden nicht entfernt: Entfernen Sie sie zuerst, um sie freizugeben.
+Die Anonymisierung löscht endgültig Name, E-Mail, Telefon, Dienste, Zugangslinks, die Einverständniserklärung der Eltern und die in Orgelanfragen eingegebenen Kontaktdaten.
 
 ## Seite einer Person
 

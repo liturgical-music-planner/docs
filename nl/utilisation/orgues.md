@@ -33,6 +33,8 @@ Altijd blokkeren
 Alleen waarschuwen
 : Alles is toegelaten, met een bericht.
 
+Als de locatie van het orgel een andere [bezet](offices.md#verbonden-locaties) waar al een orgel gereserveerd is, wordt de reservering aanvaard met een waarschuwing. Niet-aangemelde personen zien die niet.
+
 ## Reservering door een externe
 
 Vink ‘Mag een orgel reserveren’ aan op zijn fiche (vakje zichtbaar voor het orgelbeheer). Op de pagina van zijn persoonlijke link kan hij dan reserveren en annuleren, meteen of na goedkeuring volgens de orgelinstelling. Hij krijgt het antwoord niet per e-mail, maar ziet het op zijn pagina. Een geweigerde aanvraag blijft daar staan als ‘Geweigerd’, met de eventuele reden, tot het einde van het gevraagde tijdslot. Van een al bezet tijdslot ziet hij alleen de uren (bijvoorbeeld van 09.40 tot 12.15 uur).

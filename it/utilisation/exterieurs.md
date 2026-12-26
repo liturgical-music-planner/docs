@@ -13,12 +13,14 @@ In Esterni, «Crea un link di accesso» produce un indirizzo da trasmettere, per
 
 ## Eliminare una scheda
 
-Il pulsante **Elimina** spiega che cosa sarà fatto prima di farlo.
+Il pulsante **Elimina** spiega che cosa sarà fatto prima di farlo. Richiede il permesso di cancellare i dati di una persona.
+
+Finché la persona ha assegnazioni o prenotazioni d'organo future, l'eliminazione è bloccata. Il pulsante **Libera** le rimuove, dopo conferma: i posti tornano da coprire, le prenotazioni e le richieste d'organo sono eliminate. Lo fa anche senza il permesso di assegnare né quello di gestire gli organi: tenetene conto prima di dare il permesso di cancellare i dati. La persona non è avvisata.
 
 - Una scheda mai utilizzata viene cancellata, con i suoi link di accesso.
-- Una scheda già utilizzata (celebrazione o prenotazione di organo) viene resa anonima. Scompare dagli elenchi. Lo storico resta, con «Ex membro» al posto del nome. Questa azione richiede il permesso di cancellare i dati di una persona e una conferma.
+- Una scheda già utilizzata (celebrazione o prenotazione di organo) viene resa anonima. Scompare dagli elenchi. Lo storico resta, con «Ex membro» al posto del nome. Questa azione richiede una conferma.
 
-L'anonimizzazione cancella definitivamente nome, e-mail, telefono, ruoli, link di accesso, autorizzazione dei genitori e recapiti inseriti nelle richieste di organo. Le assegnazioni e le prenotazioni future non vengono rimosse: rimuovetele prima per liberarle.
+L'anonimizzazione cancella definitivamente nome, e-mail, telefono, ruoli, link di accesso, autorizzazione dei genitori e recapiti inseriti nelle richieste di organo.
 
 ## Pagina di una persona
 

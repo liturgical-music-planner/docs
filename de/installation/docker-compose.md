@@ -1,5 +1,7 @@
 # Mit Docker Compose installieren
 
+*Automatische Übersetzung, Korrekturen willkommen.*
+
 ## 1. Die Dateien vorbereiten
 
 Öffnen Sie den [Generator](https://setup.liturgicalmusicplanner.org/). Die Dateien werden im Browser berechnet, es werden keine Daten gesendet.
@@ -22,6 +24,18 @@ docker compose up -d
 
 Die Datenbank wird beim Start angelegt.
 
+### Konten der Datenbank
+
+Bei einer neuen Installation verwendet die Anwendung das PostgreSQL-Konto `lmp` ohne Verwaltungsrechte. Um PostgreSQL zu verwalten:
+
+```
+docker compose exec base psql -U postgres
+```
+
+Das Konto `postgres` hat kein Passwort. Es ist nur aus dem Container `base` heraus nutzbar.
+
+Eine Aktualisierung verlangt nichts und ändert die Konten einer bestehenden Installation nicht. Diese erhält das Konto ohne Verwaltungsrechte erst, wenn Sie [ihre Sicherung](sauvegardes.md#vom-browser-aus-auf-einer-neuen-instanz) auf einer neuen Installation wiederherstellen.
+
 ## 3. Dem Installationsassistenten folgen
 
 Öffnen Sie die in `URL_PUBLIQUE` angegebene Adresse. Nur diese Domain wird [akzeptiert](configuration.md#akzeptierte-domain). Solange kein Konto existiert, führt jede Seite zum Assistenten.
@@ -32,13 +46,22 @@ Er verlangt zuerst den Installationscode: den Wert von `JETON_INSTALLATION` in `
 docker compose logs app
 ```
 
-Schritte:
+```{warning}
+Der Installationscode ist so viel wert wie ein Zugang zum Server. Geben Sie ihn nie weiter.
+```
 
-1. Administratorkonto, das alle Rechte hat;
-2. Name der Organisation und Zeitzone;
-3. E-Mail-Server, freiwillig. „Verbindung testen“ und „Test senden“ prüfen die Eingabe, wie unter Einstellungen › E-Mail-Server;
-4. Liturgischer Kalender, freiwillig: den Grundkalender importieren und ihn [täglich mit AELF vergleichen](../utilisation/calendrier-liturgique.md#mit-aelf-vergleichen);
-5. Ende.
+Der Assistent stellt eine Frage je Bildschirm. Zuerst bietet er „Neue Installation“ oder „[Eine Sicherung wiederherstellen](sauvegardes.md#vom-browser-aus-auf-einer-neuen-instanz)“ an, dann verlangt er den Code.
+
+Bei einer neuen Installation fragt er danach:
+
+1. Ihren Vor- und Nachnamen;
+2. Ihre E-Mail-Adresse;
+3. Ihr Passwort. In diesem Schritt wird das Administratorkonto angelegt, das alle Rechte hat;
+4. den Namen der Organisation;
+5. die Sprache;
+6. die Zeitzone.
+
+Auf dem letzten Bildschirm öffnet „Instanz einrichten“ den [Konfigurationsassistenten](../administration/reglages.md#konfigurationsassistent). „Später“ führt zur Startseite. Der E-Mail-Server und der liturgische Kalender werden im Konfigurationsassistenten oder in den Einstellungen festgelegt.
 
 Nach dem Anlegen des Kontos antwortet der Assistent jeder anderen Person mit 404. Unterbrechen Sie ihn, nehmen Sie die restlichen Einstellungen im Menü Einstellungen vor.
 

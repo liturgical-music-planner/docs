@@ -183,6 +183,16 @@ Na het terugzetten, ook na een onderbroken terugzetten, zijn de verzendingen ond
 
 De locaties en de wachtwoordzin zijn weer die van de datum van de back-up. Controleer op de echte installatie de locaties bij Instellingen › Back-ups, klik dan op ‘Verzendingen hervatten’ en voer uw aanmeldwachtwoord in. Op een testkopie [verwijdert u ze](#op-een-testkopie).
 
+## Vanuit de browser, op een nieuwe installatie
+
+Zolang er geen account is, biedt de [installatieassistent](docker-compose.md) ‘Een back-up herstellen’ aan. Hij vraagt het installatietoken, het bestand `lmp-….sauvegarde` en de wachtwoordzin.
+
+- Neem eerst de `CLE_SECRETE` uit de oude `.env` over. Zonder die sleutel gaan de wachtwoorden van de diensten en de tweestapsverificatie via de app verloren.
+- Het bestand is hoogstens 2 GB. De server moet minstens vier keer die grootte aan vrije ruimte hebben. Gebruik daarboven de [opdracht](#op-een-nieuwe-server).
+- De map van de verstuurde bestanden moet leeg zijn.
+
+Meld u daarna aan met een account uit de back-up en [hervat de verzendingen](#verzendingen-hervatten).
+
 ## Op een nieuwe server
 
 1. Installeer Docker en haal `compose.yaml` op.
@@ -213,4 +223,4 @@ Geef de kopie ook een eigen back-upmap (`DOSSIER_HOTE_SAUVEGARDES`) als ze op de
 
 ## Na het terugzetten
 
-Het automatisch wissen van gegevens loopt opnieuw. Voer de handmatige anonimiseringen en wisacties van na de datum van de back-up opnieuw uit. Alle gebruikers moeten opnieuw aanmelden.
+Het automatisch wissen van gegevens loopt opnieuw. Voer de handmatige anonimiseringen en wisacties van na de datum van de back-up opnieuw uit. Alle gebruikers moeten opnieuw aanmelden. De [assistenten](../administration/assistants.md) verliezen hun toegang: elke beheerder moet de zijne opnieuw toestaan.

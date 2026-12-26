@@ -20,7 +20,7 @@ At each activation, addition, removal, replacement, regeneration of codes or rem
 
 - The security kit contains ten single-use recovery codes, shown only once, at activation or regeneration. Print them. The "Copy" button copies one code per line and nothing else; the codes are not numbered.
 - At sign-in, "I do not have access to this method" offers the other active method, then the recovery codes, which are not mentioned anywhere before that.
-- The "Remember this device for 30 days" box means no code is asked for during 30 days. "Forget my devices" cancels this and closes the other sessions, as does any change of password or addition of a method.
+- The "Remember this device for 30 days" box means no code is asked for during 30 days. "Forget my devices" cancels this and closes the other sessions, as does any change of password or addition of a method. This button also removes the [connected assistants](assistants.md) from the account.
 
 ## Making it compulsory
 
@@ -31,6 +31,8 @@ An administrator subject to the requirement must have the app and cannot remove 
 ## Change of e-mail address
 
 Changing the address of an account that receives its codes by e-mail also requires the "Assign permissions" permission. To change your own, first remove the e-mail method, after adding the app if e-mail is your only method.
+
+After a change of address, a notice is sent to the old address, if the instance sends e-mails. There is none when an administrator changes another person's address.
 
 ## Lock-out and recovery
 

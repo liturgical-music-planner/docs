@@ -15,11 +15,19 @@ Een persoon die voor een taak is gekozen, verdwijnt uit de andere lijsten van de
 
 Gebruik de pagina [Taken toewijzen](attribution.md) om meerdere vieringen in te vullen, of een persoon aan een hele reeks toe te wijzen.
 
-## Selectie in de planning
+## Meerdere vieringen tegelijk
 
 In de weergave **Maand** van de planning toont ‘Selecteren’ aankruisvakjes: per viering, per dag, per kolom of voor alle getoonde vieringen. ‘Met hun hele komende reeks’ voegt de komende vieringen van dezelfde reeksen toe. ‘Selectie verlaten’ keert terug naar de planning. Voor de knop hebt u het recht nodig om toe te wijzen, vieringen te verwijderen of programma's samen te stellen.
 
 De selectie dient om [een persoon toe te wijzen](attribution.md#per-persoon) (‘Toewijzen aan…’), om [de programma's voor te bereiden](preparer-programmes.md) en om vieringen te verwijderen.
+
+### Verwijderen
+
+1. Vink de vieringen aan en klik op ‘Verwijderen’.
+2. Kijk de lijst na en vink het bevestigingsvakje aan.
+3. Klik op ‘Aangevinkte vieringen verwijderen’.
+
+De vieringen en hun teams worden definitief verwijderd. Een voorbije viering kan niet worden verwijderd.
 
 ## Belastingregels
 

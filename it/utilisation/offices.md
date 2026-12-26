@@ -44,7 +44,7 @@ Sotto **Ripetizione**, scegliete:
 - **Alcuni giorni**: spuntate i giorni della settimana, o usate «Tutti» o «Settimana» (dal lunedì al sabato). «Ogni» distanzia le settimane;
 - **Ogni mese**: lo stesso giorno del mese, lo stesso giorno della settimana (la 2a domenica) o l'ultimo.
 
-La serie si ferma alla data «Fino al» o dopo il numero di celebrazioni indicato. L'applicazione mostra il numero di celebrazioni che saranno create e i momenti del programma previsti solo in alcuni giorni.
+La serie si ferma alla data «Fino al» o dopo il numero di celebrazioni indicato. Se «Fino al» è vuoto, la data considerata è un anno dopo la prima. L'applicazione mostra il numero di celebrazioni che saranno create e i momenti del programma previsti solo in alcuni giorni.
 
 Basta una sola serie per una Messa quotidiana: il programma e i posti di ogni data seguono le impostazioni del tipo per quel giorno.
 
@@ -52,7 +52,7 @@ In una serie di Messe non viene creata alcuna celebrazione il Venerdì santo né
 
 Le [assegnazioni abituali](attribution.md#assegnazioni-abituali) riempiono i posti vuoti delle nuove celebrazioni.
 
-I valori del tipo scelto (durata, persone necessarie, programma tipo) compaiono come testo indicativo. Un valore inserito si applica a tutta la serie; per il programma tipo, spuntate almeno un momento. Nel calendario, un clic su una casella vuota apre la creazione con la data, il tipo e l'ora compilati.
+I valori del tipo scelto (durata, persone necessarie, programma tipo) compaiono come testo indicativo. Un valore inserito si applica a tutta la serie; per il programma tipo, spuntate almeno un momento. L'ora non è mai proposta: inseritela. Nel calendario, il «+» di una casella apre la creazione con la data e il tipo compilati.
 
 Quando l'opzione «celebrazioni in più lingue» è deselezionata, le lingue non sono né richieste né mostrate. Quando è selezionata, le **lingue** si spuntano nell'elenco del pulsante per aggiungere lingue, che permette la ricerca; senza scelta valgono quelle del tipo. Le loro sigle seguono il nome della celebrazione, per esempio «Messa (FR, IT)». Il calendario le mostra solo se differiscono da quelle del tipo.
 
@@ -65,6 +65,8 @@ Quando una celebrazione è creata, spostata o ripristinata mentre un'altra occup
 ## 4. Pubblicare
 
 **Pubblica** un periodo. L'anteprima elenca le celebrazioni interessate, i posti da coprire e le persone che saranno avvisate. Prima della pubblicazione, le celebrazioni sono bozze, invisibili a cantori e organisti, e nessuno è avvisato.
+
+Quando alcuni programmi del periodo sono terminati (ogni momento compilato) ma ancora in bozza, compare la casella «Pubblica anche … programmi terminati». È deselezionata. Conta solo i programmi che potete comporre, compresi quelli di celebrazioni già pubblicate. Vale per tutto il periodo, anche se deselezionate delle celebrazioni nell'elenco.
 
 ## Modificare ed eliminare
 

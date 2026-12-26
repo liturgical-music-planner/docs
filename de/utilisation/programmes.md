@@ -1,5 +1,7 @@
 # Gesangsprogramm eines Gottesdienstes
 
+*Automatische Übersetzung, Korrekturen willkommen.*
+
 Auf der Seite eines Gottesdienstes öffnet **Zusammenstellen** das Programm, ohne die Seite zu verlassen. Dafür braucht man das Recht „Programme zusammenstellen“ oder bei diesem Gottesdienst eine Stelle, deren Dienst „stellt das Programm seiner Gottesdienste zusammen“ (standardmäßig der Chorleiter, unter Dienste einstellbar).
 
 ## Zusammenstellen
@@ -36,6 +38,31 @@ Wird das Programm in einer anderen Software vorbereitet, können die Personen, d
 
 Einen Entwurf sehen nur die Personen, die Programme zusammenstellen. Ist das Programm veröffentlicht, informiert jedes Speichern, das es ändert, die eingeteilten Personen. „Wieder in den Entwurf setzen“ blendet es für das Team bis zur nächsten Veröffentlichung aus; das Team wird darüber informiert, außer wenn diese Option unter Einstellungen, Repertoire, abgewählt ist. Hat inzwischen jemand anderes das Programm geändert, meldet die Anwendung das, bevor seine Arbeit überschrieben wird.
 
+## Kopf des PDF
+
+Der Kopf des Deckblatts und des Liedblatts wird unter Einstellungen › Repertoire im Feld für die Kopfzeile der Programme geändert. Eine Zeile des Feldes ergibt eine Zeile im PDF. Leeres Feld: der ursprüngliche Kopf.
+
+| Variable | Ersetzt durch |
+|---|---|
+| `{logo}` | das Logo |
+| `{equipe}` | den Namen des Dienstes und der Organisation |
+| `{titre}` | den Gottesdienst |
+| `{celebration}` | die Feier des Tages |
+| `{date}` | Datum und Uhrzeit |
+| `{lieu}` | den Ort |
+| `{langues}` | die Sprachen des Gottesdienstes |
+| `{livret}` | die Namen der Sammlungen, aus denen die Gesänge stammen |
+
+Eine Zeile mit einer leeren Variable entfällt. Die unter „Deckblatt der Programme“ abgewählten Elemente werden aus dem Kopf entfernt.
+
+Der ursprüngliche Kopf ist kompakt: das Logo, der Name des Dienstes und der Organisation, dann Datum, Ort und Sprachen in einer Zeile.
+
+## Ein Programm exportieren
+
+Ein Programm lässt sich nur exportieren (PDF, Liedblatt, Zeitraum), wenn der Gottesdienst veröffentlicht ist und das Programm mit mindestens einem Gesang veröffentlicht oder durch ein hochgeladenes PDF ersetzt ist. Ein Entwurf oder ein leeres Programm lässt sich nicht exportieren, gleich mit welchem Konto.
+
+Fehlt nur die Veröffentlichung des Gottesdienstes, weist seine Seite die Personen darauf hin, die Programme zusammenstellen oder die Planung veröffentlichen.
+
 ## Meine Noten (PDF)
 
 Jede erwartete Person kann eine einzige Datei öffnen und herunterladen: ein Deckblatt mit dem Inhaltsverzeichnis, dann ihre Noten in der Reihenfolge. Für jeden Gesang wird ihre persönliche Ausgabe genommen, sonst die ihrem Dienst bei diesem Gottesdienst vorbehaltene, sonst die im Programm gewählte. Ein Gesang ohne Noten steht mit einem Vermerk im Inhaltsverzeichnis. Die Nummern im Inhaltsverzeichnis sind die Seiten der Datei und stehen oben rechts auf jeder Notenseite. Das Inhaltsverzeichnis behält den Verweis auf die Sammlung („Kürzel Nummer“), wenn es ihn gibt.
@@ -49,7 +76,22 @@ Nur Programm
 : Das Deckblatt ohne Noten, sichtbar für alle, die das Programm sehen.
 
 Liedblatt
-: Titel, Verweise und Notizen des Programms, ohne Liedtexte. Das Format wird unter Einstellungen › Repertoire festgelegt. Als Broschüre werden vier A5-Seiten auf Vorder- und Rückseite eines A4-Blattes im Querformat angeordnet, zum beidseitigen Drucken und Falten.
+: Das Programm vorne, mit Titeln, Verweisen und Notizen, dann die Liedtexte. Siehe [Liedblatt](#liedblatt).
+
+## Liedblatt
+
+Die erste Seite zeigt das Programm. Die folgenden Seiten bringen die Liedtexte, in der Reihenfolge des Programms. Ein zweimal eingesetzter Gesang wird nur einmal gedruckt. Ein Gesang ohne Text steht nur im Programm.
+
+Die Liedtexte sind den Personen vorbehalten, die die Noten des Gottesdienstes herunterladen können. Die anderen erhalten das Blatt nur mit dem Programm.
+
+Die Liedtexte werden so gedruckt, wie sie im Datenblatt des Gesangs stehen, auch die [aus einem PDF ausgelesenen](repertoire.md#liedtexte), die noch nicht gegengelesen sind. Lesen Sie sie vor dem Drucken.
+
+Zwei Einstellungen stehen unter Einstellungen › Repertoire:
+
+- „Liedtexte auf das Liedblatt drucken“, standardmäßig angehakt. Ist es abgewählt, enthält das Blatt nur das Programm.
+- Das Format des Liedblatts: A4 quer als Broschüre gefaltet (Standard), A4 hoch oder A5 hoch.
+
+In der Broschüre stehen zwei A5-Seiten auf jeder Seite eines A4-Blattes im Querformat. Drucken Sie beidseitig. Bei mehreren Blättern behalten Sie die Reihenfolge und falten Sie sie zusammen.
 
 ## Lesungen
 
@@ -84,5 +126,3 @@ Der Zeitraum umfasst höchstens 366 Tage. Die darin enthaltenen hochgeladenen PD
 ## Externe
 
 Über ihren Zugangslink sieht eine externe Person das veröffentlichte Programm ihrer Gottesdienste (eingeklappt, „Gesänge ansehen“ öffnet es), öffnet ihre Noten und sieht Namen und Dienste des übrigen Teams, ohne Kontaktdaten. Ein Programm in Vorbereitung zeigt „Nicht veröffentlicht“. Hat sie eine Stelle, die das Programm zusammenstellt, kann sie es auch bis zum Ende des Gottesdienstes ändern. Diese Befugnis hat jede Person, die den Link besitzt; er kann widerrufen werden und läuft ab.
-
-*Automatische Übersetzung, Korrekturen sind willkommen.*

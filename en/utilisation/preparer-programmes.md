@@ -12,7 +12,7 @@ Open **Prepare programmes** in the menu: the first service to prepare is shown. 
 - **Choose on a calendar**: tick services or days in a monthly calendar, then "Prepare the ticked services" or "View their summary";
 - in the **Month** view of the planning: "Select", tick the services, then "Prepare programmes".
 
-A programme is complete when each part of the service has a song or a text, or when an uploaded PDF replaces it.
+A programme is complete when each part of the service has a song or a text, or when an uploaded PDF replaces it. A part that reuses the score of another counts as filled when that other part has a song.
 
 ## The views
 
@@ -37,16 +37,17 @@ At the top: the liturgical day, the season, the year and the colour, then the **
 2. Search for a song by its title or lyrics.
 3. Click a song. It is placed on the part, and the next line is targeted.
 
-Songs planned for the day come first, then those of the liturgical season. Next, a song sung in the 8 weeks before the service moves down, and a song sung 5 times or more moves up. These two thresholds are set in Settings › Repertoire. Each song shows its past use, with the labels "Planned for this day", "Sung recently" and "Well known". "Show all" opens the whole repertoire.
+Songs planned for the day come first, then those of the liturgical season. Next, a song sung in the 8 weeks before the service moves down, and a song sung 5 times or more moves up. These two thresholds are set in Settings › Repertoire. Each song shows its past use, with the labels "Planned for this day", "Sung recently" and "Well known". "Show all" opens the whole repertoire. "View" opens the score in a window, with a link "Go to the song record".
 
-Above the search and under each part, the songs for the same part at the previous and next services are recalled. The application takes the closest programme of the same service type and the same kind of day: a Sunday is compared with a Sunday.
+Above the search and under each part, the songs for the same part "Before" and "After" are recalled. The application takes the closest programme of the same service type and the same kind of day: Sundays and feasts are compared with each other, and so are weekdays. An anticipated Mass counts for the day celebrated: Saturday evening counts as Sunday.
 
 **Score, starting note and order** gives access to the line's part of the service, score, note and order. "Remove the song" empties the line. "Add a line" adds one.
 
-Two aids complete the page:
+Three aids complete the page:
 
+- **Similar services that day**: copies the saved programme to the other services of the same day, type and celebration. Anticipated Masses and services whose programme is a PDF are not offered. Empty programmes are ticked in advance. A programme already filled that you tick is replaced, after confirmation; if it was published, the team is told.
 - **Meeting notes**: a text specific to the service, saved automatically, visible only to the accounts that put together this programme.
-- **Whole Mass setting**: choose a Mass setting, then "Place in this service". Its songs are placed on the matching parts. Lines already filled are kept, unless you tick "Also replace lines already filled in". This aid appears when songs have a Mass setting and a part of the service.
+- **Whole Mass setting**: choose a Mass setting, then "Place in this service". Its songs are placed on the matching parts. Lines already filled are kept, unless you tick "Also replace lines already filled in". This aid appears when songs have an [Ordinary of the Mass](repertoire.md#ordinary-of-the-mass) and a part of the service.
 
 ## Saving
 
@@ -55,6 +56,8 @@ On a draft, each choice is saved at once and nobody is told. On a programme alre
 ## Summary
 
 Click the date of a service or a box to open it in Put together. Nothing is changed in the table.
+
+If no period is chosen, the summary covers one week. Services of the same day, type and celebration share a column and a box when their programme and its state are identical.
 
 To publish several drafts, tick the services at the top of the columns, then click "Publish the ticked programmes". Each person assigned receives a single notice for all these services. No notice is sent for a service that is a draft or finished. A programme without any song cannot be ticked. A programme changed in the meantime is not published: read it again, then start over.
 

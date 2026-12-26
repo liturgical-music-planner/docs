@@ -44,7 +44,7 @@ Under **Repetition**, choose:
 - **Some days**: tick the days of the week, or use "All" or "Week" (Monday to Saturday). "Every" spaces out the weeks;
 - **Every month**: the same day of the month, the same day of the week (the 2nd Sunday) or the last one.
 
-The series stops at the "Until" date or after the number of services given. The application shows the number of services that will be created and the parts of the programme planned only on some days.
+The series stops at the "Until" date or after the number of services given. If "Until" is empty, the date used is one year after the first. The application shows the number of services that will be created and the parts of the programme planned only on some days.
 
 A single series is enough for a daily Mass: the programme and positions of each date follow the type's settings for that day.
 
@@ -52,7 +52,7 @@ In a series of Masses, no service is created on Good Friday or Holy Saturday, un
 
 [Standing assignments](attribution.md#standing-assignments) fill the empty positions of new services.
 
-The values of the chosen type (duration, number of people needed, standard programme) are shown as placeholder text. A value you type applies to the whole series; for the standard programme, tick at least one part of the service. In the planning, clicking an empty box opens the creation form with the date, type and time filled in.
+The values of the chosen type (duration, number of people needed, standard programme) are shown as placeholder text. A value you type applies to the whole series; for the standard programme, tick at least one part of the service. The time is never suggested: type it. In the planning, the "+" of a box opens the creation form with the date and type filled in.
 
 When the option "services in several languages" is unticked, languages are neither asked for nor shown. When it is ticked, the **languages** are ticked in the list of the "+ Languages" button, which can be searched; if none is chosen, those of the type apply. Their initials follow the name of the service, for example "Mass (FR, IT)". The planning shows them only if they differ from those of the type.
 
@@ -65,6 +65,9 @@ When a service is created, moved or reinstated while another occupies the same p
 ## 4. Publishing
 
 **Publish** a period. The preview lists the services concerned, the roles to be filled and the people who will be told. Before publication, services are drafts, invisible to cantors and organists, and nobody is told.
+
+When some programmes of the period are finished (every part filled) but still drafts, the box "Also publish … finished programmes" appears. It is unticked. It counts only the programmes you can put together, including those of services already published. It applies to the whole period chosen.
+
 
 ## Editing and deleting
 

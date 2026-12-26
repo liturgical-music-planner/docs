@@ -22,6 +22,18 @@ docker compose up -d
 
 Il database viene inizializzato all'avvio.
 
+### Account del database
+
+Su una nuova installazione, l'applicazione usa l'account PostgreSQL `lmp`, senza permessi di amministrazione. Per amministrare PostgreSQL:
+
+```
+docker compose exec base psql -U postgres
+```
+
+L'account `postgres` non ha password. Serve solo dall'interno del contenitore `base`.
+
+Un aggiornamento non chiede nulla e non cambia gli account di un'installazione esistente. Questa ottiene l'account senza permessi di amministrazione solo se [ripristinate il suo backup](sauvegardes.md#dal-browser-su-unistanza-nuova) su un'installazione nuova.
+
 ## 3. Seguire la procedura guidata di installazione
 
 Aprite l'indirizzo indicato in `URL_PUBLIQUE`. È [accettato](configuration.md#dominio-accettato) solo questo dominio. Finché non esiste alcun account, ogni pagina porta alla procedura guidata.
@@ -32,15 +44,24 @@ Chiede per prima cosa il codice di installazione: il valore di `JETON_INSTALLATI
 docker compose logs app
 ```
 
-Passaggi:
+```{warning}
+Il codice di installazione equivale a un accesso al server. Non condividetelo mai.
+```
 
-1. account amministratore, che dispone di tutti i permessi;
-2. nome dell'organizzazione e fuso orario;
-3. server di posta, facoltativo. «Verifica la connessione» e «Invia una prova» controllano quanto inserito, come in Impostazioni › Server di posta;
-4. calendario liturgico, facoltativo: importare il calendario di base e [confrontarlo ogni giorno con AELF](../utilisation/calendrier-liturgique.md#confrontare-con-aelf);
-5. fine.
+La procedura guidata pone una domanda per schermata. Propone prima «Nuova installazione» o «[Ripristina un backup](sauvegardes.md#dal-browser-su-unistanza-nuova)», poi chiede il codice.
 
-Dopo la creazione dell'account, la procedura guidata risponde 404 a qualsiasi altra persona. Se la interrompete, completate le impostazioni nel menu Impostazioni.
+Per una nuova installazione, chiede poi:
+
+1. il vostro nome e cognome;
+2. il vostro indirizzo e-mail;
+3. la vostra password. L'account amministratore, che dispone di tutti i permessi, è creato a questo passaggio;
+4. il nome dell'organizzazione;
+5. la lingua;
+6. il fuso orario.
+
+Nell'ultima schermata, «Configura l'istanza» apre l'[assistente di configurazione](../administration/reglages.md#assistente-di-configurazione). «Più tardi» porta alla pagina iniziale. Il server di posta e il calendario liturgico si impostano nell'assistente di configurazione o nelle impostazioni.
+
+Dopo la creazione dell'account, la procedura guidata di installazione risponde 404 a qualsiasi altra persona. Se la interrompete, completate le impostazioni nel menu Impostazioni.
 
 ## 4. Controllare
 

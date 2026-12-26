@@ -1,10 +1,10 @@
 # Instellingen van de installatie
 
-De pagina **Instellingen** toont een kaart per rubriek. ‘Overzicht’ staat vooraan. De andere kaarten zijn gegroepeerd: Toepassing, Modules, Personen en gegevens, Verzendingen, Onderhoud. De link naar de configuratie-assistent staat onderaan de pagina.
+De pagina **Instellingen** toont een kaart per rubriek. ‘Overzicht’ staat vooraan. De andere kaarten zijn gegroepeerd: Toepassing, Modules, Personen en gegevens, Verzendingen, Onderhoud. Beheerders hebben bovendien vooraan de kaart ‘De configuratieassistent opnieuw starten’.
 
 Klik op een kaart om haar pagina te openen. Het veld ‘Een instelling zoeken’ vindt een rubriek of een instelling op naam of op verwante woorden en leidt naar haar pagina.
 
-Elke rubriek heeft een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Taal en kalender’, ‘Personen en bevestigingen’, ‘E-mails’, ‘Persoonsgegevens’, ‘Beveiliging’, ‘Logboek en foutopsporing’ en ‘Nieuwe versies’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘E-mailserver’ en ‘Back-ups’.
+Aan elke rubriek is een recht verbonden: u kunt iemand ‘Identiteit’ toevertrouwen zonder hem de rest te geven. ‘Taal en kalender’, ‘Personen en bevestigingen’, ‘E-mails’, ‘Persoonsgegevens’, ‘Beveiliging’, ‘Logboek en foutopsporing’ en ‘Nieuwe versies’ delen hetzelfde recht. Beheerders hebben daarnaast ‘Overzicht’, ‘[Configuratie-assistent](#configuratie-assistent)’, ‘E-mailserver’ en ‘Back-ups’.
 
 | Rubriek | Inhoud |
 |---|---|
@@ -12,13 +12,38 @@ Elke rubriek heeft een eigen recht: u kunt iemand ‘Identiteit’ toevertrouwen
 | Taal en kalender | Taal van de toepassing, begindag van de week van nieuwe accounts, tijdzone, talen van de vieringen, AELF-zone en vergelijking van de kalender. |
 | Personen en bevestigingen | Volgorde van de personen (naam of voornaam), ‘Schrijven aan’, acties die een bevestiging vragen. |
 | Planning | Manier van toewijzen, meerdere taken per persoon, belastingregels, termijnen voor dringendheid en herinneringen, geldigheidsduur van de links van externen (standaard 90 dagen). |
-| Repertoire | Behoud van de laatste partituur van een al gezongen lied, maximale grootte van een PDF (standaard 500 MB, hoogstens 1 000), formaat van het zangblad (standaard liggend A4 gevouwen als boekje, of staand A4 of A5), import van de referenties van de lezingen, waarschuwing van het team als een programma weer concept wordt, inhoud van het voorblad. |
+| Repertoire | Behoud van de laatste partituur van een al gezongen lied, maximale grootte van een PDF (standaard 500 MB, hoogstens 1 000), formaat van het zangblad (standaard liggend A4 gevouwen als boekje, of staand A4 of A5), liedteksten op het zangblad (standaard aan), import van de referenties van de lezingen, waarschuwing van het team als een programma weer concept wordt, inhoud van het voorblad, [koptekst van de programma's](../utilisation/programmes.md#koptekst-van-de-pdf), [voorblad van de eigen bundels](../utilisation/repertoire.md#voorblad). |
 | Orgels | Rechtstreekse reservering of na goedkeuring (apart ingesteld voor gebruikers en externen), overlappingen, tijd vóór en na een viering (standaard 20 en 0 minuten), termijn voor herinneringen aan onderhoud (30 dagen). |
 | E-mails | Opmaak, voettekst, teksten en verzendingen van de e-mails. |
 | Persoonsgegevens | Wettelijke pagina's, toestemming, bewaartermijnen. |
 | Beveiliging | Verplichte tweestapsverificatie. |
 | Logboek en foutopsporing | Niveau van het logboek, bewaartermijn per niveau, debugkopie van de e-mails. |
 | Nieuwe versies | Zoeken naar nieuwe versies en aangekondigde versies. |
+
+Alleen een beheerder kan de taal van de toepassing, de tijdzone, de verplichte tweestapsverificatie en de instellingen voor nieuwe versies wijzigen.
+
+## Configuratie-assistent
+
+De configuratie-assistent stelt de vragen een voor een en bereidt daarna de instellingen en een deel van de inhoud voor. Hij is voorbehouden aan beheerders. Open hem via de kaart ‘De configuratieassistent opnieuw starten’ bij Instellingen, of aan het einde van de [installatie](../installation/docker-compose.md). U kunt hem op elk moment opnieuw starten.
+
+De vragen gaan over:
+
+- de naam, het logo en de kleur;
+- de locaties, de taken, de gebruikelijke vieringen en het aantal personen bij elke viering;
+- de toewijzingen, de belastinggrenzen, de herinneringen, de externen en de minderjarigen;
+- de voorbereiding van de liederen, de orgels en de liturgische kalender;
+- de e-mailserver en de back-ups;
+- de contactpersoon voor persoonsgegevens, de bewaartermijnen en de wettelijke vermeldingen.
+
+‘Overslaan’ laat een vraag onbeantwoord. ‘Vorige’ keert terug naar de vorige vraag. ‘Beginnen’ start opnieuw zonder de vorige antwoorden.
+
+Het laatste scherm somt de wijzigingen op. **Niets wordt opgeslagen vóór ‘Toepassen’**, behalve de e-mailserver en de back-ups: die twee schermen leiden naar hun instellingenpagina, waar meteen wordt opgeslagen.
+
+De assistent verwijdert niets. Locaties en taken kunnen worden hernoemd of toegevoegd.
+
+De gebruikelijke vieringen maken de ontbrekende soorten vieringen aan. De planning wordt alleen voorbereid als u daarom vraagt met ‘Ook de planning voorbereiden’: 4, 13, 26 of 52 weken, in concept. Bestaande vieringen worden niet verdubbeld.
+
+De bewaartermijnen wissen niets zolang het wissen niet is bevestigd bij Instellingen › Persoonsgegevens.
 
 ## Identiteit
 
@@ -42,7 +67,7 @@ Iedereen kan in zijn profiel zijn begindag van de week wijzigen (maandag of zond
 
 ### Taal van de toepassing
 
-De toepassing bestaat in het Frans, Italiaans, Spaans, Engels, Duits en Nederlands. De beheerder kiest de ‘Taal van de toepassing’ in de installatieassistent, in de stap ‘Organisatie’, en daarna bij Instellingen › Taal en kalender. Iedereen kan in [Mijn profiel](../utilisation/menu.md) een andere kiezen.
+De toepassing bestaat in het Frans, Italiaans, Spaans, Engels, Duits en Nederlands. De beheerder kiest de ‘Taal van de toepassing’ in de installatieassistent, en daarna bij Instellingen › Taal en kalender. Iedereen kan in [Mijn profiel](../utilisation/menu.md) een andere kiezen.
 
 Pagina's die zonder aanmelding worden geopend, ook de privélinks, volgen de taal van de browser. Als de toepassing die niet kent, gebruiken ze de taal die de beheerder heeft ingesteld. Meldingen en e-mails vertrekken in de taal van de ontvanger.
 
@@ -54,11 +79,19 @@ De teksten van AELF blijven in het Frans. De vertalingen zijn automatisch, verbe
 
 Met het vakje ‘vieringen in meerdere talen’ kunt u de talen van elke viering en elke soort viering kiezen. Is het uitgevinkt (het geval bij een nieuwe installatie), dan worden de talen niet gevraagd en niet getoond, en krijgt elke nieuwe viering de ‘Taal van de vieringen’ die eronder is gekozen. Al genoteerde talen blijven behouden. Als u het vakje aanvinkt, krijgen de soorten vieringen zonder taal deze taal. Het repertoire valt er niet onder. Na een update is het vakje aangevinkt.
 
-### AELF en nieuwe versies
+### AELF
 
 De **zone van de AELF-kalender** (standaard Frankrijk) dient voor de [lezingen](../utilisation/programmes.md#lezingen-van-aelf) en de [liturgische kalender](../utilisation/calendrier-liturgique.md#vergelijken-met-aelf). De dagelijkse vergelijking van de kalender met AELF staat standaard aan.
 
+## Beveiliging
+
+De tweestapsverificatie kan vrijwillig of verplicht zijn. Zie [Tweestapsverificatie](double-authentification.md).
+
+## Nieuwe versies
+
 De toepassing zoekt eenmaal per dag in de openbare lijst van versies op GitHub of er een nieuwe versie is gepubliceerd, zonder gegevens van de installatie te versturen. Vink ‘elke dag nagaan of er een nieuwe versie gepubliceerd is’ uit om dat te stoppen.
+
+De keuze van de aangekondigde versies (Stabiel, Bèta of Alfa) verandert alleen welke versies en welke te kopiëren opdrachten het overzicht toont. Niets wordt vanzelf geïnstalleerd. Bèta en alfa dienen om te testen.
 
 ## Planning
 
@@ -127,24 +160,35 @@ Alleen voor beheerders. Zonder server vertrekt er geen enkele e-mail.
 | Veld | Inhoud |
 |---|---|
 | Server | Naam van de SMTP-server. Leeg: er wordt niets verstuurd. |
-| Poort | Standaard 587. 465 gebruikt SSL; op de andere poorten wordt TLS ingeschakeld als er een gebruikersnaam is opgegeven. |
+| Poort | Standaard 587. 465 gebruikt SSL; op de andere poorten wordt TLS ingeschakeld als er een gebruikersnaam of een certificaat van een certificeringsinstantie is opgegeven. |
 | Gebruikersnaam | Niet verplicht. |
 | Wachtwoord | Versleuteld in de database, nooit opnieuw getoond. Leeg: het opgeslagen wachtwoord blijft. Als de server of de poort verandert, moet u het opnieuw invoeren of wissen. |
 | Afzender | Een adres, of `Nom <adresse>`. Leeg: de gebruikersnaam, anders `webmaster@localhost`. |
+| Certificaat van de certificeringsinstantie | Niet verplicht, in PEM-formaat. Zie hieronder. |
 
-‘De verbinding testen’ controleert de verbinding en de aanmelding met wat u hebt ingevoerd. ‘Een test versturen’ stuurt een e-mail naar het adres van het aangemelde account. Deze twee knoppen slaan niets op en delen de testlimiet van ‘De verzendingen testen’. De drie acties vragen het wachtwoord van het account.
+Vul **Certificaat van de certificeringsinstantie** alleen in als een interne instantie het certificaat van de server heeft uitgegeven. Plak het certificaat van die instantie, van `-----BEGIN CERTIFICATE-----` tot `-----END CERTIFICATE-----`, zonder privésleutel. Het komt bij de gebruikelijke instanties, alleen voor de e-mails. De verbinding is dan altijd versleuteld, ook zonder gebruikersnaam.
 
-## Debugkopie
+‘De verbinding testen’ controleert met wat u hebt ingevoerd de verbinding, de aanmelding en of de server de afzender en uw adres aanvaardt. Er vertrekt geen bericht. ‘Een test versturen’ stuurt een e-mail naar het adres van het aangemelde account. Deze twee knoppen slaan niets op en delen de testlimiet van ‘De verzendingen testen’. De drie acties vragen het wachtwoord van het account.
+
+## Logboek en foutopsporing
+
+Zie [Logboek](journal.md) voor de niveaus en de bewaring.
+
+### Debugkopie
 
 Voor deze instelling (Instellingen › Logboek en foutopsporing) is het recht ‘De debugkopie van de e-mails instellen’ nodig, dat alleen beheerders hebben. Het opgegeven adres krijgt een verborgen kopie van de orgel-e-mails, nooit van die over accounts (codes, toegangslinks, vergeten wachtwoord). Standaard is het leeg. Een balk in de instellingen meldt de kopie; elke wijziging van het adres en elke kopie worden in het logboek geschreven.
 
 ## Overzicht
 
-Alleen voor beheerders; het is het eerste tabblad, dat ‘Instellingen’ opent. Het somt de waarschuwingen over beveiliging en configuratie op, van ernstig naar minder ernstig (fout, waarschuwing, informatie): debuggen, geheime sleutel en wachtwoord van de database, HTTPS, openbaar adres en proxy's, e-mails, tweestapsverificatie en aantal beheerders, back-ups en `pg_dump`, migraties, map en ruimte van de bestanden, automatisch wissen van gegevens. Alleen de gevonden problemen worden getoond, en elk heeft zijn [uitlegpagina](../verifications/index.md).
+Alleen voor beheerders; het is de eerste kaart van de instellingen. Het somt de waarschuwingen over beveiliging en configuratie op, van ernstig naar minder ernstig (fout, waarschuwing, informatie): debuggen, geheime sleutel en wachtwoord van de database, HTTPS, openbaar adres en proxy's, e-mails, tweestapsverificatie en aantal beheerders, back-ups en `pg_dump`, migraties, map en ruimte van de bestanden, automatisch wissen van gegevens. Alleen de gevonden problemen worden getoond, en elk heeft zijn [uitlegpagina](../verifications/index.md).
 
 Het onderdeel ‘Versie van de toepassing’ toont de geïnstalleerde versie. Als er een recentere is, toont het de nieuwigheden en de opdrachten die u kopieert om [bij te werken](../installation/mise-a-jour.md). De toepassing werkt zichzelf nooit bij. Alfa- en bètaversies worden alleen voorgesteld aan een installatie die er al een gebruikt.
 
 ‘De verzendingen testen’ stuurt een test-e-mail naar de aangemelde beheerder en test de back-uplocaties (5 tests per 10 minuten). Alleen de pagina tonen neemt met geen enkele dienst contact op.
+
+## Verbonden assistenten (MCP)
+
+Pagina voorbehouden aan beheerders, onder Onderhoud. Ze activeert de [connector voor assistenten](assistants.md), die standaard uit staat.
 
 ## Back-ups
 

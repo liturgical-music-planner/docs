@@ -183,6 +183,16 @@ After a restore, even an interrupted one, sending is suspended: no backup is mad
 
 The locations and passphrase revert to those of the date of the backup. On the real instance, check the locations in Settings › Backups, then click "Resume sending" and type your sign-in password. On a test copy, [remove them](#on-a-test-copy).
 
+## From the browser, on a new instance
+
+While no account exists, the [installation wizard](docker-compose.md) offers "Restore a backup". It asks for the installation token, the `lmp-….sauvegarde` file and the passphrase.
+
+- First copy over the `CLE_SECRETE` from the old `.env`. Without it, the service passwords and app-based two-factor authentication are lost.
+- The file is limited to 2 GB. The server must have at least four times its size in free space. Beyond that, use the [command](#on-a-new-server).
+- The uploaded-files folder must be empty.
+
+Then sign in with an account from the backup, and [resume sending](#resume-sending).
+
 ## On a new server
 
 1. Install Docker and get `compose.yaml`.
@@ -213,4 +223,4 @@ Also give the copy its own backup folder (`DOSSIER_HOTE_SAUVEGARDES`) if it is o
 
 ## After a restore
 
-Automatic data erasure is run again. Redo any manual anonymisations and erasures made after the date of the backup. All users must sign in again.
+Automatic data erasure is run again. Redo any manual anonymisations and erasures made after the date of the backup. All users must sign in again. [Assistants](../administration/assistants.md) lose their access: each administrator must authorise theirs again.

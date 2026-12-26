@@ -36,6 +36,31 @@ Als het programma in een ander programma is gemaakt, kunnen wie de programma's s
 
 Een concept is alleen zichtbaar voor wie samenstelt. Zodra het programma gepubliceerd is, verwittigt elke opslag die het wijzigt de toegewezen personen. ‘Terug naar concept’ verbergt het voor het team tot de volgende publicatie; het team wordt daarvan verwittigd, behalve als deze optie is uitgevinkt bij Instellingen, Repertoire. Als iemand anders het programma intussen heeft gewijzigd, meldt de toepassing dat voordat zijn werk wordt overschreven.
 
+## Koptekst van de PDF
+
+De koptekst van het voorblad en van het zangblad wijzigt u bij Instellingen › Repertoire, veld van de koptekst van de programma's. Een regel van het veld geeft een regel van de PDF. Leeg veld: de oorspronkelijke koptekst.
+
+| Variabele | Vervangen door |
+|---|---|
+| `{logo}` | het logo |
+| `{equipe}` | de naam van de dienst en van de organisatie |
+| `{titre}` | de viering |
+| `{celebration}` | de liturgische viering van de dag |
+| `{date}` | de datum en het uur |
+| `{lieu}` | de locatie |
+| `{langues}` | de talen van de viering |
+| `{livret}` | de namen van de bundels waaruit de liederen komen |
+
+Een regel met een lege variabele verdwijnt. De elementen die bij ‘Voorblad van de programma's’ zijn uitgevinkt, worden uit de koptekst gehaald.
+
+De oorspronkelijke koptekst is compact: het logo, de naam van de dienst en van de organisatie, daarna de datum, de locatie en de talen op één regel.
+
+## Een programma exporteren
+
+Een programma kan alleen worden geëxporteerd (PDF, zangblad, periode) als de viering gepubliceerd is en het programma gepubliceerd is met minstens een lied, of vervangen door een verzonden PDF. Een concept of een leeg programma wordt niet geëxporteerd, met welk account ook.
+
+Als alleen de publicatie van de viering ontbreekt, herinnert haar pagina daaraan wie de programma's samenstelt of de planning publiceert.
+
 ## Programma's van een periode
 
 Op de pagina van de planning bundelt **Programma's (PDF)** de programma's van een periode in één bestand, zonder de partituren. De voorgestelde datums zijn die van de getoonde week of maand.
@@ -65,7 +90,22 @@ Alleen het programma
 : Het voorblad zonder partituren, zichtbaar voor wie het programma ziet.
 
 Zangblad
-: Titels, referenties en notities van het programma, zonder de liedteksten. Het formaat stelt u in bij Instellingen › Repertoire. Als boekje staan vier A5-pagina's op beide zijden van een liggend A4-blad, dubbelzijdig af te drukken en te vouwen.
+: Het programma op de voorpagina, met titels, referenties en notities, daarna de liedteksten. Zie [Zangblad](#zangblad).
+
+## Zangblad
+
+De eerste pagina herneemt het programma. De volgende pagina's geven de liedteksten, in de volgorde van het programma. Een lied dat twee keer voorkomt, wordt maar één keer gedrukt. Een lied zonder tekst staat alleen in het programma.
+
+De liedteksten zijn voorbehouden aan wie de partituren van de viering kan downloaden. De anderen krijgen het blad met alleen het programma.
+
+De teksten worden gedrukt zoals ze in de fiche van het lied staan, ook teksten die [uit een PDF zijn uitgelezen](repertoire.md#liedteksten) en nog niet nagelezen. Lees ze na vóór het drukken.
+
+Twee instellingen staan bij Instellingen › Repertoire:
+
+- het vakje om de liedteksten op het zangblad te drukken, standaard aangevinkt. Uitgevinkt bevat het blad alleen het programma.
+- Het formaat van het zangblad: liggend A4 gevouwen als boekje (standaard), staand A4 of staand A5.
+
+Als boekje staan twee A5-pagina's op elke zijde van een liggend A4-blad. Druk dubbelzijdig af. Zijn er meerdere bladen, houd ze dan op volgorde en vouw ze samen.
 
 ## Lezingen
 

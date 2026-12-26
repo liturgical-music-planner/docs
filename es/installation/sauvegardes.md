@@ -183,6 +183,16 @@ Después de una restauración, aunque se haya interrumpido, los envíos quedan s
 
 Las ubicaciones y la frase secreta vuelven a ser las de la fecha de la copia. En la instancia real, compruebe las ubicaciones en Ajustes › Copias de seguridad, pulse «Reanudar los envíos» y escriba su contraseña de conexión. En una copia de prueba, [retírelas](#en-una-copia-de-prueba).
 
+## Desde el navegador, en una instancia nueva
+
+Mientras no exista ninguna cuenta, el [asistente de instalación](docker-compose.md) propone «Restaurar una copia de seguridad». Pide el token de instalación, el archivo `lmp-….sauvegarde` y la frase secreta.
+
+- Copie primero la `CLE_SECRETE` del antiguo `.env`. Sin ella, se pierden las contraseñas de los servicios y la autenticación en dos pasos por aplicación.
+- El archivo está limitado a 2 GB. El servidor debe tener libre al menos cuatro veces su tamaño. Por encima, use el [comando](#en-un-servidor-nuevo).
+- La carpeta de los archivos enviados debe estar vacía.
+
+Conéctese después con una cuenta de la copia y [reanude los envíos](#reanudar-los-envíos).
+
 ## En un servidor nuevo
 
 1. Instale Docker y recupere `compose.yaml`.
@@ -213,4 +223,4 @@ Dé además a la copia su propia carpeta de copias de seguridad (`DOSSIER_HOTE_S
 
 ## Después de una restauración
 
-El borrado automático de datos se vuelve a lanzar. Repita las anonimizaciones y borrados manuales posteriores a la fecha de la copia. Todos los usuarios deben volver a conectarse.
+El borrado automático de datos se vuelve a lanzar. Repita las anonimizaciones y borrados manuales posteriores a la fecha de la copia. Todos los usuarios deben volver a conectarse. Los [asistentes](../administration/assistants.md) pierden el acceso: cada administrador debe autorizar de nuevo los suyos.

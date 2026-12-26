@@ -1,6 +1,6 @@
 # Taken toewijzen
 
-Op deze pagina wijst u personen toe aan meerdere vieringen, bijvoorbeeld tijdens een vergadering. U hebt het recht om toe te wijzen nodig. Open ze via **Taken toewijzen** in het menu, of via **Taken toewijzen** op de planning, voor de getoonde periode.
+Op deze pagina wijst u personen toe aan meerdere vieringen, bijvoorbeeld tijdens een vergadering. U hebt het recht om toe te wijzen nodig. Open ze via **Taken toewijzen** op de planning, voor de getoonde periode. Ze staat niet in het menu.
 
 Elke keuze wordt meteen opgeslagen. Niemand wordt verwittigd vóór de knop **Verwittigen**. De regels voor het [toewijzen](affecter.md) zijn dezelfde als op de pagina van een viering.
 
@@ -30,13 +30,16 @@ De knop met het aantal in te vullen taken markeert die taken. ‘?’ na een naa
 
 ### Belasting
 
-**Belasting in de periode** toont het aantal vieringen van elke persoon voor een taak, en de overschreden [belastingregels](affecter.md#belastingregels). Met **Belasting: rol** kiest u de taak. Met **Belasting: weergave** kiest u ‘Balken’ of ‘Tabel per week’.
+In de weergave Rooster toont **Belasting in de periode** met balken het aantal vieringen van elke persoon voor een taak, en de overschreden [belastingregels](affecter.md#belastingregels). Met **Belasting: rol** kiest u de taak.
 
 ## Per persoon
 
 1. Kies de **Taak**.
 2. Klik op een persoon in de lijst. Een balk toont zijn aantal vieringen in de periode.
-3. Klik in de maandkalender op een viering om de persoon erin te zetten of eruit te halen.
+3. De vieringen zijn gegroepeerd per tijdslot, dat wil zeggen een weekdag en een uur, bijvoorbeeld elke dinsdag om 10.00 uur. ‘Overal invullen’ wijst de persoon toe op de data van het tijdslot waar dat kan. ‘Overal verwijderen’ haalt hem na bevestiging van zijn data weg. Beide gelden voor de getoonde periode.
+4. Open een tijdslot voor de uitzonderingen: een klik op een datum zet de persoon erin of haalt hem eruit.
+
+Tijdsloten die in de periode weinig voorkomen, zijn ingeklapt onder ‘Andere tijdsloten’.
 
 | Teken | Betekenis |
 |---|---|
@@ -57,7 +60,7 @@ Een snelkeuze wijst de persoon toe aan meerdere komende vieringen: een hele reek
 
 Een gewoonte onthoudt dat een persoon een taak vervult, bijvoorbeeld bij de mis van dinsdag om 10 uur. Ze vult vooraf de lege plaatsen van de komende vieringen in, ook van vieringen die later worden aangemaakt. Ze vervangt niemand. Elke datum wordt zoals een andere toewijzing bevestigd.
 
-Maak ze aan in de weergave Per persoon, onder **Gewoonten**, met ‘Nieuwe gewoonte’: persoon, functie, soort viering, dag, uur, begindatum en, als u wilt, einddatum. De knop ‘Als gewoonte bewaren’ van een snelkeuze ‘Elke … om …’ vult deze velden in.
+Maak ze aan in de weergave Per persoon, onder **Gewoonten**, met ‘Nieuwe gewoonte’: persoon, functie, soort viering, dag, uur, begindatum en, als u wilt, einddatum. De link ‘Als gewoonte bewaren’ van een tijdslot vult deze velden in.
 
 - De lijst toont de komende data zonder de persoon, met de reden (een afwezigheid bijvoorbeeld).
 - ‘Wijzigen’ verandert de bedoelde data. De persoon en de functie veranderen niet: maak een andere gewoonte aan.

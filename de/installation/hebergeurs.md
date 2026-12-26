@@ -1,6 +1,8 @@
 # Bei einem Hosting-Anbieter installieren
 
-Anleitungen für einige französische und europäische Anbieter, von der einfachsten zur technischsten sortiert.
+*Automatische Übersetzung, Korrekturen willkommen.*
+
+Anleitungen für einige französische und europäische Anbieter, für ein Synology-NAS und für den Dienst Elestio.
 
 ```{warning}
 Diese Anleitungen wurden nicht mit LMP getestet; sie stammen aus der Dokumentation der Anbieter, deren Oberflächen sich geändert haben können.
@@ -8,9 +10,9 @@ Diese Anleitungen wurden nicht mit LMP getestet; sie stammen aus der Dokumentati
 
 ## Was in jedem Fall nötig ist
 
-- Ein VPS mit Docker Compose und dauerhaften Volumes.
-- Ein Domainname mit einem DNS-A-Eintrag auf den Server, und offene Ports 80 und 443.
-- Eine Datei `.env` mit `BASE_MDP`, `CLE_SECRETE`, `COMPOSE_PROFILES=https`, `DOMAINE` und `URL_PUBLIQUE`. Der [Generator](docker-compose.md) erzeugt sie, und jede Variable ist unter [Konfiguration](configuration.md) beschrieben.
+- Eine Maschine oder ein Dienst, der Docker Compose mit dauerhaften Volumes ausführt: VPS, NAS oder verwalteter Dienst.
+- Ein Domainname, der auf diese Maschine zeigt, und offene Ports 80 und 443.
+- Eine Datei `.env` mit `BASE_MDP`, `CLE_SECRETE` und `URL_PUBLIQUE`, dazu `COMPOSE_PROFILES=https` und `DOMAINE` für das integrierte HTTPS. Der [Generator](docker-compose.md) erzeugt sie, und jede Variable ist unter [Konfiguration](configuration.md) beschrieben.
 - Für die E-Mails ein externer SMTP-Dienst auf Port 587, in der Anwendung eingestellt.
 
 ## Auswählen
@@ -22,6 +24,8 @@ Diese Anleitungen wurden nicht mit LMP getestet; sie stammen aus der Dokumentati
 | [Scaleway](#scaleway) | Frankreich | SSH |
 | [Infomaniak](#infomaniak) | Schweiz | SSH, Docker zu installieren |
 | [Hetzner](#hetzner) | Deutschland | SSH |
+| [Synology-NAS](#synology-nas) | bei Ihnen | ohne Befehlszeile, Netzwerkeinstellungen nötig |
+| [Elestio](#elestio) | verwalteter Server | ohne Befehlszeile |
 
 ## Hostinger
 
@@ -69,7 +73,35 @@ Quelle (auf Englisch): [Ports in der Firewall öffnen](https://www.infomaniak.co
 
 Quellen (auf Englisch): [Anwendung Docker CE](https://docs.hetzner.com/cloud/apps/list/docker-ce), [häufige Fragen](https://docs.hetzner.com/cloud/servers/faq/).
 
+## Synology-NAS
+
+Ab DSM 7.2 erstellt Container Manager ein Projekt aus einer Datei `compose.yaml`.
+
+Unsere Datei verlangt Docker Compose 2.23.1 oder neuer. Enthält Container Manager eine ältere Version, lehnt er sie ab.
+
+DSM belegt bereits die Ports 80 und 443. Aktivieren Sie das integrierte HTTPS nicht: Lassen Sie `COMPOSE_PROFILES` leer. HTTPS läuft über den Reverse-Proxy von DSM. Diese Einstellung ist noch zu prüfen.
+
+1. Installieren Sie Container Manager.
+2. Legen Sie `compose.yaml` und die Datei `.env` in denselben Ordner des NAS. In `.env` ist `URL_PUBLIQUE` die Adresse Ihrer Domain mit `https://`.
+3. Erstellen Sie unter **Container Manager > Projekt** ein Projekt aus diesem Ordner. Prüfen Sie, dass die Variablen aus `.env` übernommen werden.
+4. Leiten Sie im Reverse-Proxy von DSM Ihre Domain über HTTPS auf `http://localhost:8000`. Der Proxy muss die unter [Eigener Proxy](proxy-https.md#eigener-proxy) beschriebenen Bedingungen erfüllen, vor allem bei den Headern und der Größe der Uploads.
+5. Leiten Sie an Ihrem Router die Ports 80 und 443 an das NAS weiter.
+
+Verwenden Sie für die E-Mails einen externen SMTP-Dienst auf Port 587.
+
+Quellen: [Versionshinweise zu Container Manager](https://www.synology.com/fr-fr/releaseNote/ContainerManager), [Paket Container Manager](https://www.synology.com/fr-fr/dsm/packages/ContainerManager), [Let's-Encrypt-Zertifikat lässt sich nicht holen oder erneuern](https://kb.synology.com/en-us/DSM/tutorial/What_should_I_do_if_cannot_add_renew_lets_encrypt) (auf Englisch).
+
+## Elestio
+
+Elestio stellt eine Datei `compose.yaml` unverändert auf einem von ihm verwalteten Server bereit, ohne Befehlszeile. LMP wurde dort nicht ausprobiert; die Einstellung von HTTPS und der Variablen aus `.env` ist noch zu prüfen.
+
+Der eingebaute Dienst zum E-Mail-Versand ist begrenzt. Sehen Sie einen externen SMTP-Dienst vor.
+
+Quellen (auf Englisch): [Bereitstellung eines Compose](https://elest.io/cicd), [E-Mails](https://docs.elest.io/platform/security/smtp/), [Preise](https://elest.io/pricing).
+
 ## Ungeeignete Hosting-Angebote
 
 - Scalingo: Die Dateien werden [beim Neustart gelöscht](https://doc.scalingo.com/platform/app/filesystem).
 - Clever Cloud im Docker-Modus: [weder Compose noch Dateispeicher](https://www.clever.cloud/developers/doc/deploy/applications/docker/).
+- o2switch, Shared-Hosting: [kein Docker](https://faq.o2switch.fr/guides/webmastering/connexion-ssh/).
+- alwaysdata, Shared-Hosting: [Docker ist der privaten Cloud vorbehalten](https://help.alwaysdata.com/fr/docs/developpement/docker/).

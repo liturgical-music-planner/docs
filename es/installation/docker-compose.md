@@ -22,25 +22,44 @@ docker compose up -d
 
 La base de datos se inicializa al arrancar.
 
+### Cuentas de la base de datos
+
+En una instalación nueva, la aplicación usa la cuenta PostgreSQL `lmp`, sin permiso de administración. Para administrar PostgreSQL:
+
+```
+docker compose exec base psql -U postgres
+```
+
+La cuenta `postgres` no tiene contraseña. Solo sirve desde el contenedor `base`.
+
+Una actualización no pide nada y no cambia las cuentas de una instalación existente. Esta solo obtiene la cuenta sin permisos de administración si [restaura su copia de seguridad](sauvegardes.md#desde-el-navegador-en-una-instancia-nueva) en una instalación nueva.
+
 ## 3. Seguir el asistente de instalación
 
 Abra la dirección indicada en `URL_PUBLIQUE`. Solo se [acepta](configuration.md#dominio-aceptado) este dominio. Mientras no exista ninguna cuenta, cualquier página lleva al asistente.
 
-Primero pide el token de instalación: el valor de `JETON_INSTALLATION` en `.env` (el generador lo crea y lo muestra) o, si está vacío, el token que muestra:
+```{warning}
+El token de instalación equivale a un acceso al servidor. No lo comparta nunca.
+```
+
+El asistente hace una pregunta por pantalla. Primero propone «Instalación nueva» o «[Restaurar una copia de seguridad](sauvegardes.md#desde-el-navegador-en-una-instancia-nueva)» y después pide el token: el valor de `JETON_INSTALLATION` en `.env` (el generador lo crea y lo muestra) o, si está vacío, el token que muestra:
 
 ```
 docker compose logs app
 ```
 
-Pasos:
+Para una instalación nueva, pide a continuación:
 
-1. cuenta de administrador, que dispone de todos los permisos;
-2. nombre de la organización y zona horaria;
-3. servidor de correo, opcional. «Probar la conexión» y «Enviar una prueba» comprueban lo escrito, como en Ajustes › Servidor de correo;
-4. calendario litúrgico, opcional: importar el calendario de base y [compararlo cada día con AELF](../utilisation/calendrier-liturgique.md#comparar-con-aelf);
-5. fin.
+1. su nombre y sus apellidos;
+2. su dirección de correo;
+3. su contraseña. La cuenta de administrador, que dispone de todos los permisos, se crea en este paso;
+4. el nombre de la organización;
+5. el idioma;
+6. la zona horaria.
 
-Después de crear la cuenta, el asistente responde 404 a cualquier otra persona. Si lo interrumpe, termine los ajustes en el menú Ajustes.
+En la última pantalla, «Configurar la instancia» abre el [asistente de configuración](../administration/reglages.md#asistente-de-configuración). «Más tarde» lleva al inicio. El servidor de correo y el calendario litúrgico se configuran en el asistente de configuración o en los ajustes.
+
+Después de crear la cuenta, el asistente de instalación responde 404 a cualquier otra persona. Si lo interrumpe, termine los ajustes en el menú Ajustes.
 
 ## 4. Comprobar
 

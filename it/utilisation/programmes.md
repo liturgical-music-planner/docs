@@ -36,6 +36,31 @@ Se il programma è preparato con un altro software, le persone che compongono i 
 
 Una bozza è visibile solo alle persone che compongono. Una volta pubblicato il programma, ogni salvataggio che lo modifica avvisa le persone assegnate. «Riporta in bozza» lo nasconde all'équipe fino alla pubblicazione successiva; l'équipe ne è avvisata, salvo se questa opzione è deselezionata in Impostazioni, Repertorio. Se nel frattempo qualcun altro ha modificato il programma, l'applicazione lo segnala prima di sovrascrivere il suo lavoro.
 
+## Intestazione del PDF
+
+L'intestazione della copertina e del foglio dei canti si modifica in Impostazioni › Repertorio, nel campo dell'intestazione dei programmi. Una riga del campo dà una riga del PDF. Campo vuoto: l'intestazione originale.
+
+| Variabile | Sostituita da |
+|---|---|
+| `{logo}` | il logo |
+| `{equipe}` | il nome del servizio e dell'organizzazione |
+| `{titre}` | la celebrazione |
+| `{celebration}` | la celebrazione liturgica del giorno |
+| `{date}` | la data e l'ora |
+| `{lieu}` | il luogo |
+| `{langues}` | le lingue della celebrazione |
+| `{livret}` | i nomi delle raccolte da cui provengono i canti |
+
+Una riga in cui una variabile è vuota scompare. Gli elementi deselezionati in «Copertina dei programmi» sono tolti dall'intestazione.
+
+L'intestazione originale è compatta: il logo, il nome del servizio e dell'organizzazione, poi la data, il luogo e le lingue su una riga.
+
+## Esportare un programma
+
+Un programma si esporta (PDF, foglio dei canti, periodo) solo se la celebrazione è pubblicata e il programma è pubblicato con almeno un canto, oppure sostituito da un PDF inviato. Una bozza o un programma vuoto non si esporta, qualunque sia l'account.
+
+Quando manca solo la pubblicazione della celebrazione, la sua pagina lo ricorda alle persone che compongono i programmi o pubblicano il calendario.
+
 ## I miei spartiti (PDF)
 
 Ogni persona attesa può aprire e scaricare un file unico: una pagina di copertina con l'indice, poi i suoi spartiti in ordine. Per ogni canto viene preso il suo spartito personale, in mancanza quello riservato al suo ruolo in quella celebrazione, in mancanza quello scelto nel programma. Un canto senza spartito resta nell'indice con un'indicazione. I numeri dell'indice sono le pagine del file, ripetuti in alto a destra di ogni spartito. L'indice conserva il riferimento della raccolta («sigla numero») quando esiste.
@@ -49,7 +74,22 @@ Solo programma
 : La pagina di copertina senza spartiti, visibile a chi vede il programma.
 
 Foglio dei canti
-: Titoli, riferimenti e note del programma, senza i testi. Il formato si imposta in Impostazioni › Repertorio. A libretto, quattro pagine A5 sono disposte sulle due facciate di un foglio A4 orizzontale, da stampare fronte e retro e piegare.
+: Il programma in copertina, con i titoli, i riferimenti e le note, poi i testi dei canti. Vedete [Foglio dei canti](#foglio-dei-canti).
+
+## Foglio dei canti
+
+La prima pagina riprende il programma. Le pagine seguenti riportano i testi, nell'ordine del programma. Un canto inserito due volte è stampato una sola volta. Un canto senza testo figura solo nel programma.
+
+I testi sono riservati alle persone che possono scaricare gli spartiti della celebrazione. Le altre ottengono il foglio con il solo programma.
+
+I testi sono stampati come sono nella scheda del canto, compresi quelli [estratti da un PDF](repertoire.md#testi-dei-canti) e non ancora riletti. Rileggeteli prima di stampare.
+
+Due impostazioni si trovano in Impostazioni › Repertorio:
+
+- «Stampare i testi sul foglio dei canti», selezionata per impostazione predefinita. Se deselezionata, il foglio contiene solo il programma.
+- Il formato del foglio dei canti: A4 orizzontale piegato a libretto (predefinito), A4 verticale o A5 verticale.
+
+A libretto, due pagine A5 sono disposte su ogni facciata di un foglio A4 orizzontale. Stampate fronte e retro. Se ci sono più fogli, teneteli in ordine e piegateli insieme.
 
 ## Programmi di un periodo
 
@@ -76,6 +116,7 @@ Per i tipi di celebrazione il cui programma tipo lo richiede, i riferimenti dell
 Sulla pagina di una celebrazione o del suo programma, il pulsante **Letture** mostra i testi della messa o dell'ufficio del giorno. Compare quando il tipo di celebrazione ha il campo **Office AELF** compilato. I testi sono in francese.
 
 - L'applicazione sceglie la celebrazione liturgica in base all'ora e alla celebrazione liturgica indicata. Le schede permettono di cambiarla. Se sono possibili più giorni o più messe, vi chiede di scegliere.
+- Ai primi vespri, l'intestazione indica «Primi vespri:» seguito dal nome del giorno successivo.
 - I testi sono letti sul sito di AELF al momento della richiesta. Non sono salvati né ripresi nei PDF, e portano la dicitura «Testi liturgici © AELF, Paris».
 - Bisogna aver effettuato l'accesso con un account. I link privati degli esterni non li mostrano.
 - La zona (Francia per impostazione predefinita) si imposta in Impostazioni › Lingua e calendario.

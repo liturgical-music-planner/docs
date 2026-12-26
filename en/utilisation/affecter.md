@@ -29,4 +29,12 @@ In the **Month** view of the planning, "Select" shows tick boxes: per service, p
 
 The selection is used to [assign a person](attribution.md#by-person) ("Assign to…"), to [prepare programmes](preparer-programmes.md) and to delete services.
 
+### Deleting
+
+1. Tick the services, then click "Delete".
+2. Check the list and tick the confirmation box.
+3. Click "Delete the ticked services".
+
+The services and their teams are permanently deleted. A past service cannot be deleted.
+
 *Automatic translation, corrections welcome.*

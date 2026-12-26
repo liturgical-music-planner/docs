@@ -36,6 +36,31 @@ If the programme is prepared in other software, the people who put together prog
 
 A draft is visible only to the people who put programmes together. Once the programme is published, each save that changes it tells the people assigned. "Return to draft" hides it from the team until the next publication; they are told, unless that option is unticked in Settings, Repertoire. If someone else has changed the programme in the meantime, the application says so before overwriting their work.
 
+## PDF header
+
+The header of the cover page and of the song sheet is changed in Settings › Repertoire, in the programme header field. One line of the field gives one line of the PDF. Empty field: the original header.
+
+| Variable | Replaced by |
+|---|---|
+| `{logo}` | the logo |
+| `{equipe}` | the name of the department and of the organisation |
+| `{titre}` | the service |
+| `{celebration}` | the celebration of the day |
+| `{date}` | the date and time |
+| `{lieu}` | the place |
+| `{langues}` | the languages of the service |
+| `{livret}` | the names of the songbooks the songs come from |
+
+A line with an empty variable disappears. Items unticked under "Programme cover page" are removed from the header.
+
+The original header is compact: the logo, the name of the department and organisation, then the date, place and languages on one line.
+
+## Exporting a programme
+
+A programme can be exported (PDF, song sheet, period) only if the service is published and the programme is published with at least one song, or replaced by an uploaded PDF. A draft or an empty programme cannot be exported, whatever the account.
+
+When only the publication of the service is missing, its page reminds the people who put programmes together or publish the planning.
+
 ## My scores (PDF)
 
 Each person expected can open and download a single file: a cover page with the contents, then their scores in order. For each song, their personal score is used; failing that, the one reserved for their role at that service; failing that, the one chosen in the programme. A song with no score stays in the contents with a note. The numbers in the contents are the pages of the file, repeated at the top right of each score. The contents keep the songbook reference ("abbreviation number") where there is one.
@@ -49,7 +74,22 @@ Programme only
 : The cover page without scores, visible to whoever can see the programme.
 
 Song sheet
-: Titles, references and notes of the programme, without the words. The format is set in Settings › Repertoire. As a booklet, four A5 pages are laid out on both sides of a landscape A4 sheet, to be printed double-sided and folded.
+: The programme as a cover, with titles, references and notes, then the words of the songs. See [Song sheet](#song-sheet).
+
+## Song sheet
+
+The first page repeats the programme. The following pages give the words, in the order of the programme. A song placed twice is printed only once. A song without words appears only in the programme.
+
+The words are reserved for people who can download the scores of the service. Others get the sheet with the programme only.
+
+The words are printed as they are in the song's record, including words [extracted from a PDF](repertoire.md#words) and not yet checked. Check them before printing.
+
+There are two settings in Settings › Repertoire:
+
+- "Print the lyrics on the song sheet", ticked by default. Unticked, the sheet contains only the programme.
+- The format of the song sheet: A4 landscape folded as a booklet (by default), A4 portrait or A5 portrait.
+
+As a booklet, two A5 pages are placed on each side of a landscape A4 sheet. Print double-sided. If there are several sheets, keep them in order and fold them together.
 
 ## Readings
 
@@ -60,6 +100,7 @@ For service types whose standard programme asks for it, the references of the re
 On the page of a service or of its programme, the **Readings** button shows the texts of the Mass or of the office of the day. It appears when the service type has its AELF office field filled in.
 
 - The application chooses the celebration from the time and celebration of the service. The tabs let you change it. If several days or several Masses are possible, it asks you to choose.
+- At First Vespers, the header reads "First Vespers:" followed by the name of the following day.
 - The texts are read from the AELF site when you ask for them. They are neither saved nor included in PDFs, and carry the notice "Textes liturgiques © AELF, Paris". They are in French.
 - You must be signed in with an account. Guests' private links do not show them.
 - The region (France by default) is set in Settings › Language and calendar.

@@ -20,7 +20,7 @@ En cada activación, adición, retirada, sustitución, regeneración de códigos
 
 - El kit de seguridad incluye diez códigos de emergencia de un solo uso, que se muestran una sola vez al activar o al regenerar. Imprímalos. El botón «Copiar» copia un código por línea, sin nada más; los códigos no están numerados.
 - Al conectarse, «No tengo acceso a este medio» propone el otro medio activo y después los códigos de emergencia, que no se mencionan en ningún sitio antes.
-- La casilla «Recordar este dispositivo durante 30 días» evita pedir el código durante ese tiempo. «Olvidar mis dispositivos» anula esta dispensa y cierra las demás sesiones, igual que cualquier cambio de contraseña o adición de un medio.
+- La casilla «Recordar este dispositivo durante 30 días» evita pedir el código durante ese tiempo. «Olvidar mis dispositivos» anula esta dispensa y cierra las demás sesiones, igual que cualquier cambio de contraseña o adición de un medio. Este botón retira además los [asistentes conectados](assistants.md) a la cuenta.
 
 ## Obligación
 
@@ -31,6 +31,8 @@ Un administrador sujeto a la obligación debe tener la aplicación y no puede re
 ## Cambio de dirección de correo
 
 Cambiar la dirección de una cuenta que recibe sus códigos por correo exige además el permiso «Asignar permisos». Para cambiar la suya, retire primero el medio por correo, después de haber añadido la aplicación si es el único que tiene.
+
+Después de un cambio de dirección, se envía un aviso a la dirección antigua, si la instancia envía correos. No lo hay cuando un administrador cambia la dirección de otra persona.
 
 ## Bloqueo y recuperación
 

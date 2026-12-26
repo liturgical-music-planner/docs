@@ -33,6 +33,8 @@ Bloccare sempre
 Solo avvisare
 : Tutto è consentito, con un messaggio.
 
+Quando il luogo dell'organo ne [occupa un altro](offices.md#luoghi-collegati) in cui un organo è già prenotato, la prenotazione è accettata con un avvertimento. Le persone non collegate non lo vedono.
+
 ## Prenotazione da parte di un esterno
 
 Spuntate sulla sua scheda la casella che gli consente di prenotare un organo (visibile alla gestione degli organi). La pagina del suo link personale permette allora di prenotare e annullare, direttamente o dopo approvazione secondo l'impostazione degli organi. Non è avvisato della risposta per e-mail ma la vede sulla sua pagina. Una richiesta rifiutata vi resta segnata come rifiutata, con l'eventuale motivo, fino alla fine della fascia richiesta. Per una fascia già occupata, vede solo gli orari (da che ora e fino a che ora).
